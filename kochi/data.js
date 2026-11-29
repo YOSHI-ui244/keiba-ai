@@ -5816,14 +5816,112 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202654112909",
-      "oddsUpdatedAt": "19:10"
+      "oddsUpdatedAt": "19:10",
+      "result": {
+        "order": [
+          3,
+          4,
+          5
+        ],
+        "payouts": {
+          "tansho": [
+            {
+              "comb": [
+                3
+              ],
+              "amount": 1420
+            }
+          ],
+          "fukusho": [
+            {
+              "comb": [
+                3
+              ],
+              "amount": 270
+            },
+            {
+              "comb": [
+                4
+              ],
+              "amount": 310
+            },
+            {
+              "comb": [
+                5
+              ],
+              "amount": 110
+            }
+          ],
+          "umaren": [
+            {
+              "comb": [
+                3,
+                4
+              ],
+              "amount": 7580
+            }
+          ],
+          "wide": [
+            {
+              "comb": [
+                3,
+                4
+              ],
+              "amount": 1770
+            },
+            {
+              "comb": [
+                3,
+                5
+              ],
+              "amount": 550
+            },
+            {
+              "comb": [
+                4,
+                5
+              ],
+              "amount": 400
+            }
+          ],
+          "umatan": [
+            {
+              "comb": [
+                3,
+                4
+              ],
+              "amount": 13220
+            }
+          ],
+          "sanrenpuku": [
+            {
+              "comb": [
+                3,
+                4,
+                5
+              ],
+              "amount": 4310
+            }
+          ],
+          "sanrentan": [
+            {
+              "comb": [
+                3,
+                4,
+                5
+              ],
+              "amount": 50990
+            }
+          ]
+        }
+      }
     },
     {
       "raceNo": 10,
       "name": "C1ー2",
       "distance": 1600,
       "surface": "ダ",
-      "condition": "不",
+      "condition": "重",
       "startTime": "19:50",
       "grade": "サラ系一般 C1",
       "meetingInfo": [
@@ -5842,7 +5940,7 @@ window.RACE_DATA = {
           "jockey": "岡遼太郎",
           "trainer": "中西達也",
           "horseWeight": null,
-          "odds": null,
+          "odds": 12.5,
           "recent": [
             {
               "fin": 2,
@@ -5970,7 +6068,7 @@ window.RACE_DATA = {
           "jockey": "近藤翔月",
           "trainer": "中西達也",
           "horseWeight": null,
-          "odds": null,
+          "odds": 78.1,
           "recent": [
             {
               "fin": 3,
@@ -6098,7 +6196,7 @@ window.RACE_DATA = {
           "jockey": "加藤翔馬",
           "trainer": "田中譲二",
           "horseWeight": null,
-          "odds": null,
+          "odds": 12.3,
           "recent": [
             {
               "fin": 1,
@@ -6164,7 +6262,7 @@ window.RACE_DATA = {
           "jockey": "西森将司",
           "trainer": "宮川真衣",
           "horseWeight": null,
-          "odds": null,
+          "odds": 37.9,
           "recent": [
             {
               "fin": 10,
@@ -6230,7 +6328,7 @@ window.RACE_DATA = {
           "jockey": "木村直輝",
           "trainer": "胡本友晴",
           "horseWeight": null,
-          "odds": null,
+          "odds": 122.8,
           "recent": [
             {
               "fin": 5,
@@ -6296,7 +6394,7 @@ window.RACE_DATA = {
           "jockey": "阿部基嗣",
           "trainer": "西山裕貴",
           "horseWeight": null,
-          "odds": null,
+          "odds": 21.3,
           "recent": [
             {
               "fin": 7,
@@ -6353,7 +6451,8 @@ window.RACE_DATA = {
           "style": "先"
         }
       ],
-      "raceId": "202654112910"
+      "raceId": "202654112910",
+      "oddsUpdatedAt": "19:30"
     },
     {
       "raceNo": 11,
@@ -7856,5 +7955,5 @@ window.RACE_DATA = {
       "raceId": "202654112912"
     }
   ],
-  "oddsUpdatedAt": "19:10"
+  "oddsUpdatedAt": "19:30"
 };
