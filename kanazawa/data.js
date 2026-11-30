@@ -2036,7 +2036,7 @@ window.RACE_DATA = {
           "jockey": "甲賀弘隆",
           "trainer": "宗綱泰彦",
           "horseWeight": null,
-          "odds": 18.1,
+          "odds": 34.5,
           "recent": [
             {
               "fin": 2,
@@ -2102,7 +2102,7 @@ window.RACE_DATA = {
           "jockey": "中島龍也",
           "trainer": "加藤和宏",
           "horseWeight": null,
-          "odds": 1.9,
+          "odds": 2.5,
           "recent": [
             {
               "fin": 13,
@@ -2164,7 +2164,7 @@ window.RACE_DATA = {
           "jockey": "田知弘久",
           "trainer": "堀場裕充",
           "horseWeight": null,
-          "odds": 4.4,
+          "odds": 7.0,
           "recent": [
             {
               "fin": 11,
@@ -2228,7 +2228,7 @@ window.RACE_DATA = {
           "jockey": "栗原大河",
           "trainer": "堀場裕充",
           "horseWeight": null,
-          "odds": 12.1,
+          "odds": 16.3,
           "recent": [
             {
               "fin": 5,
@@ -2294,7 +2294,7 @@ window.RACE_DATA = {
           "jockey": "青柳正義",
           "trainer": "佐藤茂",
           "horseWeight": null,
-          "odds": 10.8,
+          "odds": 10.6,
           "recent": [
             {
               "fin": 2,
@@ -2360,7 +2360,7 @@ window.RACE_DATA = {
           "jockey": "吉原寛人",
           "trainer": "菅原欣也",
           "horseWeight": null,
-          "odds": 3.6,
+          "odds": 1.9,
           "recent": [
             {
               "fin": 7,
@@ -2410,7 +2410,7 @@ window.RACE_DATA = {
           "jockey": "松戸政也",
           "trainer": "菅原欣也",
           "horseWeight": null,
-          "odds": 63.6,
+          "odds": 95.1,
           "recent": [
             {
               "fin": 6,
@@ -2468,7 +2468,7 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202646113004",
-      "oddsUpdatedAt": "14:10"
+      "oddsUpdatedAt": "14:20"
     },
     {
       "raceNo": 5,
@@ -7032,5 +7032,5 @@ window.RACE_DATA = {
       "raceId": "202646113011"
     }
   ],
-  "oddsUpdatedAt": "14:10"
+  "oddsUpdatedAt": "14:20"
 };
