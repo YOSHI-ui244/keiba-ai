@@ -7828,7 +7828,7 @@ window.RACE_DATA = {
           "jockey": "小野俊斗",
           "trainer": "宗形竹見",
           "horseWeight": null,
-          "odds": 35.6,
+          "odds": 47.0,
           "recent": [
             {
               "fin": 6,
@@ -7892,7 +7892,7 @@ window.RACE_DATA = {
           "jockey": "笹川翼",
           "trainer": "宗形竹見",
           "horseWeight": null,
-          "odds": 22.0,
+          "odds": 25.1,
           "recent": [
             {
               "fin": 5,
@@ -7956,7 +7956,7 @@ window.RACE_DATA = {
           "jockey": "張田昂",
           "trainer": "市村誠",
           "horseWeight": null,
-          "odds": 7.4,
+          "odds": 8.9,
           "recent": [
             {
               "fin": 3,
@@ -8022,7 +8022,7 @@ window.RACE_DATA = {
           "jockey": "矢野貴之",
           "trainer": "立花伸",
           "horseWeight": null,
-          "odds": 6.9,
+          "odds": 6.8,
           "recent": [
             {
               "fin": 4,
@@ -8088,7 +8088,7 @@ window.RACE_DATA = {
           "jockey": "吉井章",
           "trainer": "赤嶺亮",
           "horseWeight": null,
-          "odds": 51.7,
+          "odds": 80.6,
           "recent": [
             {
               "fin": 11,
@@ -8150,7 +8150,7 @@ window.RACE_DATA = {
           "jockey": "小野楓馬",
           "trainer": "小野寺晋",
           "horseWeight": null,
-          "odds": 89.7,
+          "odds": 97.1,
           "recent": [
             {
               "fin": 7,
@@ -8216,7 +8216,7 @@ window.RACE_DATA = {
           "jockey": "藤本現暉",
           "trainer": "高橋清顕",
           "horseWeight": null,
-          "odds": 4.4,
+          "odds": 5.6,
           "recent": [
             {
               "fin": 1,
@@ -8280,7 +8280,7 @@ window.RACE_DATA = {
           "jockey": "和田譲治",
           "trainer": "坂井英光",
           "horseWeight": null,
-          "odds": 1.7,
+          "odds": 1.5,
           "recent": [
             {
               "fin": 2,
@@ -8344,7 +8344,7 @@ window.RACE_DATA = {
           "jockey": "阿部龍",
           "trainer": "赤嶺亮",
           "horseWeight": null,
-          "odds": 11.9,
+          "odds": 12.7,
           "recent": [
             {
               "fin": 7,
@@ -8400,7 +8400,7 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202644113011",
-      "oddsUpdatedAt": "19:50"
+      "oddsUpdatedAt": "20:00"
     },
     {
       "raceNo": 12,
@@ -9166,5 +9166,5 @@ window.RACE_DATA = {
       "raceId": "202644113012"
     }
   ],
-  "oddsUpdatedAt": "19:50"
+  "oddsUpdatedAt": "20:00"
 };
