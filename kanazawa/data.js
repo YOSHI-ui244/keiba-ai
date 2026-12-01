@@ -7842,7 +7842,7 @@ window.RACE_DATA = {
           "jockey": "吉田晃浩",
           "trainer": "高橋優子",
           "horseWeight": null,
-          "odds": 17.0,
+          "odds": 20.7,
           "recent": [
             {
               "fin": 3,
@@ -7906,7 +7906,7 @@ window.RACE_DATA = {
           "jockey": "服部大地",
           "trainer": "川添明弘",
           "horseWeight": null,
-          "odds": 68.0,
+          "odds": 110.2,
           "recent": [
             {
               "fin": 1,
@@ -7972,7 +7972,7 @@ window.RACE_DATA = {
           "jockey": "青柳正義",
           "trainer": "加藤和宏",
           "horseWeight": null,
-          "odds": 42.4,
+          "odds": 36.2,
           "recent": [
             {
               "fin": 1,
@@ -8038,7 +8038,7 @@ window.RACE_DATA = {
           "jockey": "平瀬城久",
           "trainer": "川添明弘",
           "horseWeight": null,
-          "odds": 51.0,
+          "odds": 55.9,
           "recent": [
             {
               "fin": 5,
@@ -8160,7 +8160,7 @@ window.RACE_DATA = {
           "jockey": "沖静男",
           "trainer": "藤田弘治",
           "horseWeight": null,
-          "odds": 6.3,
+          "odds": 8.8,
           "recent": [
             {
               "fin": 7,
@@ -8226,7 +8226,7 @@ window.RACE_DATA = {
           "jockey": "松戸政也",
           "trainer": "井樋一也",
           "horseWeight": null,
-          "odds": 4.9,
+          "odds": 3.9,
           "recent": [
             {
               "fin": 9,
@@ -8258,7 +8258,7 @@ window.RACE_DATA = {
           "jockey": "甲賀弘隆",
           "trainer": "堀場裕充",
           "horseWeight": null,
-          "odds": 24.7,
+          "odds": 20.7,
           "recent": [
             {
               "fin": 10,
@@ -8320,7 +8320,7 @@ window.RACE_DATA = {
           "jockey": "柴田勇真",
           "trainer": "井樋一也",
           "horseWeight": null,
-          "odds": 36.8,
+          "odds": 29.3,
           "recent": [
             {
               "fin": 1,
@@ -8378,8 +8378,8 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202646120112",
-      "oddsUpdatedAt": "20:20"
+      "oddsUpdatedAt": "20:30"
     }
   ],
-  "oddsUpdatedAt": "20:20"
+  "oddsUpdatedAt": "20:30"
 };
