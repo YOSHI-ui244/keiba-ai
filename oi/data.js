@@ -3675,7 +3675,7 @@ window.RACE_DATA = {
       "name": "ビオラ賞競走(3上)OP",
       "distance": 1200,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "稍",
       "startTime": "17:45",
       "grade": "サラ系３歳以上 3上",
       "meetingInfo": [
@@ -3694,7 +3694,7 @@ window.RACE_DATA = {
           "jockey": "吉井章",
           "trainer": "吉井竜一",
           "horseWeight": null,
-          "odds": 18.8,
+          "odds": 15.2,
           "recent": [
             {
               "fin": 3,
@@ -3760,7 +3760,7 @@ window.RACE_DATA = {
           "jockey": "阿部龍",
           "trainer": "福永敏",
           "horseWeight": null,
-          "odds": 38.2,
+          "odds": 46.7,
           "recent": [
             {
               "fin": 15,
@@ -3822,7 +3822,7 @@ window.RACE_DATA = {
           "jockey": "本橋孝太",
           "trainer": "荒山勝徳",
           "horseWeight": null,
-          "odds": 12.3,
+          "odds": 9.4,
           "recent": [
             {
               "fin": 12,
@@ -3884,7 +3884,7 @@ window.RACE_DATA = {
           "jockey": "藤田凌",
           "trainer": "橋本和馬",
           "horseWeight": null,
-          "odds": 123.8,
+          "odds": 77.1,
           "recent": [
             {
               "fin": 10,
@@ -3950,7 +3950,7 @@ window.RACE_DATA = {
           "jockey": "御神本訓",
           "trainer": "藤田輝信",
           "horseWeight": null,
-          "odds": 2.0,
+          "odds": 2.1,
           "recent": [
             {
               "fin": 13,
@@ -4012,7 +4012,7 @@ window.RACE_DATA = {
           "jockey": "高橋優",
           "trainer": "渡辺和雄",
           "horseWeight": null,
-          "odds": 101.1,
+          "odds": 107.0,
           "recent": [
             {
               "fin": 6,
@@ -4074,7 +4074,7 @@ window.RACE_DATA = {
           "jockey": "矢野貴之",
           "trainer": "内田勝義",
           "horseWeight": null,
-          "odds": 11.2,
+          "odds": 10.1,
           "recent": [
             {
               "fin": 8,
@@ -4136,7 +4136,7 @@ window.RACE_DATA = {
           "jockey": "和田譲治",
           "trainer": "渡辺和雄",
           "horseWeight": null,
-          "odds": 2.5,
+          "odds": 2.6,
           "recent": [
             {
               "fin": 4,
@@ -4202,7 +4202,7 @@ window.RACE_DATA = {
           "jockey": "笹川翼",
           "trainer": "米田英世",
           "horseWeight": null,
-          "odds": 30.7,
+          "odds": 20.6,
           "recent": [
             {
               "fin": 10,
@@ -4264,7 +4264,7 @@ window.RACE_DATA = {
           "jockey": "本田正重",
           "trainer": "川島正一",
           "horseWeight": null,
-          "odds": 15.0,
+          "odds": 22.7,
           "recent": [
             {
               "fin": 5,
@@ -4317,7 +4317,8 @@ window.RACE_DATA = {
           ]
         }
       ],
-      "raceId": "202644120107"
+      "raceId": "202644120107",
+      "oddsUpdatedAt": "17:20"
     },
     {
       "raceNo": 8,
@@ -8186,5 +8187,5 @@ window.RACE_DATA = {
       "raceId": "202644120112"
     }
   ],
-  "oddsUpdatedAt": "17:10"
+  "oddsUpdatedAt": "17:20"
 };
