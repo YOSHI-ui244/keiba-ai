@@ -1073,7 +1073,7 @@ window.RACE_DATA = {
           "jockey": "筒井勇介",
           "trainer": "田口輝彦",
           "horseWeight": null,
-          "odds": 20.6,
+          "odds": 6.4,
           "recent": [
             {
               "fin": 3,
@@ -1093,7 +1093,7 @@ window.RACE_DATA = {
           "jockey": "向山牧",
           "trainer": "川嶋弘吉",
           "horseWeight": null,
-          "odds": 94.5,
+          "odds": 52.4,
           "recent": [
             {
               "fin": 9,
@@ -1157,7 +1157,7 @@ window.RACE_DATA = {
           "jockey": "黒澤愛斗",
           "trainer": "加藤幸保",
           "horseWeight": null,
-          "odds": 13.5,
+          "odds": 9.7,
           "recent": [
             {
               "fin": 6,
@@ -1219,7 +1219,7 @@ window.RACE_DATA = {
           "jockey": "東川慎",
           "trainer": "後藤正義",
           "horseWeight": null,
-          "odds": 25.4,
+          "odds": 32.3,
           "recent": [
             {
               "fin": 10,
@@ -1283,7 +1283,7 @@ window.RACE_DATA = {
           "jockey": "井口裕貴",
           "trainer": "後藤佑耶",
           "horseWeight": null,
-          "odds": 44.1,
+          "odds": 16.7,
           "recent": []
         },
         {
@@ -1296,7 +1296,7 @@ window.RACE_DATA = {
           "jockey": "松本一心",
           "trainer": "伊藤勝好",
           "horseWeight": null,
-          "odds": 60.1,
+          "odds": 49.1,
           "recent": [
             {
               "fin": 10,
@@ -1362,7 +1362,7 @@ window.RACE_DATA = {
           "jockey": "森島貴之",
           "trainer": "栗本陽一",
           "horseWeight": null,
-          "odds": 60.1,
+          "odds": 25.8,
           "recent": [
             {
               "fin": 7,
@@ -1426,7 +1426,7 @@ window.RACE_DATA = {
           "jockey": "横川怜央",
           "trainer": "伊藤勝好",
           "horseWeight": null,
-          "odds": 30.0,
+          "odds": 29.2,
           "recent": [
             {
               "fin": 5,
@@ -1556,7 +1556,7 @@ window.RACE_DATA = {
           "jockey": "加藤聡一",
           "trainer": "伊藤強一",
           "horseWeight": null,
-          "odds": null,
+          "odds": 1.2,
           "recent": [
             {
               "fin": 6,
@@ -1614,7 +1614,7 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202647120204",
-      "oddsUpdatedAt": "11:40"
+      "oddsUpdatedAt": "11:50"
     },
     {
       "raceNo": 5,
@@ -6673,5 +6673,5 @@ window.RACE_DATA = {
       "raceId": "202647120212"
     }
   ],
-  "oddsUpdatedAt": "11:40"
+  "oddsUpdatedAt": "11:50"
 };
