@@ -5874,7 +5874,112 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202650120209",
-      "oddsUpdatedAt": "14:40"
+      "oddsUpdatedAt": "14:40",
+      "result": {
+        "order": [
+          1,
+          4,
+          3,
+          9,
+          7,
+          6,
+          10,
+          5,
+          8,
+          2
+        ],
+        "payouts": {
+          "tansho": [
+            {
+              "comb": [
+                1
+              ],
+              "amount": 370
+            }
+          ],
+          "fukusho": [
+            {
+              "comb": [
+                1
+              ],
+              "amount": 220
+            },
+            {
+              "comb": [
+                4
+              ],
+              "amount": 710
+            },
+            {
+              "comb": [
+                3
+              ],
+              "amount": 320
+            }
+          ],
+          "umaren": [
+            {
+              "comb": [
+                1,
+                4
+              ],
+              "amount": 8610
+            }
+          ],
+          "wide": [
+            {
+              "comb": [
+                1,
+                4
+              ],
+              "amount": 1640
+            },
+            {
+              "comb": [
+                1,
+                3
+              ],
+              "amount": 1070
+            },
+            {
+              "comb": [
+                3,
+                4
+              ],
+              "amount": 6460
+            }
+          ],
+          "umatan": [
+            {
+              "comb": [
+                1,
+                4
+              ],
+              "amount": 11750
+            }
+          ],
+          "sanrenpuku": [
+            {
+              "comb": [
+                1,
+                3,
+                4
+              ],
+              "amount": 28550
+            }
+          ],
+          "sanrentan": [
+            {
+              "comb": [
+                1,
+                4,
+                3
+              ],
+              "amount": 138290
+            }
+          ]
+        }
+      }
     },
     {
       "raceNo": 10,
@@ -5900,7 +6005,7 @@ window.RACE_DATA = {
           "jockey": "笹田知宏",
           "trainer": "新子雅司",
           "horseWeight": null,
-          "odds": null,
+          "odds": 55.2,
           "recent": [
             {
               "fin": 6,
@@ -5964,7 +6069,7 @@ window.RACE_DATA = {
           "jockey": "小牧太",
           "trainer": "田中一巧",
           "horseWeight": null,
-          "odds": null,
+          "odds": 27.4,
           "recent": [
             {
               "fin": 1,
@@ -6074,7 +6179,7 @@ window.RACE_DATA = {
           "jockey": "田野豊三",
           "trainer": "松平幸秀",
           "horseWeight": null,
-          "odds": null,
+          "odds": 50.2,
           "recent": [
             {
               "fin": 7,
@@ -6140,7 +6245,7 @@ window.RACE_DATA = {
           "jockey": "小谷周平",
           "trainer": "南弘樹",
           "horseWeight": null,
-          "odds": null,
+          "odds": 74.3,
           "recent": [
             {
               "fin": 10,
@@ -6204,7 +6309,7 @@ window.RACE_DATA = {
           "jockey": "井上幹太",
           "trainer": "木村健",
           "horseWeight": null,
-          "odds": null,
+          "odds": 34.8,
           "recent": [
             {
               "fin": 6,
@@ -6270,7 +6375,7 @@ window.RACE_DATA = {
           "jockey": "川原正一",
           "trainer": "松浦聡志",
           "horseWeight": null,
-          "odds": null,
+          "odds": 80.5,
           "recent": [
             {
               "fin": 9,
@@ -6332,7 +6437,7 @@ window.RACE_DATA = {
           "jockey": "小谷哲平",
           "trainer": "溝橋利喜",
           "horseWeight": null,
-          "odds": null,
+          "odds": 227.3,
           "recent": [
             {
               "fin": 10,
@@ -6398,7 +6503,7 @@ window.RACE_DATA = {
           "jockey": "杉浦健太",
           "trainer": "柏原誠路",
           "horseWeight": null,
-          "odds": null,
+          "odds": 87.8,
           "recent": [
             {
               "fin": 10,
@@ -6464,7 +6569,7 @@ window.RACE_DATA = {
           "jockey": "廣瀬航",
           "trainer": "坂本和也",
           "horseWeight": null,
-          "odds": null,
+          "odds": 6.5,
           "recent": [
             {
               "fin": 8,
@@ -6508,7 +6613,7 @@ window.RACE_DATA = {
           "jockey": "下原理",
           "trainer": "田中道夫",
           "horseWeight": null,
-          "odds": null,
+          "odds": 148.6,
           "recent": [
             {
               "fin": 2,
@@ -6565,7 +6670,8 @@ window.RACE_DATA = {
           "style": "先"
         }
       ],
-      "raceId": "202650120210"
+      "raceId": "202650120210",
+      "oddsUpdatedAt": "15:00"
     },
     {
       "raceNo": 11,
@@ -8072,5 +8178,5 @@ window.RACE_DATA = {
       "raceId": "202650120212"
     }
   ],
-  "oddsUpdatedAt": "14:40"
+  "oddsUpdatedAt": "15:00"
 };
