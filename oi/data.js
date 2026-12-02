@@ -3215,7 +3215,7 @@ window.RACE_DATA = {
       "name": "B2三",
       "distance": 1400,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "良",
       "startTime": "17:45",
       "grade": "サラ系一般 B2",
       "meetingInfo": [
@@ -3234,7 +3234,7 @@ window.RACE_DATA = {
           "jockey": "張田昂",
           "trainer": "市村誠",
           "horseWeight": null,
-          "odds": 127.1,
+          "odds": 25.5,
           "recent": [
             {
               "fin": 9,
@@ -3300,7 +3300,7 @@ window.RACE_DATA = {
           "jockey": "野畑凌",
           "trainer": "坂井英光",
           "horseWeight": null,
-          "odds": 16.9,
+          "odds": 24.9,
           "recent": [
             {
               "fin": 10,
@@ -3366,7 +3366,7 @@ window.RACE_DATA = {
           "jockey": "本田正重",
           "trainer": "福永敏",
           "horseWeight": null,
-          "odds": 3.1,
+          "odds": 4.7,
           "recent": [
             {
               "fin": 7,
@@ -3430,7 +3430,7 @@ window.RACE_DATA = {
           "jockey": "阿部龍",
           "trainer": "中道啓二",
           "horseWeight": null,
-          "odds": 197.3,
+          "odds": 57.8,
           "recent": [
             {
               "fin": 4,
@@ -3494,7 +3494,7 @@ window.RACE_DATA = {
           "jockey": "石川倭",
           "trainer": "真島大輔",
           "horseWeight": null,
-          "odds": 7.1,
+          "odds": 24.5,
           "recent": [
             {
               "fin": 1,
@@ -3560,7 +3560,7 @@ window.RACE_DATA = {
           "jockey": "御神本訓",
           "trainer": "福永敏",
           "horseWeight": null,
-          "odds": 5.4,
+          "odds": 3.4,
           "recent": [
             {
               "fin": 13,
@@ -3622,7 +3622,7 @@ window.RACE_DATA = {
           "jockey": "西啓太",
           "trainer": "大宮和也",
           "horseWeight": null,
-          "odds": 3.6,
+          "odds": 6.9,
           "recent": [
             {
               "fin": 9,
@@ -3688,7 +3688,7 @@ window.RACE_DATA = {
           "jockey": "矢野貴之",
           "trainer": "坂井英光",
           "horseWeight": null,
-          "odds": 4.1,
+          "odds": 2.1,
           "recent": [
             {
               "fin": 3,
@@ -3754,7 +3754,7 @@ window.RACE_DATA = {
           "jockey": "吉井章",
           "trainer": "阪本一栄",
           "horseWeight": null,
-          "odds": 123.6,
+          "odds": 103.8,
           "recent": [
             {
               "fin": 9,
@@ -3809,7 +3809,8 @@ window.RACE_DATA = {
           "style": "先"
         }
       ],
-      "raceId": "202644120207"
+      "raceId": "202644120207",
+      "oddsUpdatedAt": "17:20"
     },
     {
       "raceNo": 8,
@@ -7875,5 +7876,5 @@ window.RACE_DATA = {
       "raceId": "202644120212"
     }
   ],
-  "oddsUpdatedAt": "17:10"
+  "oddsUpdatedAt": "17:20"
 };
