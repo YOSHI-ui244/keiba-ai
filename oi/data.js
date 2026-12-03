@@ -3891,14 +3891,112 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202644120308",
-      "oddsUpdatedAt": "18:10"
+      "oddsUpdatedAt": "18:10",
+      "result": {
+        "order": [
+          13,
+          3,
+          9
+        ],
+        "payouts": {
+          "tansho": [
+            {
+              "comb": [
+                13
+              ],
+              "amount": 120
+            }
+          ],
+          "fukusho": [
+            {
+              "comb": [
+                13
+              ],
+              "amount": 100
+            },
+            {
+              "comb": [
+                3
+              ],
+              "amount": 110
+            },
+            {
+              "comb": [
+                9
+              ],
+              "amount": 160
+            }
+          ],
+          "umaren": [
+            {
+              "comb": [
+                3,
+                13
+              ],
+              "amount": 200
+            }
+          ],
+          "wide": [
+            {
+              "comb": [
+                3,
+                13
+              ],
+              "amount": 130
+            },
+            {
+              "comb": [
+                9,
+                13
+              ],
+              "amount": 240
+            },
+            {
+              "comb": [
+                3,
+                9
+              ],
+              "amount": 320
+            }
+          ],
+          "umatan": [
+            {
+              "comb": [
+                13,
+                3
+              ],
+              "amount": 270
+            }
+          ],
+          "sanrenpuku": [
+            {
+              "comb": [
+                3,
+                9,
+                13
+              ],
+              "amount": 440
+            }
+          ],
+          "sanrentan": [
+            {
+              "comb": [
+                13,
+                3,
+                9
+              ],
+              "amount": 1100
+            }
+          ]
+        }
+      }
     },
     {
       "raceNo": 9,
       "name": "C2六七八(C2七)",
       "distance": 1200,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "良",
       "startTime": "18:55",
       "grade": "サラ系一般 C2七",
       "meetingInfo": [
@@ -3917,7 +4015,7 @@ window.RACE_DATA = {
           "jockey": "張田昂",
           "trainer": "立花伸",
           "horseWeight": null,
-          "odds": 84.9,
+          "odds": 77.2,
           "recent": [
             {
               "fin": 7,
@@ -3981,7 +4079,7 @@ window.RACE_DATA = {
           "jockey": "高野誠毅",
           "trainer": "高橋清顕",
           "horseWeight": null,
-          "odds": 140.1,
+          "odds": 213.9,
           "recent": [
             {
               "fin": 6,
@@ -4045,7 +4143,7 @@ window.RACE_DATA = {
           "jockey": "野畑凌",
           "trainer": "栗田裕光",
           "horseWeight": null,
-          "odds": 12.3,
+          "odds": 22.6,
           "recent": [
             {
               "fin": 1,
@@ -4111,7 +4209,7 @@ window.RACE_DATA = {
           "jockey": "西優哉",
           "trainer": "松浦裕之",
           "horseWeight": null,
-          "odds": 212.9,
+          "odds": 166.9,
           "recent": [
             {
               "fin": 2,
@@ -4175,7 +4273,7 @@ window.RACE_DATA = {
           "jockey": "澤田龍哉",
           "trainer": "鷹見浩",
           "horseWeight": null,
-          "odds": 5.6,
+          "odds": 13.9,
           "recent": [
             {
               "fin": 6,
@@ -4209,7 +4307,7 @@ window.RACE_DATA = {
           "jockey": "新原周馬",
           "trainer": "蛯名雄太",
           "horseWeight": null,
-          "odds": 14.7,
+          "odds": 17.1,
           "recent": [
             {
               "fin": 9,
@@ -4273,7 +4371,7 @@ window.RACE_DATA = {
           "jockey": "高橋昭平",
           "trainer": "立花伸",
           "horseWeight": null,
-          "odds": 23.6,
+          "odds": 26.7,
           "recent": [
             {
               "fin": 1,
@@ -4337,7 +4435,7 @@ window.RACE_DATA = {
           "jockey": "佐野遥久",
           "trainer": "栗田泰昌",
           "horseWeight": null,
-          "odds": 32.3,
+          "odds": 42.5,
           "recent": [
             {
               "fin": 2,
@@ -4403,7 +4501,7 @@ window.RACE_DATA = {
           "jockey": "本田正重",
           "trainer": "福永敏",
           "horseWeight": null,
-          "odds": 3.5,
+          "odds": 7.5,
           "recent": [
             {
               "fin": 9,
@@ -4441,7 +4539,7 @@ window.RACE_DATA = {
           "jockey": "高橋優",
           "trainer": "栗田裕光",
           "horseWeight": null,
-          "odds": 35.1,
+          "odds": 55.2,
           "recent": [
             {
               "fin": 7,
@@ -4497,7 +4595,7 @@ window.RACE_DATA = {
           "jockey": "和田譲治",
           "trainer": "宗形竹見",
           "horseWeight": null,
-          "odds": 8.9,
+          "odds": 12.4,
           "recent": [
             {
               "fin": 9,
@@ -4563,7 +4661,7 @@ window.RACE_DATA = {
           "jockey": "東原悠善",
           "trainer": "朝倉実",
           "horseWeight": null,
-          "odds": 691.9,
+          "odds": 77.9,
           "recent": [
             {
               "fin": 6,
@@ -4625,7 +4723,7 @@ window.RACE_DATA = {
           "jockey": "藤田凌",
           "trainer": "立花伸",
           "horseWeight": null,
-          "odds": 2.8,
+          "odds": 1.3,
           "recent": [
             {
               "fin": 6,
@@ -4687,7 +4785,7 @@ window.RACE_DATA = {
           "jockey": "杉山海波",
           "trainer": "村上頼章",
           "horseWeight": null,
-          "odds": 28.4,
+          "odds": 45.8,
           "recent": [
             {
               "fin": 10,
@@ -4730,7 +4828,8 @@ window.RACE_DATA = {
           "style": "先"
         }
       ],
-      "raceId": "202644120309"
+      "raceId": "202644120309",
+      "oddsUpdatedAt": "18:30"
     },
     {
       "raceNo": 10,
@@ -6691,5 +6790,5 @@ window.RACE_DATA = {
       "raceId": "202644120312"
     }
   ],
-  "oddsUpdatedAt": "18:10"
+  "oddsUpdatedAt": "18:30"
 };
