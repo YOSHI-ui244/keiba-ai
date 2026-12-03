@@ -4542,7 +4542,7 @@ window.RACE_DATA = {
       "name": "2歳特別二",
       "distance": 1230,
       "surface": "ダ",
-      "condition": "良",
+      "condition": "稍",
       "startTime": "13:40",
       "grade": "サラ系２歳 2歳",
       "meetingInfo": [
@@ -4561,7 +4561,7 @@ window.RACE_DATA = {
           "jockey": "廣瀬航",
           "trainer": "尾林幸二",
           "horseWeight": null,
-          "odds": 14.4,
+          "odds": 11.0,
           "recent": []
         },
         {
@@ -4574,7 +4574,7 @@ window.RACE_DATA = {
           "jockey": "笹田知宏",
           "trainer": "田中学",
           "horseWeight": null,
-          "odds": 24.1,
+          "odds": 37.3,
           "recent": [
             {
               "fin": 1,
@@ -4615,7 +4615,7 @@ window.RACE_DATA = {
           "jockey": "大山真吾",
           "trainer": "大塚信次",
           "horseWeight": null,
-          "odds": 26.1,
+          "odds": 34.4,
           "recent": []
         },
         {
@@ -4628,7 +4628,7 @@ window.RACE_DATA = {
           "jockey": "井上幹太",
           "trainer": "雑賀伸一",
           "horseWeight": null,
-          "odds": 4.4,
+          "odds": 1.6,
           "recent": [
             {
               "fin": 1,
@@ -4656,7 +4656,7 @@ window.RACE_DATA = {
           "jockey": "永井孝典",
           "trainer": "徳本慶一",
           "horseWeight": null,
-          "odds": 19.2,
+          "odds": 12.0,
           "recent": [
             {
               "fin": 4,
@@ -4678,7 +4678,7 @@ window.RACE_DATA = {
           "jockey": "吉村智洋",
           "trainer": "石橋満",
           "horseWeight": null,
-          "odds": 1.2,
+          "odds": 2.6,
           "recent": [
             {
               "fin": 3,
@@ -4700,7 +4700,7 @@ window.RACE_DATA = {
           "jockey": "下原理",
           "trainer": "小牧毅",
           "horseWeight": null,
-          "odds": 76.9,
+          "odds": 68.9,
           "recent": [
             {
               "fin": 12,
@@ -4728,12 +4728,12 @@ window.RACE_DATA = {
           "jockey": "土方颯太",
           "trainer": "大山寿文",
           "horseWeight": null,
-          "odds": 153.8,
+          "odds": 131.5,
           "recent": []
         }
       ],
       "raceId": "202650120307",
-      "oddsUpdatedAt": "13:20"
+      "oddsUpdatedAt": "13:30"
     },
     {
       "raceNo": 8,
@@ -7707,5 +7707,5 @@ window.RACE_DATA = {
       "raceId": "202650120312"
     }
   ],
-  "oddsUpdatedAt": "13:20"
+  "oddsUpdatedAt": "13:30"
 };
