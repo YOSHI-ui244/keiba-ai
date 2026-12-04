@@ -6266,7 +6266,7 @@ window.RACE_DATA = {
           "jockey": "加藤聡一",
           "trainer": "栗本陽一",
           "horseWeight": null,
-          "odds": 7.8,
+          "odds": 9.9,
           "recent": [
             {
               "fin": 5,
@@ -6332,7 +6332,7 @@ window.RACE_DATA = {
           "jockey": "塚本征吾",
           "trainer": "藤田正治",
           "horseWeight": null,
-          "odds": 28.8,
+          "odds": 48.8,
           "recent": [
             {
               "fin": 4,
@@ -6398,7 +6398,7 @@ window.RACE_DATA = {
           "jockey": "深澤杏花",
           "trainer": "森山英雄",
           "horseWeight": null,
-          "odds": 11.8,
+          "odds": 22.9,
           "recent": [
             {
               "fin": 7,
@@ -6464,7 +6464,7 @@ window.RACE_DATA = {
           "jockey": "渡辺竜也",
           "trainer": "笹野博司",
           "horseWeight": null,
-          "odds": 2.2,
+          "odds": 1.6,
           "recent": [
             {
               "fin": 5,
@@ -6528,7 +6528,7 @@ window.RACE_DATA = {
           "jockey": "向山牧",
           "trainer": "水野善太",
           "horseWeight": null,
-          "odds": 18.6,
+          "odds": 51.4,
           "recent": [
             {
               "fin": 12,
@@ -6594,7 +6594,7 @@ window.RACE_DATA = {
           "jockey": "筒井勇介",
           "trainer": "田口輝彦",
           "horseWeight": null,
-          "odds": 8.4,
+          "odds": 4.6,
           "recent": [
             {
               "fin": 3,
@@ -6658,7 +6658,7 @@ window.RACE_DATA = {
           "jockey": "細川智史",
           "trainer": "森山英雄",
           "horseWeight": null,
-          "odds": 16.0,
+          "odds": 32.6,
           "recent": [
             {
               "fin": 4,
@@ -6724,7 +6724,7 @@ window.RACE_DATA = {
           "jockey": "馬渕繁治",
           "trainer": "森山英雄",
           "horseWeight": null,
-          "odds": 8.9,
+          "odds": 15.2,
           "recent": [
             {
               "fin": 1,
@@ -6790,7 +6790,7 @@ window.RACE_DATA = {
           "jockey": "藤原幹生",
           "trainer": "加藤幸保",
           "horseWeight": null,
-          "odds": 5.6,
+          "odds": 8.0,
           "recent": [
             {
               "fin": 13,
@@ -6856,7 +6856,7 @@ window.RACE_DATA = {
           "jockey": "黒澤愛斗",
           "trainer": "森山英雄",
           "horseWeight": null,
-          "odds": 35.4,
+          "odds": 61.0,
           "recent": [
             {
               "fin": 3,
@@ -6914,7 +6914,7 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202647120410",
-      "oddsUpdatedAt": "14:50"
+      "oddsUpdatedAt": "15:00"
     },
     {
       "raceNo": 11,
@@ -8361,5 +8361,5 @@ window.RACE_DATA = {
       "raceId": "202647120412"
     }
   ],
-  "oddsUpdatedAt": "14:50"
+  "oddsUpdatedAt": "15:00"
 };
