@@ -2718,14 +2718,112 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202644120405",
-      "oddsUpdatedAt": "16:30"
+      "oddsUpdatedAt": "16:30",
+      "result": {
+        "order": [
+          9,
+          1,
+          11
+        ],
+        "payouts": {
+          "tansho": [
+            {
+              "comb": [
+                9
+              ],
+              "amount": 1320
+            }
+          ],
+          "fukusho": [
+            {
+              "comb": [
+                9
+              ],
+              "amount": 410
+            },
+            {
+              "comb": [
+                1
+              ],
+              "amount": 310
+            },
+            {
+              "comb": [
+                11
+              ],
+              "amount": 150
+            }
+          ],
+          "umaren": [
+            {
+              "comb": [
+                1,
+                9
+              ],
+              "amount": 7000
+            }
+          ],
+          "wide": [
+            {
+              "comb": [
+                1,
+                9
+              ],
+              "amount": 1960
+            },
+            {
+              "comb": [
+                9,
+                11
+              ],
+              "amount": 880
+            },
+            {
+              "comb": [
+                1,
+                11
+              ],
+              "amount": 710
+            }
+          ],
+          "umatan": [
+            {
+              "comb": [
+                9,
+                1
+              ],
+              "amount": 13410
+            }
+          ],
+          "sanrenpuku": [
+            {
+              "comb": [
+                1,
+                9,
+                11
+              ],
+              "amount": 7880
+            }
+          ],
+          "sanrentan": [
+            {
+              "comb": [
+                9,
+                1,
+                11
+              ],
+              "amount": 65420
+            }
+          ]
+        }
+      }
     },
     {
       "raceNo": 6,
       "name": "しながわ水族館35周年記念賞(C2四)",
       "distance": 1200,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "良",
       "startTime": "17:12",
       "grade": "サラ系一般 C2四",
       "meetingInfo": [
@@ -2744,7 +2842,7 @@ window.RACE_DATA = {
           "jockey": "東原悠善",
           "trainer": "庄子昭彦",
           "horseWeight": null,
-          "odds": 936.6,
+          "odds": 158.6,
           "recent": [
             {
               "fin": 8,
@@ -2806,7 +2904,7 @@ window.RACE_DATA = {
           "jockey": "杉山海波",
           "trainer": "高岩孝敏",
           "horseWeight": null,
-          "odds": 27.2,
+          "odds": 32.6,
           "recent": [
             {
               "fin": 2,
@@ -2872,7 +2970,7 @@ window.RACE_DATA = {
           "jockey": "野畑凌",
           "trainer": "栗田裕光",
           "horseWeight": null,
-          "odds": 30.3,
+          "odds": 29.2,
           "recent": [
             {
               "fin": 7,
@@ -2936,7 +3034,7 @@ window.RACE_DATA = {
           "jockey": "新原周馬",
           "trainer": "蛯名雄太",
           "horseWeight": null,
-          "odds": 6.9,
+          "odds": 6.5,
           "recent": [
             {
               "fin": 6,
@@ -3000,7 +3098,7 @@ window.RACE_DATA = {
           "jockey": "達城龍次",
           "trainer": "月岡健二",
           "horseWeight": null,
-          "odds": 10.5,
+          "odds": 4.5,
           "recent": [
             {
               "fin": 6,
@@ -3066,7 +3164,7 @@ window.RACE_DATA = {
           "jockey": "千田洋",
           "trainer": "松浦裕之",
           "horseWeight": null,
-          "odds": 21.9,
+          "odds": 34.1,
           "recent": [
             {
               "fin": 11,
@@ -3128,7 +3226,7 @@ window.RACE_DATA = {
           "jockey": "岡村健司",
           "trainer": "遠藤茂",
           "horseWeight": null,
-          "odds": 38.6,
+          "odds": 24.9,
           "recent": [
             {
               "fin": 3,
@@ -3192,7 +3290,7 @@ window.RACE_DATA = {
           "jockey": "木澤奨",
           "trainer": "村上頼章",
           "horseWeight": null,
-          "odds": 97.0,
+          "odds": 53.5,
           "recent": [
             {
               "fin": 9,
@@ -3258,7 +3356,7 @@ window.RACE_DATA = {
           "jockey": "西啓太",
           "trainer": "坂井英光",
           "horseWeight": null,
-          "odds": 1.9,
+          "odds": 2.4,
           "recent": [
             {
               "fin": 1,
@@ -3308,7 +3406,7 @@ window.RACE_DATA = {
           "jockey": "阿部龍",
           "trainer": "赤嶺亮",
           "horseWeight": null,
-          "odds": 27.0,
+          "odds": 18.3,
           "recent": [
             {
               "fin": 3,
@@ -3372,7 +3470,7 @@ window.RACE_DATA = {
           "jockey": "藤田凌",
           "trainer": "上杉昌宏",
           "horseWeight": null,
-          "odds": 15.4,
+          "odds": 46.2,
           "recent": [
             {
               "fin": 2,
@@ -3436,7 +3534,7 @@ window.RACE_DATA = {
           "jockey": "矢野貴之",
           "trainer": "佐野謙二",
           "horseWeight": null,
-          "odds": 6.5,
+          "odds": 8.1,
           "recent": [
             {
               "fin": 5,
@@ -3486,7 +3584,7 @@ window.RACE_DATA = {
           "jockey": "高橋優",
           "trainer": "渡辺和雄",
           "horseWeight": null,
-          "odds": 52.4,
+          "odds": 49.3,
           "recent": [
             {
               "fin": 11,
@@ -3548,7 +3646,7 @@ window.RACE_DATA = {
           "jockey": "藤本現暉",
           "trainer": "井上弘之",
           "horseWeight": null,
-          "odds": 22.3,
+          "odds": 10.6,
           "recent": [
             {
               "fin": 4,
@@ -3605,7 +3703,8 @@ window.RACE_DATA = {
           "style": "差"
         }
       ],
-      "raceId": "202644120406"
+      "raceId": "202644120406",
+      "oddsUpdatedAt": "16:50"
     },
     {
       "raceNo": 7,
@@ -7867,5 +7966,5 @@ window.RACE_DATA = {
       "raceId": "202644120412"
     }
   ],
-  "oddsUpdatedAt": "16:30"
+  "oddsUpdatedAt": "16:50"
 };
