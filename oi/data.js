@@ -8572,8 +8572,118 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202644120412",
-      "oddsUpdatedAt": "20:40"
+      "oddsUpdatedAt": "20:40",
+      "result": {
+        "order": [
+          3,
+          15,
+          13,
+          11,
+          14,
+          8,
+          9,
+          2,
+          12,
+          10,
+          6,
+          4,
+          1,
+          5,
+          7
+        ],
+        "payouts": {
+          "tansho": [
+            {
+              "comb": [
+                3
+              ],
+              "amount": 3620
+            }
+          ],
+          "fukusho": [
+            {
+              "comb": [
+                3
+              ],
+              "amount": 240
+            },
+            {
+              "comb": [
+                15
+              ],
+              "amount": 100
+            },
+            {
+              "comb": [
+                13
+              ],
+              "amount": 120
+            }
+          ],
+          "umaren": [
+            {
+              "comb": [
+                3,
+                15
+              ],
+              "amount": 1900
+            }
+          ],
+          "wide": [
+            {
+              "comb": [
+                3,
+                15
+              ],
+              "amount": 520
+            },
+            {
+              "comb": [
+                3,
+                13
+              ],
+              "amount": 570
+            },
+            {
+              "comb": [
+                13,
+                15
+              ],
+              "amount": 150
+            }
+          ],
+          "umatan": [
+            {
+              "comb": [
+                3,
+                15
+              ],
+              "amount": 9360
+            }
+          ],
+          "sanrenpuku": [
+            {
+              "comb": [
+                3,
+                13,
+                15
+              ],
+              "amount": 1190
+            }
+          ],
+          "sanrentan": [
+            {
+              "comb": [
+                3,
+                15,
+                13
+              ],
+              "amount": 30230
+            }
+          ]
+        }
+      }
     }
   ],
-  "oddsUpdatedAt": "20:40"
+  "oddsUpdatedAt": "21:10"
 };
