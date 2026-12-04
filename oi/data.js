@@ -1464,7 +1464,7 @@ window.RACE_DATA = {
       "name": "2歳新馬",
       "distance": 1400,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "良",
       "startTime": "15:35",
       "grade": "サラ系２歳 2歳",
       "meetingInfo": [
@@ -1496,7 +1496,7 @@ window.RACE_DATA = {
           "jockey": "藤田凌",
           "trainer": "鈴木啓之",
           "horseWeight": null,
-          "odds": 6.8,
+          "odds": 22.7,
           "recent": []
         },
         {
@@ -1509,7 +1509,7 @@ window.RACE_DATA = {
           "jockey": "和田譲治",
           "trainer": "福永敏",
           "horseWeight": null,
-          "odds": 5.8,
+          "odds": 11.8,
           "recent": []
         },
         {
@@ -1522,7 +1522,7 @@ window.RACE_DATA = {
           "jockey": "西啓太",
           "trainer": "堀千亜樹",
           "horseWeight": null,
-          "odds": 5.4,
+          "odds": 8.0,
           "recent": []
         },
         {
@@ -1535,7 +1535,7 @@ window.RACE_DATA = {
           "jockey": "笹川翼",
           "trainer": "福田真広",
           "horseWeight": null,
-          "odds": 4.1,
+          "odds": 4.2,
           "recent": []
         },
         {
@@ -1548,7 +1548,7 @@ window.RACE_DATA = {
           "jockey": "矢野貴之",
           "trainer": "佐野謙二",
           "horseWeight": null,
-          "odds": 7.3,
+          "odds": 3.3,
           "recent": []
         },
         {
@@ -1561,11 +1561,12 @@ window.RACE_DATA = {
           "jockey": "吉井章",
           "trainer": "荒山勝徳",
           "horseWeight": null,
-          "odds": 5.8,
+          "odds": 2.1,
           "recent": []
         }
       ],
-      "raceId": "202644120403"
+      "raceId": "202644120403",
+      "oddsUpdatedAt": "15:10"
     },
     {
       "raceNo": 4,
@@ -7569,5 +7570,5 @@ window.RACE_DATA = {
       "raceId": "202644120412"
     }
   ],
-  "oddsUpdatedAt": "15:00"
+  "oddsUpdatedAt": "15:10"
 };
