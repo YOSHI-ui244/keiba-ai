@@ -1670,14 +1670,109 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202644120403",
-      "oddsUpdatedAt": "15:30"
+      "oddsUpdatedAt": "15:30",
+      "result": {
+        "order": [
+          6,
+          7,
+          5,
+          2,
+          3,
+          4
+        ],
+        "payouts": {
+          "tansho": [
+            {
+              "comb": [
+                6
+              ],
+              "amount": 260
+            }
+          ],
+          "fukusho": [
+            {
+              "comb": [
+                6
+              ],
+              "amount": 130
+            },
+            {
+              "comb": [
+                7
+              ],
+              "amount": 110
+            }
+          ],
+          "umaren": [
+            {
+              "comb": [
+                6,
+                7
+              ],
+              "amount": 190
+            }
+          ],
+          "wide": [
+            {
+              "comb": [
+                6,
+                7
+              ],
+              "amount": 100
+            },
+            {
+              "comb": [
+                5,
+                6
+              ],
+              "amount": 140
+            },
+            {
+              "comb": [
+                5,
+                7
+              ],
+              "amount": 120
+            }
+          ],
+          "umatan": [
+            {
+              "comb": [
+                6,
+                7
+              ],
+              "amount": 520
+            }
+          ],
+          "sanrenpuku": [
+            {
+              "comb": [
+                5,
+                6,
+                7
+              ],
+              "amount": 160
+            }
+          ],
+          "sanrentan": [
+            {
+              "comb": [
+                6,
+                7,
+                5
+              ],
+              "amount": 970
+            }
+          ]
+        }
+      }
     },
     {
       "raceNo": 4,
       "name": "2歳新馬",
       "distance": 1200,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "良",
       "startTime": "16:07",
       "grade": "サラ系２歳 2歳",
       "meetingInfo": [
@@ -1696,7 +1791,7 @@ window.RACE_DATA = {
           "jockey": "本田正重",
           "trainer": "渡辺和雄",
           "horseWeight": null,
-          "odds": 4.6,
+          "odds": 7.0,
           "recent": []
         },
         {
@@ -1709,7 +1804,7 @@ window.RACE_DATA = {
           "jockey": "藤田凌",
           "trainer": "立花伸",
           "horseWeight": null,
-          "odds": 5.1,
+          "odds": 8.0,
           "recent": []
         },
         {
@@ -1722,7 +1817,7 @@ window.RACE_DATA = {
           "jockey": "高橋優",
           "trainer": "嶋田幸晴",
           "horseWeight": null,
-          "odds": 13.1,
+          "odds": 33.8,
           "recent": []
         },
         {
@@ -1735,7 +1830,7 @@ window.RACE_DATA = {
           "jockey": "笹川翼",
           "trainer": "米田英世",
           "horseWeight": null,
-          "odds": 4.5,
+          "odds": 4.0,
           "recent": []
         },
         {
@@ -1748,7 +1843,7 @@ window.RACE_DATA = {
           "jockey": "藤本現暉",
           "trainer": "蛯名雄太",
           "horseWeight": null,
-          "odds": 10.7,
+          "odds": 30.8,
           "recent": []
         },
         {
@@ -1761,7 +1856,7 @@ window.RACE_DATA = {
           "jockey": "吉井章",
           "trainer": "高橋清顕",
           "horseWeight": null,
-          "odds": 6.2,
+          "odds": 7.7,
           "recent": []
         },
         {
@@ -1774,11 +1869,12 @@ window.RACE_DATA = {
           "jockey": "矢野貴之",
           "trainer": "佐宗応和",
           "horseWeight": null,
-          "odds": 3.5,
+          "odds": 1.8,
           "recent": []
         }
       ],
-      "raceId": "202644120404"
+      "raceId": "202644120404",
+      "oddsUpdatedAt": "15:50"
     },
     {
       "raceNo": 5,
@@ -7674,5 +7770,5 @@ window.RACE_DATA = {
       "raceId": "202644120412"
     }
   ],
-  "oddsUpdatedAt": "15:30"
+  "oddsUpdatedAt": "15:50"
 };
