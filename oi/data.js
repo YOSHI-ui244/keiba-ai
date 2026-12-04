@@ -7619,7 +7619,7 @@ window.RACE_DATA = {
       "name": "しながわウェルビーイング賞競走(B3)",
       "distance": 1400,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "良",
       "startTime": "20:50",
       "grade": "サラ系一般 B3",
       "meetingInfo": [
@@ -7638,7 +7638,7 @@ window.RACE_DATA = {
           "jockey": "達城龍次",
           "trainer": "市村誠",
           "horseWeight": null,
-          "odds": 86.4,
+          "odds": 19.2,
           "recent": [
             {
               "fin": 6,
@@ -7704,7 +7704,7 @@ window.RACE_DATA = {
           "jockey": "西優哉",
           "trainer": "村上頼章",
           "horseWeight": null,
-          "odds": 35.1,
+          "odds": 42.0,
           "recent": [
             {
               "fin": 4,
@@ -7768,7 +7768,7 @@ window.RACE_DATA = {
           "jockey": "野畑凌",
           "trainer": "中道啓二",
           "horseWeight": null,
-          "odds": 35.8,
+          "odds": 21.1,
           "recent": [
             {
               "fin": 9,
@@ -7832,7 +7832,7 @@ window.RACE_DATA = {
           "jockey": "和田譲治",
           "trainer": "鷹見浩",
           "horseWeight": null,
-          "odds": 292.8,
+          "odds": 90.3,
           "recent": [
             {
               "fin": 6,
@@ -7898,7 +7898,7 @@ window.RACE_DATA = {
           "jockey": "東原悠善",
           "trainer": "井上弘之",
           "horseWeight": null,
-          "odds": 71.2,
+          "odds": 210.1,
           "recent": [
             {
               "fin": 3,
@@ -7960,7 +7960,7 @@ window.RACE_DATA = {
           "jockey": "安藤洋一",
           "trainer": "藤田輝信",
           "horseWeight": null,
-          "odds": 47.6,
+          "odds": 59.3,
           "recent": [
             {
               "fin": 9,
@@ -8022,7 +8022,7 @@ window.RACE_DATA = {
           "jockey": "江里口裕",
           "trainer": "上杉昌宏",
           "horseWeight": null,
-          "odds": 148.0,
+          "odds": 112.2,
           "recent": [
             {
               "fin": 5,
@@ -8088,7 +8088,7 @@ window.RACE_DATA = {
           "jockey": "山中悠希",
           "trainer": "中道啓二",
           "horseWeight": null,
-          "odds": 13.5,
+          "odds": 38.1,
           "recent": [
             {
               "fin": 3,
@@ -8154,7 +8154,7 @@ window.RACE_DATA = {
           "jockey": "藤本現暉",
           "trainer": "鷹見浩",
           "horseWeight": null,
-          "odds": 181.7,
+          "odds": 68.3,
           "recent": [
             {
               "fin": 4,
@@ -8220,7 +8220,7 @@ window.RACE_DATA = {
           "jockey": "中村尚平",
           "trainer": "井上弘之",
           "horseWeight": null,
-          "odds": 418.0,
+          "odds": 145.7,
           "recent": [
             {
               "fin": 5,
@@ -8284,7 +8284,7 @@ window.RACE_DATA = {
           "jockey": "西啓太",
           "trainer": "坂井英光",
           "horseWeight": null,
-          "odds": 6.7,
+          "odds": 7.7,
           "recent": [
             {
               "fin": 3,
@@ -8330,7 +8330,7 @@ window.RACE_DATA = {
           "jockey": "吉井章",
           "trainer": "鈴木啓之",
           "horseWeight": null,
-          "odds": 24.1,
+          "odds": 58.2,
           "recent": [
             {
               "fin": 4,
@@ -8394,7 +8394,7 @@ window.RACE_DATA = {
           "jockey": "本田正重",
           "trainer": "荒山勝徳",
           "horseWeight": null,
-          "odds": 2.5,
+          "odds": 2.8,
           "recent": [
             {
               "fin": 4,
@@ -8456,7 +8456,7 @@ window.RACE_DATA = {
           "jockey": "佐野遥久",
           "trainer": "須田和伸",
           "horseWeight": null,
-          "odds": 91.8,
+          "odds": 39.3,
           "recent": [
             {
               "fin": 4,
@@ -8520,7 +8520,7 @@ window.RACE_DATA = {
           "jockey": "笹川翼",
           "trainer": "藤田輝信",
           "horseWeight": null,
-          "odds": 2.2,
+          "odds": 1.9,
           "recent": [
             {
               "fin": 1,
@@ -8571,8 +8571,9 @@ window.RACE_DATA = {
           "style": "先"
         }
       ],
-      "raceId": "202644120412"
+      "raceId": "202644120412",
+      "oddsUpdatedAt": "20:30"
     }
   ],
-  "oddsUpdatedAt": "20:20"
+  "oddsUpdatedAt": "20:30"
 };
