@@ -772,7 +772,7 @@ window.RACE_DATA = {
           "jockey": "竹吉徹",
           "trainer": "山田徹",
           "horseWeight": null,
-          "odds": 16.6,
+          "odds": 27.3,
           "recent": [
             {
               "fin": 18,
@@ -804,7 +804,7 @@ window.RACE_DATA = {
           "jockey": "田中直人",
           "trainer": "倉富隆一",
           "horseWeight": null,
-          "odds": 25.1,
+          "odds": 22.2,
           "recent": [
             {
               "fin": 15,
@@ -830,7 +830,7 @@ window.RACE_DATA = {
           "jockey": "長谷川蓮",
           "trainer": "池田忠好",
           "horseWeight": null,
-          "odds": 36.8,
+          "odds": 36.6,
           "recent": [
             {
               "fin": 18,
@@ -862,7 +862,7 @@ window.RACE_DATA = {
           "jockey": "出水拓人",
           "trainer": "中川竜馬",
           "horseWeight": null,
-          "odds": 5.5,
+          "odds": 3.9,
           "recent": [
             {
               "fin": 14,
@@ -924,7 +924,7 @@ window.RACE_DATA = {
           "jockey": "松井伸也",
           "trainer": "渡辺博文",
           "horseWeight": null,
-          "odds": 27.8,
+          "odds": 22.7,
           "recent": [
             {
               "fin": 14,
@@ -962,7 +962,7 @@ window.RACE_DATA = {
           "jockey": "山口勲",
           "trainer": "倉富隆一",
           "horseWeight": null,
-          "odds": 1.6,
+          "odds": 2.5,
           "recent": [
             {
               "fin": 14,
@@ -1006,7 +1006,7 @@ window.RACE_DATA = {
           "jockey": "加茂飛翔",
           "trainer": "大島静夫",
           "horseWeight": null,
-          "odds": 6.5,
+          "odds": 4.1,
           "recent": [
             {
               "fin": 13,
@@ -1068,7 +1068,7 @@ window.RACE_DATA = {
           "jockey": "小松丈二",
           "trainer": "柳井宏之",
           "horseWeight": null,
-          "odds": 21.0,
+          "odds": 18.4,
           "recent": [
             {
               "fin": 11,
@@ -1112,7 +1112,7 @@ window.RACE_DATA = {
           "jockey": "石川慎将",
           "trainer": "平山宏秀",
           "horseWeight": null,
-          "odds": 11.4,
+          "odds": 6.3,
           "recent": [
             {
               "fin": 2,
@@ -1170,7 +1170,7 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202655120502",
-      "oddsUpdatedAt": "15:00"
+      "oddsUpdatedAt": "15:10"
     },
     {
       "raceNo": 3,
@@ -7071,5 +7071,5 @@ window.RACE_DATA = {
       "raceId": "202655120512"
     }
   ],
-  "oddsUpdatedAt": "15:00"
+  "oddsUpdatedAt": "15:10"
 };
