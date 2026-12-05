@@ -673,7 +673,7 @@ window.RACE_DATA = {
           "jockey": "多田羅誠",
           "trainer": "田中譲二",
           "horseWeight": null,
-          "odds": 7.3,
+          "odds": 8.5,
           "recent": [
             {
               "fin": 8,
@@ -729,7 +729,7 @@ window.RACE_DATA = {
           "jockey": "濱尚美",
           "trainer": "那俄性哲",
           "horseWeight": null,
-          "odds": 16.3,
+          "odds": 11.6,
           "recent": [
             {
               "fin": 15,
@@ -791,7 +791,7 @@ window.RACE_DATA = {
           "jockey": "城野慈尚",
           "trainer": "西川敏弘",
           "horseWeight": null,
-          "odds": 6.9,
+          "odds": 6.2,
           "recent": [
             {
               "fin": 2,
@@ -895,7 +895,7 @@ window.RACE_DATA = {
           "jockey": "山崎雅由",
           "trainer": "嬉勝則",
           "horseWeight": null,
-          "odds": 11.6,
+          "odds": 12.8,
           "recent": [
             {
               "fin": 5,
@@ -945,7 +945,7 @@ window.RACE_DATA = {
           "jockey": "塚本直之",
           "trainer": "田中譲二",
           "horseWeight": null,
-          "odds": 28.2,
+          "odds": 32.8,
           "recent": [
             {
               "fin": 10,
@@ -989,7 +989,7 @@ window.RACE_DATA = {
           "jockey": "井上瑛太",
           "trainer": "目迫大輔",
           "horseWeight": null,
-          "odds": 1.9,
+          "odds": 2.0,
           "recent": [
             {
               "fin": 17,
@@ -1051,7 +1051,7 @@ window.RACE_DATA = {
           "jockey": "岡遼太郎",
           "trainer": "那俄性哲",
           "horseWeight": null,
-          "odds": 12.3,
+          "odds": 9.8,
           "recent": [
             {
               "fin": 7,
@@ -1139,7 +1139,7 @@ window.RACE_DATA = {
           "jockey": "西森将司",
           "trainer": "嬉勝則",
           "horseWeight": null,
-          "odds": 88.0,
+          "odds": 96.0,
           "recent": [
             {
               "fin": 9,
@@ -1205,7 +1205,7 @@ window.RACE_DATA = {
           "jockey": "岡村卓弥",
           "trainer": "田中譲二",
           "horseWeight": null,
-          "odds": 36.0,
+          "odds": 32.8,
           "recent": [
             {
               "fin": 9,
@@ -1259,7 +1259,7 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202654120502",
-      "oddsUpdatedAt": "15:10"
+      "oddsUpdatedAt": "15:20"
     },
     {
       "raceNo": 3,
@@ -7793,5 +7793,5 @@ window.RACE_DATA = {
       "raceId": "202654120512"
     }
   ],
-  "oddsUpdatedAt": "15:10"
+  "oddsUpdatedAt": "15:20"
 };
