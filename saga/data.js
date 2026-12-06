@@ -4764,7 +4764,7 @@ window.RACE_DATA = {
       "name": "ローズ特別(B)",
       "distance": 1400,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "不",
       "startTime": "20:10",
       "grade": "サラ系一般 B",
       "meetingInfo": [
@@ -5338,7 +5338,8 @@ window.RACE_DATA = {
           "style": "逃"
         }
       ],
-      "raceId": "202655120610"
+      "raceId": "202655120610",
+      "oddsUpdatedAt": "19:50"
     },
     {
       "raceNo": 11,
@@ -6200,5 +6201,5 @@ window.RACE_DATA = {
       "raceId": "202655120611"
     }
   ],
-  "oddsUpdatedAt": "19:30"
+  "oddsUpdatedAt": "19:50"
 };
