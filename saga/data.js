@@ -1774,7 +1774,7 @@ window.RACE_DATA = {
           "jockey": "中山蓮王",
           "trainer": "矢野久美",
           "horseWeight": null,
-          "odds": 35.6,
+          "odds": 52.7,
           "recent": [
             {
               "fin": 15,
@@ -1806,7 +1806,7 @@ window.RACE_DATA = {
           "jockey": "青海大樹",
           "trainer": "三小田幸",
           "horseWeight": null,
-          "odds": 54.1,
+          "odds": 91.4,
           "recent": [
             {
               "fin": 11,
@@ -1872,7 +1872,7 @@ window.RACE_DATA = {
           "jockey": "金山昇馬",
           "trainer": "三小田幸",
           "horseWeight": null,
-          "odds": 76.7,
+          "odds": 118.1,
           "recent": [
             {
               "fin": 6,
@@ -1936,7 +1936,7 @@ window.RACE_DATA = {
           "jockey": "飛田愛斗",
           "trainer": "九日俊光",
           "horseWeight": null,
-          "odds": 4.2,
+          "odds": 5.0,
           "recent": [
             {
               "fin": 11,
@@ -1962,7 +1962,7 @@ window.RACE_DATA = {
           "jockey": "山下裕貴",
           "trainer": "九日俊光",
           "horseWeight": null,
-          "odds": 7.8,
+          "odds": 6.0,
           "recent": [
             {
               "fin": 13,
@@ -2024,7 +2024,7 @@ window.RACE_DATA = {
           "jockey": "竹吉徹",
           "trainer": "池田忠好",
           "horseWeight": null,
-          "odds": 30.6,
+          "odds": 36.0,
           "recent": [
             {
               "fin": 2,
@@ -2090,7 +2090,7 @@ window.RACE_DATA = {
           "jockey": "川島拓",
           "trainer": "土井道隆",
           "horseWeight": null,
-          "odds": 68.3,
+          "odds": 82.0,
           "recent": [
             {
               "fin": 8,
@@ -2164,7 +2164,7 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202655120604",
-      "oddsUpdatedAt": "16:40"
+      "oddsUpdatedAt": "16:50"
     },
     {
       "raceNo": 5,
@@ -6195,5 +6195,5 @@ window.RACE_DATA = {
       "raceId": "202655120611"
     }
   ],
-  "oddsUpdatedAt": "16:40"
+  "oddsUpdatedAt": "16:50"
 };
