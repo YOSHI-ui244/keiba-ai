@@ -3232,7 +3232,7 @@ window.RACE_DATA = {
       "name": "C3ー14",
       "distance": 1300,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "不",
       "startTime": "17:40",
       "grade": "サラ系一般 C3",
       "meetingInfo": [
@@ -3824,7 +3824,8 @@ window.RACE_DATA = {
           "style": "先"
         }
       ],
-      "raceId": "202654120606"
+      "raceId": "202654120606",
+      "oddsUpdatedAt": "17:20"
     },
     {
       "raceNo": 7,
@@ -7009,5 +7010,5 @@ window.RACE_DATA = {
       "raceId": "202654120612"
     }
   ],
-  "oddsUpdatedAt": "17:00"
+  "oddsUpdatedAt": "17:20"
 };
