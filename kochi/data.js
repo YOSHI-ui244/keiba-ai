@@ -5666,7 +5666,7 @@ window.RACE_DATA = {
       "name": "Aー2",
       "distance": 1600,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "不",
       "startTime": "20:20",
       "grade": "サラ系一般 A",
       "meetingInfo": [
@@ -6384,7 +6384,8 @@ window.RACE_DATA = {
           "style": "先"
         }
       ],
-      "raceId": "202654120611"
+      "raceId": "202654120611",
+      "oddsUpdatedAt": "20:00"
     },
     {
       "raceNo": 12,
@@ -7014,5 +7015,5 @@ window.RACE_DATA = {
       "raceId": "202654120612"
     }
   ],
-  "oddsUpdatedAt": "19:40"
+  "oddsUpdatedAt": "20:00"
 };
