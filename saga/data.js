@@ -3486,7 +3486,7 @@ window.RACE_DATA = {
       "name": "天山を駆け抜けろ!感動のOGI(C1)",
       "distance": 1300,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "不",
       "startTime": "19:10",
       "grade": "サラ系一般 C1",
       "meetingInfo": [
@@ -4152,7 +4152,8 @@ window.RACE_DATA = {
           "style": "差"
         }
       ],
-      "raceId": "202655120608"
+      "raceId": "202655120608",
+      "oddsUpdatedAt": "18:50"
     },
     {
       "raceNo": 9,
@@ -6198,5 +6199,5 @@ window.RACE_DATA = {
       "raceId": "202655120611"
     }
   ],
-  "oddsUpdatedAt": "18:30"
+  "oddsUpdatedAt": "18:50"
 };
