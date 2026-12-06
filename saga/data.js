@@ -1649,7 +1649,7 @@ window.RACE_DATA = {
       "name": "C2ー13組",
       "distance": 1400,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "不",
       "startTime": "16:55",
       "grade": "サラ系一般 C2",
       "meetingInfo": [
@@ -1668,7 +1668,7 @@ window.RACE_DATA = {
           "jockey": "中山蓮王",
           "trainer": "矢野久美",
           "horseWeight": null,
-          "odds": null,
+          "odds": 33.9,
           "recent": [
             {
               "fin": 15,
@@ -1700,7 +1700,7 @@ window.RACE_DATA = {
           "jockey": "青海大樹",
           "trainer": "三小田幸",
           "horseWeight": null,
-          "odds": null,
+          "odds": 45.8,
           "recent": [
             {
               "fin": 11,
@@ -1766,7 +1766,7 @@ window.RACE_DATA = {
           "jockey": "金山昇馬",
           "trainer": "三小田幸",
           "horseWeight": null,
-          "odds": null,
+          "odds": 42.4,
           "recent": [
             {
               "fin": 6,
@@ -1830,7 +1830,7 @@ window.RACE_DATA = {
           "jockey": "飛田愛斗",
           "trainer": "九日俊光",
           "horseWeight": null,
-          "odds": null,
+          "odds": 6.9,
           "recent": [
             {
               "fin": 11,
@@ -1856,7 +1856,7 @@ window.RACE_DATA = {
           "jockey": "山下裕貴",
           "trainer": "九日俊光",
           "horseWeight": null,
-          "odds": null,
+          "odds": 7.0,
           "recent": [
             {
               "fin": 13,
@@ -1918,7 +1918,7 @@ window.RACE_DATA = {
           "jockey": "竹吉徹",
           "trainer": "池田忠好",
           "horseWeight": null,
-          "odds": null,
+          "odds": 22.0,
           "recent": [
             {
               "fin": 2,
@@ -1984,7 +1984,7 @@ window.RACE_DATA = {
           "jockey": "川島拓",
           "trainer": "土井道隆",
           "horseWeight": null,
-          "odds": null,
+          "odds": 51.3,
           "recent": [
             {
               "fin": 8,
@@ -2046,7 +2046,7 @@ window.RACE_DATA = {
           "jockey": "永野猛蔵",
           "trainer": "真島二也",
           "horseWeight": null,
-          "odds": null,
+          "odds": 1.2,
           "recent": [
             {
               "fin": 5,
@@ -2057,7 +2057,8 @@ window.RACE_DATA = {
           ]
         }
       ],
-      "raceId": "202655120604"
+      "raceId": "202655120604",
+      "oddsUpdatedAt": "16:30"
     },
     {
       "raceNo": 5,
@@ -6088,5 +6089,5 @@ window.RACE_DATA = {
       "raceId": "202655120611"
     }
   ],
-  "oddsUpdatedAt": "16:20"
+  "oddsUpdatedAt": "16:30"
 };
