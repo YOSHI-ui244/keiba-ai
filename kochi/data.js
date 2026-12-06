@@ -7013,8 +7013,8 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202654120612",
-      "oddsUpdatedAt": "20:30"
+      "oddsUpdatedAt": "20:40"
     }
   ],
-  "oddsUpdatedAt": "20:30"
+  "oddsUpdatedAt": "20:40"
 };
