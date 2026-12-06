@@ -5346,7 +5346,7 @@ window.RACE_DATA = {
       "name": "SAGAリベンジャーズ極選(C2)",
       "distance": 1400,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "不",
       "startTime": "20:40",
       "grade": "サラ系一般 C2",
       "meetingInfo": [
@@ -6198,8 +6198,9 @@ window.RACE_DATA = {
           "style": "追"
         }
       ],
-      "raceId": "202655120611"
+      "raceId": "202655120611",
+      "oddsUpdatedAt": "20:20"
     }
   ],
-  "oddsUpdatedAt": "20:00"
+  "oddsUpdatedAt": "20:20"
 };
