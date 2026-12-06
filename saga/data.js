@@ -2962,7 +2962,7 @@ window.RACE_DATA = {
       "name": "C1ー6組",
       "distance": 1300,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "不",
       "startTime": "18:40",
       "grade": "サラ系一般 C1",
       "meetingInfo": [
@@ -3478,7 +3478,8 @@ window.RACE_DATA = {
           "style": "差"
         }
       ],
-      "raceId": "202655120607"
+      "raceId": "202655120607",
+      "oddsUpdatedAt": "18:20"
     },
     {
       "raceNo": 8,
@@ -6197,5 +6198,5 @@ window.RACE_DATA = {
       "raceId": "202655120611"
     }
   ],
-  "oddsUpdatedAt": "18:00"
+  "oddsUpdatedAt": "18:20"
 };
