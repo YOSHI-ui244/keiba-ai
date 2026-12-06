@@ -3832,7 +3832,7 @@ window.RACE_DATA = {
       "name": "奴草特別(2歳)",
       "distance": 1300,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "不",
       "startTime": "18:15",
       "grade": "サラ系２歳 2歳",
       "meetingInfo": [
@@ -4006,7 +4006,8 @@ window.RACE_DATA = {
           "recent": []
         }
       ],
-      "raceId": "202654120607"
+      "raceId": "202654120607",
+      "oddsUpdatedAt": "17:50"
     },
     {
       "raceNo": 8,
@@ -7010,5 +7011,5 @@ window.RACE_DATA = {
       "raceId": "202654120612"
     }
   ],
-  "oddsUpdatedAt": "17:30"
+  "oddsUpdatedAt": "17:50"
 };
