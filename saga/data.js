@@ -4160,7 +4160,7 @@ window.RACE_DATA = {
       "name": "音の日賞(A2)",
       "distance": 1400,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "不",
       "startTime": "19:40",
       "grade": "サラ系一般 A2",
       "meetingInfo": [
@@ -4756,7 +4756,8 @@ window.RACE_DATA = {
           "style": "先"
         }
       ],
-      "raceId": "202655120609"
+      "raceId": "202655120609",
+      "oddsUpdatedAt": "19:20"
     },
     {
       "raceNo": 10,
@@ -6199,5 +6200,5 @@ window.RACE_DATA = {
       "raceId": "202655120611"
     }
   ],
-  "oddsUpdatedAt": "19:00"
+  "oddsUpdatedAt": "19:20"
 };
