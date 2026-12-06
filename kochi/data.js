@@ -6392,7 +6392,7 @@ window.RACE_DATA = {
       "name": "ファイナルレース(C3)",
       "distance": 1300,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "不",
       "startTime": "20:50",
       "grade": "サラ系一般 C3",
       "meetingInfo": [
@@ -7012,8 +7012,9 @@ window.RACE_DATA = {
           ]
         }
       ],
-      "raceId": "202654120612"
+      "raceId": "202654120612",
+      "oddsUpdatedAt": "20:30"
     }
   ],
-  "oddsUpdatedAt": "20:10"
+  "oddsUpdatedAt": "20:30"
 };

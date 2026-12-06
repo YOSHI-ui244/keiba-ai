@@ -6199,8 +6199,8 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202655120611",
-      "oddsUpdatedAt": "20:20"
+      "oddsUpdatedAt": "20:30"
     }
   ],
-  "oddsUpdatedAt": "20:20"
+  "oddsUpdatedAt": "20:30"
 };
