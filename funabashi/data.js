@@ -5793,14 +5793,112 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202643120809",
-      "oddsUpdatedAt": "18:40"
+      "oddsUpdatedAt": "18:40",
+      "result": {
+        "order": [
+          10,
+          8,
+          3
+        ],
+        "payouts": {
+          "tansho": [
+            {
+              "comb": [
+                10
+              ],
+              "amount": 150
+            }
+          ],
+          "fukusho": [
+            {
+              "comb": [
+                10
+              ],
+              "amount": 120
+            },
+            {
+              "comb": [
+                8
+              ],
+              "amount": 370
+            },
+            {
+              "comb": [
+                3
+              ],
+              "amount": 310
+            }
+          ],
+          "umaren": [
+            {
+              "comb": [
+                8,
+                10
+              ],
+              "amount": 1230
+            }
+          ],
+          "wide": [
+            {
+              "comb": [
+                8,
+                10
+              ],
+              "amount": 490
+            },
+            {
+              "comb": [
+                3,
+                10
+              ],
+              "amount": 440
+            },
+            {
+              "comb": [
+                3,
+                8
+              ],
+              "amount": 2120
+            }
+          ],
+          "umatan": [
+            {
+              "comb": [
+                10,
+                8
+              ],
+              "amount": 1370
+            }
+          ],
+          "sanrenpuku": [
+            {
+              "comb": [
+                3,
+                8,
+                10
+              ],
+              "amount": 4640
+            }
+          ],
+          "sanrentan": [
+            {
+              "comb": [
+                10,
+                8,
+                3
+              ],
+              "amount": 10640
+            }
+          ]
+        }
+      }
     },
     {
       "raceNo": 10,
       "name": "ディセンバー特別(B3)",
       "distance": 1600,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "重",
       "startTime": "19:25",
       "grade": "サラ系一般 B3",
       "meetingInfo": [
@@ -5819,7 +5917,7 @@ window.RACE_DATA = {
           "jockey": "及川烈",
           "trainer": "酒井一則",
           "horseWeight": null,
-          "odds": 952.9,
+          "odds": 89.4,
           "recent": [
             {
               "fin": 12,
@@ -5881,7 +5979,7 @@ window.RACE_DATA = {
           "jockey": "保園翔也",
           "trainer": "川島正一",
           "horseWeight": null,
-          "odds": 28.5,
+          "odds": 17.7,
           "recent": [
             {
               "fin": 7,
@@ -5943,7 +6041,7 @@ window.RACE_DATA = {
           "jockey": "本橋孝太",
           "trainer": "渡辺貴光",
           "horseWeight": null,
-          "odds": 295.3,
+          "odds": 102.0,
           "recent": [
             {
               "fin": 9,
@@ -6007,7 +6105,7 @@ window.RACE_DATA = {
           "jockey": "菅原吏久",
           "trainer": "新井清重",
           "horseWeight": null,
-          "odds": 273.6,
+          "odds": 71.3,
           "recent": [
             {
               "fin": 8,
@@ -6073,7 +6171,7 @@ window.RACE_DATA = {
           "jockey": "山口達弥",
           "trainer": "林正人",
           "horseWeight": null,
-          "odds": 8.8,
+          "odds": 5.6,
           "recent": [
             {
               "fin": 5,
@@ -6135,7 +6233,7 @@ window.RACE_DATA = {
           "jockey": "椿聡太",
           "trainer": "山田信大",
           "horseWeight": null,
-          "odds": 364.9,
+          "odds": 117.3,
           "recent": [
             {
               "fin": 11,
@@ -6197,7 +6295,7 @@ window.RACE_DATA = {
           "jockey": "本田正重",
           "trainer": "渡辺貴光",
           "horseWeight": null,
-          "odds": 14.5,
+          "odds": 19.9,
           "recent": [
             {
               "fin": 3,
@@ -6261,7 +6359,7 @@ window.RACE_DATA = {
           "jockey": "木間塚龍",
           "trainer": "矢野義幸",
           "horseWeight": null,
-          "odds": 146.1,
+          "odds": 81.4,
           "recent": [
             {
               "fin": 9,
@@ -6323,7 +6421,7 @@ window.RACE_DATA = {
           "jockey": "秋元耕成",
           "trainer": "藪口一麻",
           "horseWeight": null,
-          "odds": 45.4,
+          "odds": 60.9,
           "recent": [
             {
               "fin": 4,
@@ -6389,7 +6487,7 @@ window.RACE_DATA = {
           "jockey": "笠野雄大",
           "trainer": "稲益貴弘",
           "horseWeight": null,
-          "odds": 1.1,
+          "odds": 1.2,
           "recent": [
             {
               "fin": 1,
@@ -6445,7 +6543,7 @@ window.RACE_DATA = {
           "jockey": "西啓太",
           "trainer": "渡辺貴光",
           "horseWeight": null,
-          "odds": 97.4,
+          "odds": 75.2,
           "recent": [
             {
               "fin": 6,
@@ -6509,7 +6607,7 @@ window.RACE_DATA = {
           "jockey": "中山遥人",
           "trainer": "佐々木功",
           "horseWeight": null,
-          "odds": 24.0,
+          "odds": 27.5,
           "recent": [
             {
               "fin": 8,
@@ -6573,7 +6671,7 @@ window.RACE_DATA = {
           "jockey": "吉留孝司",
           "trainer": "藪口一麻",
           "horseWeight": null,
-          "odds": 208.5,
+          "odds": 129.9,
           "recent": [
             {
               "fin": 10,
@@ -6635,7 +6733,7 @@ window.RACE_DATA = {
           "jockey": "福原杏",
           "trainer": "水野貴史",
           "horseWeight": null,
-          "odds": 33.6,
+          "odds": 26.6,
           "recent": [
             {
               "fin": 10,
@@ -6692,7 +6790,8 @@ window.RACE_DATA = {
           "style": "先"
         }
       ],
-      "raceId": "202643120810"
+      "raceId": "202643120810",
+      "oddsUpdatedAt": "19:00"
     },
     {
       "raceNo": 11,
@@ -7881,5 +7980,5 @@ window.RACE_DATA = {
       "raceId": "202643120812"
     }
   ],
-  "oddsUpdatedAt": "18:40"
+  "oddsUpdatedAt": "19:00"
 };
