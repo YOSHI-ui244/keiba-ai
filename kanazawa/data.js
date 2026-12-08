@@ -5719,7 +5719,7 @@ window.RACE_DATA = {
       "name": "金沢競馬で目指せ初勝利☆(C2)",
       "distance": 1400,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "不",
       "startTime": "20:40",
       "grade": "サラ系４歳以上 C2",
       "meetingInfo": [
@@ -5738,7 +5738,7 @@ window.RACE_DATA = {
           "jockey": "浅野登生",
           "trainer": "宗綱泰彦",
           "horseWeight": null,
-          "odds": 32.3,
+          "odds": 49.6,
           "recent": [
             {
               "fin": 8,
@@ -5804,7 +5804,7 @@ window.RACE_DATA = {
           "jockey": "甲賀弘隆",
           "trainer": "高橋優子",
           "horseWeight": null,
-          "odds": 95.0,
+          "odds": 110.6,
           "recent": [
             {
               "fin": 10,
@@ -5870,7 +5870,7 @@ window.RACE_DATA = {
           "jockey": "栗原大河",
           "trainer": "堀場裕充",
           "horseWeight": null,
-          "odds": 17.2,
+          "odds": 10.1,
           "recent": [
             {
               "fin": 6,
@@ -5934,7 +5934,7 @@ window.RACE_DATA = {
           "jockey": "田知弘久",
           "trainer": "吉井一良",
           "horseWeight": null,
-          "odds": 205.9,
+          "odds": 121.0,
           "recent": [
             {
               "fin": 10,
@@ -6000,7 +6000,7 @@ window.RACE_DATA = {
           "jockey": "柴田勇真",
           "trainer": "中川雅之",
           "horseWeight": null,
-          "odds": 65.5,
+          "odds": 79.8,
           "recent": [
             {
               "fin": 7,
@@ -6130,7 +6130,7 @@ window.RACE_DATA = {
           "jockey": "吉田晃浩",
           "trainer": "高橋優子",
           "horseWeight": null,
-          "odds": 6.2,
+          "odds": 19.5,
           "recent": [
             {
               "fin": 12,
@@ -6192,7 +6192,7 @@ window.RACE_DATA = {
           "jockey": "松戸政也",
           "trainer": "宗綱泰彦",
           "horseWeight": null,
-          "odds": 10.8,
+          "odds": 19.8,
           "recent": [
             {
               "fin": 6,
@@ -6258,7 +6258,7 @@ window.RACE_DATA = {
           "jockey": "魚住謙心",
           "trainer": "鋤田誠二",
           "horseWeight": null,
-          "odds": 23.0,
+          "odds": 26.9,
           "recent": [
             {
               "fin": 5,
@@ -6322,7 +6322,7 @@ window.RACE_DATA = {
           "jockey": "服部大地",
           "trainer": "川添明弘",
           "horseWeight": null,
-          "odds": 73.2,
+          "odds": 84.1,
           "recent": [
             {
               "fin": 10,
@@ -6357,8 +6357,9 @@ window.RACE_DATA = {
           ]
         }
       ],
-      "raceId": "202646120811"
+      "raceId": "202646120811",
+      "oddsUpdatedAt": "20:20"
     }
   ],
-  "oddsUpdatedAt": "20:10"
+  "oddsUpdatedAt": "20:20"
 };
