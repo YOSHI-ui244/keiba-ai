@@ -1,20 +1,20 @@
 // このファイルは fetch_data.py により自動生成されています
-// 取得日時: 2026-12-06 12:01
+// 取得日時: 2026-12-08 09:32
 window.RACE_DATA = {
   "venue": "名古屋競馬場",
   "date": "2026年12月7日(月)",
   "meeting": "第18回 名古屋開催 1日目",
-  "fetchedAt": "2026-12-06 12:01",
+  "fetchedAt": "2026-12-08 09:32",
   "source": "netkeiba",
-  "isArchive": false,
-  "isPreview": true,
+  "isArchive": true,
+  "isPreview": false,
   "races": [
     {
       "raceNo": 1,
       "name": "2歳疾風戦",
       "distance": 920,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "重",
       "startTime": "14:25",
       "grade": "サラ系２歳 2歳",
       "meetingInfo": [
@@ -32,8 +32,8 @@ window.RACE_DATA = {
           "weight": 53.0,
           "jockey": "木之前葵",
           "trainer": "塚田隆男",
-          "horseWeight": null,
-          "odds": 30.5,
+          "horseWeight": 390,
+          "odds": 172.1,
           "recent": []
         },
         {
@@ -45,8 +45,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "今井貴大",
           "trainer": "井手上慎",
-          "horseWeight": null,
-          "odds": 6.6,
+          "horseWeight": 410,
+          "odds": 5.8,
           "recent": []
         },
         {
@@ -55,11 +55,11 @@ window.RACE_DATA = {
           "name": "セプテンバームーン",
           "horseId": "2024104879",
           "sexAge": "牝2",
-          "weight": 55.0,
-          "jockey": "村上弘樹",
+          "weight": 3.0,
+          "jockey": "",
           "trainer": "榎屋充",
           "horseWeight": null,
-          "odds": 33.3,
+          "odds": null,
           "recent": []
         },
         {
@@ -71,8 +71,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "加藤利征",
           "trainer": "塚田隆男",
-          "horseWeight": null,
-          "odds": 49.0,
+          "horseWeight": 399,
+          "odds": 68.7,
           "recent": []
         },
         {
@@ -84,8 +84,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "渡辺竜也",
           "trainer": "宮下瞳",
-          "horseWeight": null,
-          "odds": 16.7,
+          "horseWeight": 416,
+          "odds": 14.2,
           "recent": [
             {
               "fin": 8,
@@ -106,8 +106,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "細川智史",
           "trainer": "服部功",
-          "horseWeight": null,
-          "odds": 15.1,
+          "horseWeight": 415,
+          "odds": 36.9,
           "recent": [
             {
               "fin": 8,
@@ -140,8 +140,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "大畑慧悟",
           "trainer": "塚田隆男",
-          "horseWeight": null,
-          "odds": 3.2,
+          "horseWeight": 463,
+          "odds": 6.5,
           "recent": []
         },
         {
@@ -153,8 +153,8 @@ window.RACE_DATA = {
           "weight": 53.0,
           "jockey": "近藤颯羽",
           "trainer": "坂口義幸",
-          "horseWeight": null,
-          "odds": 12.5,
+          "horseWeight": 436,
+          "odds": 7.1,
           "recent": []
         },
         {
@@ -166,8 +166,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "望月洵輝",
           "trainer": "井上哲",
-          "horseWeight": null,
-          "odds": 31.9,
+          "horseWeight": 391,
+          "odds": 95.1,
           "recent": []
         },
         {
@@ -179,8 +179,8 @@ window.RACE_DATA = {
           "weight": 56.0,
           "jockey": "大畑雅章",
           "trainer": "今津博之",
-          "horseWeight": null,
-          "odds": 11.4,
+          "horseWeight": 482,
+          "odds": 7.7,
           "recent": []
         },
         {
@@ -192,8 +192,8 @@ window.RACE_DATA = {
           "weight": 56.0,
           "jockey": "塚本征吾",
           "trainer": "今津勝之",
-          "horseWeight": null,
-          "odds": 4.1,
+          "horseWeight": 443,
+          "odds": 2.1,
           "recent": []
         },
         {
@@ -205,19 +205,125 @@ window.RACE_DATA = {
           "weight": 52.0,
           "jockey": "小笠原羚",
           "trainer": "服部功",
-          "horseWeight": null,
-          "odds": 7.5,
+          "horseWeight": 414,
+          "odds": 15.2,
           "recent": []
         }
       ],
-      "raceId": "202648120701"
+      "raceId": "202648120701",
+      "result": {
+        "order": [
+          8,
+          11,
+          7,
+          4,
+          5,
+          6,
+          2,
+          10,
+          12,
+          9,
+          1
+        ],
+        "payouts": {
+          "tansho": [
+            {
+              "comb": [
+                8
+              ],
+              "amount": 710
+            }
+          ],
+          "fukusho": [
+            {
+              "comb": [
+                8
+              ],
+              "amount": 200
+            },
+            {
+              "comb": [
+                11
+              ],
+              "amount": 120
+            },
+            {
+              "comb": [
+                7
+              ],
+              "amount": 130
+            }
+          ],
+          "umaren": [
+            {
+              "comb": [
+                8,
+                11
+              ],
+              "amount": 720
+            }
+          ],
+          "wide": [
+            {
+              "comb": [
+                8,
+                11
+              ],
+              "amount": 280
+            },
+            {
+              "comb": [
+                7,
+                8
+              ],
+              "amount": 500
+            },
+            {
+              "comb": [
+                7,
+                11
+              ],
+              "amount": 210
+            }
+          ],
+          "umatan": [
+            {
+              "comb": [
+                8,
+                11
+              ],
+              "amount": 1820
+            }
+          ],
+          "sanrenpuku": [
+            {
+              "comb": [
+                7,
+                8,
+                11
+              ],
+              "amount": 930
+            }
+          ],
+          "sanrentan": [
+            {
+              "comb": [
+                8,
+                11,
+                7
+              ],
+              "amount": 6140
+            }
+          ]
+        }
+      }
     },
     {
       "raceNo": 2,
       "name": "C29組",
       "distance": 1500,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "重",
       "startTime": "15:00",
       "grade": "サラ系一般 C",
       "meetingInfo": [
@@ -235,8 +341,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "大畑雅章",
           "trainer": "荒巻透",
-          "horseWeight": null,
-          "odds": 13.9,
+          "horseWeight": 473,
+          "odds": 13.8,
           "recent": [
             {
               "fin": 2,
@@ -263,8 +369,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "丹羽克輝",
           "trainer": "竹之下昭",
-          "horseWeight": null,
-          "odds": 3.6,
+          "horseWeight": 478,
+          "odds": 6.3,
           "recent": []
         },
         {
@@ -276,8 +382,8 @@ window.RACE_DATA = {
           "weight": 53.0,
           "jockey": "木之前葵",
           "trainer": "榎屋充",
-          "horseWeight": null,
-          "odds": 16.0,
+          "horseWeight": 389,
+          "odds": 29.1,
           "recent": [
             {
               "fin": 5,
@@ -310,8 +416,8 @@ window.RACE_DATA = {
           "weight": 54.0,
           "jockey": "小笠原羚",
           "trainer": "宇都英樹",
-          "horseWeight": null,
-          "odds": 13.6,
+          "horseWeight": 525,
+          "odds": 40.5,
           "recent": [
             {
               "fin": 8,
@@ -350,8 +456,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "村上弘樹",
           "trainer": "角田輝也",
-          "horseWeight": null,
-          "odds": 4.4,
+          "horseWeight": 456,
+          "odds": 6.1,
           "recent": []
         },
         {
@@ -363,8 +469,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "渡辺竜也",
           "trainer": "井手上慎",
-          "horseWeight": null,
-          "odds": 60.5,
+          "horseWeight": 402,
+          "odds": 211.4,
           "recent": [
             {
               "fin": 7,
@@ -427,8 +533,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "尾崎章生",
           "trainer": "伊藤勝己",
-          "horseWeight": null,
-          "odds": 198.0,
+          "horseWeight": 445,
+          "odds": 313.9,
           "recent": [
             {
               "fin": 9,
@@ -491,8 +597,8 @@ window.RACE_DATA = {
           "weight": 53.0,
           "jockey": "深澤杏花",
           "trainer": "井上哲",
-          "horseWeight": null,
-          "odds": 115.8,
+          "horseWeight": 442,
+          "odds": 279.5,
           "recent": [
             {
               "fin": 10,
@@ -555,8 +661,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "大畑慧悟",
           "trainer": "竹之下昭",
-          "horseWeight": null,
-          "odds": 73.3,
+          "horseWeight": 404,
+          "odds": 425.0,
           "recent": [
             {
               "fin": 7,
@@ -603,8 +709,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "塚本征吾",
           "trainer": "櫻井今朝",
-          "horseWeight": null,
-          "odds": 2.3,
+          "horseWeight": 471,
+          "odds": 1.3,
           "recent": []
         },
         {
@@ -616,8 +722,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "筒井勇介",
           "trainer": "安部幸夫",
-          "horseWeight": null,
-          "odds": 18.7,
+          "horseWeight": 480,
+          "odds": 29.6,
           "recent": [
             {
               "fin": 11,
@@ -670,14 +776,112 @@ window.RACE_DATA = {
           ]
         }
       ],
-      "raceId": "202648120702"
+      "raceId": "202648120702",
+      "result": {
+        "order": [
+          5,
+          10,
+          6
+        ],
+        "payouts": {
+          "tansho": [
+            {
+              "comb": [
+                5
+              ],
+              "amount": 610
+            }
+          ],
+          "fukusho": [
+            {
+              "comb": [
+                5
+              ],
+              "amount": 130
+            },
+            {
+              "comb": [
+                10
+              ],
+              "amount": 110
+            },
+            {
+              "comb": [
+                6
+              ],
+              "amount": 550
+            }
+          ],
+          "umaren": [
+            {
+              "comb": [
+                5,
+                10
+              ],
+              "amount": 270
+            }
+          ],
+          "wide": [
+            {
+              "comb": [
+                5,
+                10
+              ],
+              "amount": 180
+            },
+            {
+              "comb": [
+                5,
+                6
+              ],
+              "amount": 3150
+            },
+            {
+              "comb": [
+                6,
+                10
+              ],
+              "amount": 1200
+            }
+          ],
+          "umatan": [
+            {
+              "comb": [
+                5,
+                10
+              ],
+              "amount": 1330
+            }
+          ],
+          "sanrenpuku": [
+            {
+              "comb": [
+                5,
+                6,
+                10
+              ],
+              "amount": 3330
+            }
+          ],
+          "sanrentan": [
+            {
+              "comb": [
+                5,
+                10,
+                6
+              ],
+              "amount": 25640
+            }
+          ]
+        }
+      }
     },
     {
       "raceNo": 3,
       "name": "C28組",
       "distance": 1500,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "重",
       "startTime": "15:30",
       "grade": "サラ系一般 C",
       "meetingInfo": [
@@ -695,7 +899,7 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "望月洵輝",
           "trainer": "藤ヶ崎一",
-          "horseWeight": null,
+          "horseWeight": 401,
           "odds": 1.4,
           "recent": []
         },
@@ -708,8 +912,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "加藤利征",
           "trainer": "塚田隆男",
-          "horseWeight": null,
-          "odds": 23.5,
+          "horseWeight": 452,
+          "odds": 7.8,
           "recent": [
             {
               "fin": 9,
@@ -752,8 +956,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "阪野学",
           "trainer": "竹下直人",
-          "horseWeight": null,
-          "odds": 19.4,
+          "horseWeight": 420,
+          "odds": 30.5,
           "recent": [
             {
               "fin": 14,
@@ -796,8 +1000,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "丸山真一",
           "trainer": "錦見勇夫",
-          "horseWeight": null,
-          "odds": 25.8,
+          "horseWeight": 385,
+          "odds": 27.7,
           "recent": [
             {
               "fin": 9,
@@ -860,8 +1064,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "尾崎章生",
           "trainer": "本名信行",
-          "horseWeight": null,
-          "odds": 67.9,
+          "horseWeight": 460,
+          "odds": 248.6,
           "recent": [
             {
               "fin": 15,
@@ -886,8 +1090,8 @@ window.RACE_DATA = {
           "weight": 53.0,
           "jockey": "近藤颯羽",
           "trainer": "藤ヶ崎一",
-          "horseWeight": null,
-          "odds": 32.2,
+          "horseWeight": 403,
+          "odds": 142.0,
           "recent": [
             {
               "fin": 12,
@@ -912,8 +1116,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "柿原翔",
           "trainer": "藤ヶ崎一",
-          "horseWeight": null,
-          "odds": 51.5,
+          "horseWeight": 413,
+          "odds": 50.0,
           "recent": [
             {
               "fin": 10,
@@ -978,8 +1182,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "渡辺竜也",
           "trainer": "井手上慎",
-          "horseWeight": null,
-          "odds": 7.0,
+          "horseWeight": 416,
+          "odds": 17.4,
           "recent": [
             {
               "fin": 8,
@@ -1014,8 +1218,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "加藤誓二",
           "trainer": "竹下太",
-          "horseWeight": null,
-          "odds": 58.7,
+          "horseWeight": 404,
+          "odds": 177.6,
           "recent": [
             {
               "fin": 9,
@@ -1078,8 +1282,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "横川怜央",
           "trainer": "錦見勇夫",
-          "horseWeight": null,
-          "odds": 11.5,
+          "horseWeight": 445,
+          "odds": 8.5,
           "recent": [
             {
               "fin": 16,
@@ -1110,8 +1314,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "村上弘樹",
           "trainer": "瀬戸口悟",
-          "horseWeight": null,
-          "odds": 15.3,
+          "horseWeight": 444,
+          "odds": 6.7,
           "recent": [
             {
               "fin": 18,
@@ -1140,14 +1344,112 @@ window.RACE_DATA = {
           ]
         }
       ],
-      "raceId": "202648120703"
+      "raceId": "202648120703",
+      "result": {
+        "order": [
+          1,
+          2,
+          9
+        ],
+        "payouts": {
+          "tansho": [
+            {
+              "comb": [
+                1
+              ],
+              "amount": 140
+            }
+          ],
+          "fukusho": [
+            {
+              "comb": [
+                1
+              ],
+              "amount": 130
+            },
+            {
+              "comb": [
+                2
+              ],
+              "amount": 150
+            },
+            {
+              "comb": [
+                9
+              ],
+              "amount": 760
+            }
+          ],
+          "umaren": [
+            {
+              "comb": [
+                1,
+                2
+              ],
+              "amount": 420
+            }
+          ],
+          "wide": [
+            {
+              "comb": [
+                1,
+                2
+              ],
+              "amount": 210
+            },
+            {
+              "comb": [
+                1,
+                9
+              ],
+              "amount": 2270
+            },
+            {
+              "comb": [
+                2,
+                9
+              ],
+              "amount": 4560
+            }
+          ],
+          "umatan": [
+            {
+              "comb": [
+                1,
+                2
+              ],
+              "amount": 520
+            }
+          ],
+          "sanrenpuku": [
+            {
+              "comb": [
+                1,
+                2,
+                9
+              ],
+              "amount": 9150
+            }
+          ],
+          "sanrentan": [
+            {
+              "comb": [
+                1,
+                2,
+                9
+              ],
+              "amount": 18160
+            }
+          ]
+        }
+      }
     },
     {
       "raceNo": 4,
       "name": "2歳5組",
       "distance": 1500,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "重",
       "startTime": "16:05",
       "grade": "サラ系２歳 2歳",
       "meetingInfo": [
@@ -1165,8 +1467,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "細川智史",
           "trainer": "宇都英樹",
-          "horseWeight": null,
-          "odds": 20.2,
+          "horseWeight": 430,
+          "odds": 51.1,
           "recent": [
             {
               "fin": 11,
@@ -1187,8 +1489,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "今井貴大",
           "trainer": "竹下太",
-          "horseWeight": null,
-          "odds": 13.3,
+          "horseWeight": 445,
+          "odds": 47.7,
           "recent": []
         },
         {
@@ -1200,8 +1502,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "大畑慧悟",
           "trainer": "安部幸夫",
-          "horseWeight": null,
-          "odds": 9.1,
+          "horseWeight": 441,
+          "odds": 6.4,
           "recent": []
         },
         {
@@ -1213,8 +1515,8 @@ window.RACE_DATA = {
           "weight": 56.0,
           "jockey": "加藤利征",
           "trainer": "横井将人",
-          "horseWeight": null,
-          "odds": 33.5,
+          "horseWeight": 482,
+          "odds": 25.6,
           "recent": []
         },
         {
@@ -1226,8 +1528,8 @@ window.RACE_DATA = {
           "weight": 56.0,
           "jockey": "横川怜央",
           "trainer": "錦見勇夫",
-          "horseWeight": null,
-          "odds": 76.4,
+          "horseWeight": 430,
+          "odds": 107.5,
           "recent": []
         },
         {
@@ -1239,8 +1541,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "丸山真一",
           "trainer": "錦見勇夫",
-          "horseWeight": null,
-          "odds": 18.5,
+          "horseWeight": 425,
+          "odds": 287.3,
           "recent": []
         },
         {
@@ -1252,8 +1554,8 @@ window.RACE_DATA = {
           "weight": 56.0,
           "jockey": "大畑雅章",
           "trainer": "錦見勇夫",
-          "horseWeight": null,
-          "odds": 22.3,
+          "horseWeight": 483,
+          "odds": 143.6,
           "recent": []
         },
         {
@@ -1265,8 +1567,8 @@ window.RACE_DATA = {
           "weight": 53.0,
           "jockey": "木之前葵",
           "trainer": "井手上慎",
-          "horseWeight": null,
-          "odds": 5.2,
+          "horseWeight": 438,
+          "odds": 5.7,
           "recent": []
         },
         {
@@ -1278,8 +1580,8 @@ window.RACE_DATA = {
           "weight": 53.0,
           "jockey": "小笠原羚",
           "trainer": "沖田明子",
-          "horseWeight": null,
-          "odds": 16.8,
+          "horseWeight": 443,
+          "odds": 16.7,
           "recent": []
         },
         {
@@ -1291,8 +1593,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "丹羽克輝",
           "trainer": "沖田明子",
-          "horseWeight": null,
-          "odds": 15.3,
+          "horseWeight": 464,
+          "odds": 38.9,
           "recent": []
         },
         {
@@ -1304,8 +1606,8 @@ window.RACE_DATA = {
           "weight": 56.0,
           "jockey": "望月洵輝",
           "trainer": "今津博之",
-          "horseWeight": null,
-          "odds": 2.0,
+          "horseWeight": 473,
+          "odds": 1.5,
           "recent": []
         },
         {
@@ -1317,19 +1619,117 @@ window.RACE_DATA = {
           "weight": 54.0,
           "jockey": "近藤颯羽",
           "trainer": "今津勝之",
-          "horseWeight": null,
-          "odds": 16.7,
+          "horseWeight": 401,
+          "odds": 12.0,
           "recent": []
         }
       ],
-      "raceId": "202648120704"
+      "raceId": "202648120704",
+      "result": {
+        "order": [
+          11,
+          12,
+          3
+        ],
+        "payouts": {
+          "tansho": [
+            {
+              "comb": [
+                11
+              ],
+              "amount": 150
+            }
+          ],
+          "fukusho": [
+            {
+              "comb": [
+                11
+              ],
+              "amount": 110
+            },
+            {
+              "comb": [
+                12
+              ],
+              "amount": 190
+            },
+            {
+              "comb": [
+                3
+              ],
+              "amount": 190
+            }
+          ],
+          "umaren": [
+            {
+              "comb": [
+                11,
+                12
+              ],
+              "amount": 460
+            }
+          ],
+          "wide": [
+            {
+              "comb": [
+                11,
+                12
+              ],
+              "amount": 210
+            },
+            {
+              "comb": [
+                3,
+                11
+              ],
+              "amount": 230
+            },
+            {
+              "comb": [
+                3,
+                12
+              ],
+              "amount": 940
+            }
+          ],
+          "umatan": [
+            {
+              "comb": [
+                11,
+                12
+              ],
+              "amount": 690
+            }
+          ],
+          "sanrenpuku": [
+            {
+              "comb": [
+                3,
+                11,
+                12
+              ],
+              "amount": 1220
+            }
+          ],
+          "sanrentan": [
+            {
+              "comb": [
+                11,
+                12,
+                3
+              ],
+              "amount": 3040
+            }
+          ]
+        }
+      }
     },
     {
       "raceNo": 5,
       "name": "C27組",
       "distance": 1500,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "重",
       "startTime": "16:35",
       "grade": "サラ系一般 C",
       "meetingInfo": [
@@ -1347,8 +1747,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "加藤利征",
           "trainer": "錦見勇夫",
-          "horseWeight": null,
-          "odds": 67.4,
+          "horseWeight": 480,
+          "odds": 199.3,
           "recent": [
             {
               "fin": 15,
@@ -1397,8 +1797,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "細川智史",
           "trainer": "服部功",
-          "horseWeight": null,
-          "odds": 128.2,
+          "horseWeight": 423,
+          "odds": 121.4,
           "recent": [
             {
               "fin": 16,
@@ -1435,8 +1835,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "松本一心",
           "trainer": "井上哲",
-          "horseWeight": null,
-          "odds": 11.8,
+          "horseWeight": 470,
+          "odds": 163.7,
           "recent": [
             {
               "fin": 17,
@@ -1467,8 +1867,8 @@ window.RACE_DATA = {
           "weight": 52.0,
           "jockey": "小笠原羚",
           "trainer": "原口次夫",
-          "horseWeight": null,
-          "odds": 53.1,
+          "horseWeight": 427,
+          "odds": 30.7,
           "recent": [
             {
               "fin": 13,
@@ -1529,8 +1929,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "望月洵輝",
           "trainer": "今津博之",
-          "horseWeight": null,
-          "odds": 2.4,
+          "horseWeight": 462,
+          "odds": 1.4,
           "recent": [
             {
               "fin": 7,
@@ -1573,8 +1973,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "今井貴大",
           "trainer": "角田輝也",
-          "horseWeight": null,
-          "odds": 8.9,
+          "horseWeight": 481,
+          "odds": 6.2,
           "recent": [
             {
               "fin": 17,
@@ -1635,8 +2035,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "大畑慧悟",
           "trainer": "横井将人",
-          "horseWeight": null,
-          "odds": 24.0,
+          "horseWeight": 472,
+          "odds": 46.4,
           "recent": [
             {
               "fin": 10,
@@ -1697,8 +2097,8 @@ window.RACE_DATA = {
           "weight": 53.0,
           "jockey": "木之前葵",
           "trainer": "井手上慎",
-          "horseWeight": null,
-          "odds": 39.3,
+          "horseWeight": 377,
+          "odds": 103.5,
           "recent": [
             {
               "fin": 15,
@@ -1729,8 +2129,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "大畑雅章",
           "trainer": "川西毅",
-          "horseWeight": null,
-          "odds": 3.6,
+          "horseWeight": 489,
+          "odds": 8.1,
           "recent": [
             {
               "fin": 3,
@@ -1769,8 +2169,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "加藤誓二",
           "trainer": "竹下太",
-          "horseWeight": null,
-          "odds": 27.6,
+          "horseWeight": 442,
+          "odds": 74.2,
           "recent": [
             {
               "fin": 12,
@@ -1823,8 +2223,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "塚本征吾",
           "trainer": "今津博之",
-          "horseWeight": null,
-          "odds": 4.9,
+          "horseWeight": 467,
+          "odds": 5.3,
           "recent": [
             {
               "fin": 7,
@@ -1877,14 +2277,120 @@ window.RACE_DATA = {
           ]
         }
       ],
-      "raceId": "202648120705"
+      "raceId": "202648120705",
+      "result": {
+        "order": [
+          5,
+          11,
+          4,
+          8,
+          9,
+          6,
+          7,
+          10,
+          2,
+          1,
+          3
+        ],
+        "payouts": {
+          "tansho": [
+            {
+              "comb": [
+                5
+              ],
+              "amount": 140
+            }
+          ],
+          "fukusho": [
+            {
+              "comb": [
+                5
+              ],
+              "amount": 110
+            },
+            {
+              "comb": [
+                11
+              ],
+              "amount": 140
+            },
+            {
+              "comb": [
+                4
+              ],
+              "amount": 280
+            }
+          ],
+          "umaren": [
+            {
+              "comb": [
+                5,
+                11
+              ],
+              "amount": 490
+            }
+          ],
+          "wide": [
+            {
+              "comb": [
+                5,
+                11
+              ],
+              "amount": 240
+            },
+            {
+              "comb": [
+                4,
+                5
+              ],
+              "amount": 380
+            },
+            {
+              "comb": [
+                4,
+                11
+              ],
+              "amount": 710
+            }
+          ],
+          "umatan": [
+            {
+              "comb": [
+                5,
+                11
+              ],
+              "amount": 460
+            }
+          ],
+          "sanrenpuku": [
+            {
+              "comb": [
+                4,
+                5,
+                11
+              ],
+              "amount": 1570
+            }
+          ],
+          "sanrentan": [
+            {
+              "comb": [
+                5,
+                11,
+                4
+              ],
+              "amount": 3920
+            }
+          ]
+        }
+      }
     },
     {
       "raceNo": 6,
       "name": "第3回TRG盃(C)",
       "distance": 1500,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "重",
       "startTime": "17:10",
       "grade": "サラ系一般 C",
       "meetingInfo": [
@@ -1902,8 +2408,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "木之前葵",
           "trainer": "榎屋充",
-          "horseWeight": null,
-          "odds": 16.8,
+          "horseWeight": 429,
+          "odds": 9.7,
           "recent": [
             {
               "fin": 14,
@@ -1946,8 +2452,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "今井貴大",
           "trainer": "井手上慎",
-          "horseWeight": null,
-          "odds": 14.0,
+          "horseWeight": 436,
+          "odds": 16.0,
           "recent": [
             {
               "fin": 15,
@@ -1984,8 +2490,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "丹羽克輝",
           "trainer": "沖田明子",
-          "horseWeight": null,
-          "odds": 29.3,
+          "horseWeight": 514,
+          "odds": 10.7,
           "recent": [
             {
               "fin": 14,
@@ -2004,8 +2510,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "加藤誓二",
           "trainer": "荒巻透",
-          "horseWeight": null,
-          "odds": 34.5,
+          "horseWeight": 442,
+          "odds": 37.6,
           "recent": [
             {
               "fin": 12,
@@ -2036,8 +2542,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "大畑慧悟",
           "trainer": "川西毅",
-          "horseWeight": null,
-          "odds": 2.8,
+          "horseWeight": 456,
+          "odds": 2.4,
           "recent": [
             {
               "fin": 11,
@@ -2068,8 +2574,8 @@ window.RACE_DATA = {
           "weight": 54.0,
           "jockey": "小笠原羚",
           "trainer": "沖田明子",
-          "horseWeight": null,
-          "odds": 13.9,
+          "horseWeight": 522,
+          "odds": 17.5,
           "recent": [
             {
               "fin": 13,
@@ -2094,8 +2600,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "望月洵輝",
           "trainer": "服部功",
-          "horseWeight": null,
-          "odds": 2.5,
+          "horseWeight": 501,
+          "odds": 3.1,
           "recent": [
             {
               "fin": 14,
@@ -2156,8 +2662,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "筒井勇介",
           "trainer": "竹之下昭",
-          "horseWeight": null,
-          "odds": 35.6,
+          "horseWeight": 448,
+          "odds": 38.8,
           "recent": [
             {
               "fin": 11,
@@ -2200,8 +2706,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "村上弘樹",
           "trainer": "瀬戸口悟",
-          "horseWeight": null,
-          "odds": 55.0,
+          "horseWeight": 418,
+          "odds": 75.6,
           "recent": [
             {
               "fin": 13,
@@ -2238,8 +2744,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "加藤利征",
           "trainer": "原口次夫",
-          "horseWeight": null,
-          "odds": 76.0,
+          "horseWeight": 448,
+          "odds": 58.8,
           "recent": [
             {
               "fin": 14,
@@ -2288,8 +2794,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "加藤聡一",
           "trainer": "横井将人",
-          "horseWeight": null,
-          "odds": 5.8,
+          "horseWeight": 453,
+          "odds": 8.0,
           "recent": [
             {
               "fin": 12,
@@ -2312,14 +2818,112 @@ window.RACE_DATA = {
           ]
         }
       ],
-      "raceId": "202648120706"
+      "raceId": "202648120706",
+      "result": {
+        "order": [
+          5,
+          7,
+          10
+        ],
+        "payouts": {
+          "tansho": [
+            {
+              "comb": [
+                5
+              ],
+              "amount": 240
+            }
+          ],
+          "fukusho": [
+            {
+              "comb": [
+                5
+              ],
+              "amount": 130
+            },
+            {
+              "comb": [
+                7
+              ],
+              "amount": 150
+            },
+            {
+              "comb": [
+                10
+              ],
+              "amount": 520
+            }
+          ],
+          "umaren": [
+            {
+              "comb": [
+                5,
+                7
+              ],
+              "amount": 360
+            }
+          ],
+          "wide": [
+            {
+              "comb": [
+                5,
+                7
+              ],
+              "amount": 270
+            },
+            {
+              "comb": [
+                5,
+                10
+              ],
+              "amount": 1350
+            },
+            {
+              "comb": [
+                7,
+                10
+              ],
+              "amount": 2300
+            }
+          ],
+          "umatan": [
+            {
+              "comb": [
+                5,
+                7
+              ],
+              "amount": 580
+            }
+          ],
+          "sanrenpuku": [
+            {
+              "comb": [
+                5,
+                7,
+                10
+              ],
+              "amount": 5830
+            }
+          ],
+          "sanrentan": [
+            {
+              "comb": [
+                5,
+                7,
+                10
+              ],
+              "amount": 14250
+            }
+          ]
+        }
+      }
     },
     {
       "raceNo": 7,
       "name": "C25組",
       "distance": 1500,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "重",
       "startTime": "17:40",
       "grade": "サラ系一般 C",
       "meetingInfo": [
@@ -2337,8 +2941,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "加藤利征",
           "trainer": "錦見勇夫",
-          "horseWeight": null,
-          "odds": 82.6,
+          "horseWeight": 450,
+          "odds": 191.2,
           "recent": [
             {
               "fin": 7,
@@ -2396,11 +3000,11 @@ window.RACE_DATA = {
           "name": "マイトグラッド",
           "horseId": "2023103982",
           "sexAge": "牡3",
-          "weight": 57.0,
-          "jockey": "丹羽克輝",
+          "weight": 2.0,
+          "jockey": "",
           "trainer": "竹之下昭",
           "horseWeight": null,
-          "odds": 79.0,
+          "odds": null,
           "recent": [
             {
               "fin": 15,
@@ -2447,8 +3051,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "尾崎章生",
           "trainer": "本名信行",
-          "horseWeight": null,
-          "odds": 31.7,
+          "horseWeight": 439,
+          "odds": 127.1,
           "recent": [
             {
               "fin": 14,
@@ -2473,8 +3077,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "大畑雅章",
           "trainer": "宇都英樹",
-          "horseWeight": null,
-          "odds": 4.2,
+          "horseWeight": 457,
+          "odds": 4.5,
           "recent": [
             {
               "fin": 9,
@@ -2508,11 +3112,11 @@ window.RACE_DATA = {
           "name": "ウシワカマル",
           "horseId": "2023105459",
           "sexAge": "牡3",
-          "weight": 57.0,
-          "jockey": "渡辺竜也",
+          "weight": 5.0,
+          "jockey": "",
           "trainer": "井手上慎",
           "horseWeight": null,
-          "odds": 10.4,
+          "odds": null,
           "recent": [
             {
               "fin": 10,
@@ -2549,8 +3153,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "筒井勇介",
           "trainer": "竹之下昭",
-          "horseWeight": null,
-          "odds": 59.9,
+          "horseWeight": 432,
+          "odds": 310.7,
           "recent": [
             {
               "fin": 10,
@@ -2593,8 +3197,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "丸野勝虎",
           "trainer": "宮下瞳",
-          "horseWeight": null,
-          "odds": 2.7,
+          "horseWeight": 440,
+          "odds": 2.8,
           "recent": [
             {
               "fin": 11,
@@ -2631,8 +3235,8 @@ window.RACE_DATA = {
           "weight": 53.0,
           "jockey": "木之前葵",
           "trainer": "錦見勇夫",
-          "horseWeight": null,
-          "odds": 55.2,
+          "horseWeight": 409,
+          "odds": 326.5,
           "recent": [
             {
               "fin": 10,
@@ -2697,8 +3301,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "大畑慧悟",
           "trainer": "竹下太",
-          "horseWeight": null,
-          "odds": 13.3,
+          "horseWeight": 485,
+          "odds": 5.3,
           "recent": [
             {
               "fin": 10,
@@ -2723,8 +3327,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "村上弘樹",
           "trainer": "瀬戸口悟",
-          "horseWeight": null,
-          "odds": 20.2,
+          "horseWeight": 469,
+          "odds": 12.1,
           "recent": [
             {
               "fin": 10,
@@ -2779,8 +3383,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "丸山真一",
           "trainer": "坂口義幸",
-          "horseWeight": null,
-          "odds": 3.9,
+          "horseWeight": 518,
+          "odds": 3.1,
           "recent": [
             {
               "fin": 16,
@@ -2811,8 +3415,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "阪野学",
           "trainer": "今津勝之",
-          "horseWeight": null,
-          "odds": 12.7,
+          "horseWeight": 446,
+          "odds": 14.2,
           "recent": [
             {
               "fin": 15,
@@ -2859,14 +3463,112 @@ window.RACE_DATA = {
           ]
         }
       ],
-      "raceId": "202648120707"
+      "raceId": "202648120707",
+      "result": {
+        "order": [
+          7,
+          9,
+          4
+        ],
+        "payouts": {
+          "tansho": [
+            {
+              "comb": [
+                7
+              ],
+              "amount": 280
+            }
+          ],
+          "fukusho": [
+            {
+              "comb": [
+                7
+              ],
+              "amount": 120
+            },
+            {
+              "comb": [
+                9
+              ],
+              "amount": 120
+            },
+            {
+              "comb": [
+                4
+              ],
+              "amount": 130
+            }
+          ],
+          "umaren": [
+            {
+              "comb": [
+                7,
+                9
+              ],
+              "amount": 700
+            }
+          ],
+          "wide": [
+            {
+              "comb": [
+                7,
+                9
+              ],
+              "amount": 270
+            },
+            {
+              "comb": [
+                4,
+                7
+              ],
+              "amount": 200
+            },
+            {
+              "comb": [
+                4,
+                9
+              ],
+              "amount": 400
+            }
+          ],
+          "umatan": [
+            {
+              "comb": [
+                7,
+                9
+              ],
+              "amount": 1110
+            }
+          ],
+          "sanrenpuku": [
+            {
+              "comb": [
+                4,
+                7,
+                9
+              ],
+              "amount": 770
+            }
+          ],
+          "sanrentan": [
+            {
+              "comb": [
+                7,
+                9,
+                4
+              ],
+              "amount": 4020
+            }
+          ]
+        }
+      }
     },
     {
       "raceNo": 8,
       "name": "C24組",
       "distance": 1500,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "重",
       "startTime": "18:10",
       "grade": "サラ系一般 C",
       "meetingInfo": [
@@ -2884,8 +3586,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "丹羽克輝",
           "trainer": "錦見勇夫",
-          "horseWeight": null,
-          "odds": 38.5,
+          "horseWeight": 449,
+          "odds": 145.7,
           "recent": [
             {
               "fin": 5,
@@ -2950,8 +3652,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "大畑雅章",
           "trainer": "本名信行",
-          "horseWeight": null,
-          "odds": 40.6,
+          "horseWeight": 437,
+          "odds": 76.6,
           "recent": [
             {
               "fin": 12,
@@ -2982,8 +3684,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "松本一心",
           "trainer": "井上哲",
-          "horseWeight": null,
-          "odds": 210.8,
+          "horseWeight": 434,
+          "odds": 264.7,
           "recent": [
             {
               "fin": 11,
@@ -3046,8 +3748,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "渡辺竜也",
           "trainer": "井上哲",
-          "horseWeight": null,
-          "odds": 10.6,
+          "horseWeight": 481,
+          "odds": 10.4,
           "recent": [
             {
               "fin": 14,
@@ -3072,8 +3774,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "村上弘樹",
           "trainer": "瀬戸口悟",
-          "horseWeight": null,
-          "odds": 19.5,
+          "horseWeight": 464,
+          "odds": 22.8,
           "recent": [
             {
               "fin": 12,
@@ -3116,8 +3818,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "阪野学",
           "trainer": "原口次夫",
-          "horseWeight": null,
-          "odds": 38.2,
+          "horseWeight": 465,
+          "odds": 195.7,
           "recent": [
             {
               "fin": 4,
@@ -3160,8 +3862,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "柿原翔",
           "trainer": "瀬戸口悟",
-          "horseWeight": null,
-          "odds": 55.4,
+          "horseWeight": 478,
+          "odds": 153.2,
           "recent": [
             {
               "fin": 14,
@@ -3222,8 +3924,8 @@ window.RACE_DATA = {
           "weight": 54.0,
           "jockey": "小笠原羚",
           "trainer": "藤ヶ崎一",
-          "horseWeight": null,
-          "odds": 4.0,
+          "horseWeight": 441,
+          "odds": 8.9,
           "recent": [
             {
               "fin": 12,
@@ -3254,8 +3956,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "加藤聡一",
           "trainer": "榎屋充",
-          "horseWeight": null,
-          "odds": 24.2,
+          "horseWeight": 479,
+          "odds": 36.3,
           "recent": [
             {
               "fin": 8,
@@ -3318,8 +4020,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "丸野勝虎",
           "trainer": "迫田清美",
-          "horseWeight": null,
-          "odds": 10.7,
+          "horseWeight": 505,
+          "odds": 22.0,
           "recent": [
             {
               "fin": 15,
@@ -3344,8 +4046,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "今井貴大",
           "trainer": "竹下太",
-          "horseWeight": null,
-          "odds": 31.1,
+          "horseWeight": 449,
+          "odds": 80.9,
           "recent": [
             {
               "fin": 8,
@@ -3408,8 +4110,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "望月洵輝",
           "trainer": "安部幸夫",
-          "horseWeight": null,
-          "odds": 1.7,
+          "horseWeight": 427,
+          "odds": 1.1,
           "recent": [
             {
               "fin": 15,
@@ -3420,14 +4122,112 @@ window.RACE_DATA = {
           ]
         }
       ],
-      "raceId": "202648120708"
+      "raceId": "202648120708",
+      "result": {
+        "order": [
+          12,
+          8,
+          4
+        ],
+        "payouts": {
+          "tansho": [
+            {
+              "comb": [
+                12
+              ],
+              "amount": 110
+            }
+          ],
+          "fukusho": [
+            {
+              "comb": [
+                12
+              ],
+              "amount": 100
+            },
+            {
+              "comb": [
+                8
+              ],
+              "amount": 140
+            },
+            {
+              "comb": [
+                4
+              ],
+              "amount": 160
+            }
+          ],
+          "umaren": [
+            {
+              "comb": [
+                8,
+                12
+              ],
+              "amount": 300
+            }
+          ],
+          "wide": [
+            {
+              "comb": [
+                8,
+                12
+              ],
+              "amount": 150
+            },
+            {
+              "comb": [
+                4,
+                12
+              ],
+              "amount": 220
+            },
+            {
+              "comb": [
+                4,
+                8
+              ],
+              "amount": 510
+            }
+          ],
+          "umatan": [
+            {
+              "comb": [
+                12,
+                8
+              ],
+              "amount": 360
+            }
+          ],
+          "sanrenpuku": [
+            {
+              "comb": [
+                4,
+                8,
+                12
+              ],
+              "amount": 500
+            }
+          ],
+          "sanrentan": [
+            {
+              "comb": [
+                12,
+                8,
+                4
+              ],
+              "amount": 1040
+            }
+          ]
+        }
+      }
     },
     {
       "raceNo": 9,
       "name": "アルキオネ疾風特別(B)",
       "distance": 920,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "重",
       "startTime": "18:45",
       "grade": "サラ系一般 B",
       "meetingInfo": [
@@ -3445,8 +4245,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "今井貴大",
           "trainer": "竹下直人",
-          "horseWeight": null,
-          "odds": 8.5,
+          "horseWeight": 514,
+          "odds": 31.1,
           "recent": [
             {
               "fin": 7,
@@ -3507,8 +4307,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "塚本征吾",
           "trainer": "井手上慎",
-          "horseWeight": null,
-          "odds": 50.3,
+          "horseWeight": 476,
+          "odds": 8.5,
           "recent": [
             {
               "fin": 10,
@@ -3569,8 +4369,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "木之前葵",
           "trainer": "今津勝之",
-          "horseWeight": null,
-          "odds": 3.3,
+          "horseWeight": 527,
+          "odds": 1.9,
           "recent": [
             {
               "fin": 8,
@@ -3635,8 +4435,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "丸野勝虎",
           "trainer": "倉地学",
-          "horseWeight": null,
-          "odds": 4.9,
+          "horseWeight": 472,
+          "odds": 10.3,
           "recent": [
             {
               "fin": 12,
@@ -3697,8 +4497,8 @@ window.RACE_DATA = {
           "weight": 53.0,
           "jockey": "近藤颯羽",
           "trainer": "藤ヶ崎一",
-          "horseWeight": null,
-          "odds": 19.1,
+          "horseWeight": 419,
+          "odds": 51.1,
           "recent": [
             {
               "fin": 10,
@@ -3761,8 +4561,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "細川智史",
           "trainer": "今津勝之",
-          "horseWeight": null,
-          "odds": 10.8,
+          "horseWeight": 465,
+          "odds": 27.4,
           "recent": [
             {
               "fin": 2,
@@ -3827,8 +4627,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "筒井勇介",
           "trainer": "植松則幸",
-          "horseWeight": null,
-          "odds": 9.1,
+          "horseWeight": 451,
+          "odds": 46.7,
           "recent": [
             {
               "fin": 9,
@@ -3893,8 +4693,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "柿原翔",
           "trainer": "坂口義幸",
-          "horseWeight": null,
-          "odds": 34.1,
+          "horseWeight": 513,
+          "odds": 87.8,
           "recent": [
             {
               "fin": 6,
@@ -3959,8 +4759,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "横川怜央",
           "trainer": "櫻井今朝",
-          "horseWeight": null,
-          "odds": 17.3,
+          "horseWeight": 423,
+          "odds": 109.3,
           "recent": [
             {
               "fin": 8,
@@ -4025,8 +4825,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "大畑雅章",
           "trainer": "塚田隆男",
-          "horseWeight": null,
-          "odds": 20.1,
+          "horseWeight": 387,
+          "odds": 42.5,
           "recent": [
             {
               "fin": 9,
@@ -4089,8 +4889,8 @@ window.RACE_DATA = {
           "weight": 52.0,
           "jockey": "小笠原羚",
           "trainer": "迫田清美",
-          "horseWeight": null,
-          "odds": 5.4,
+          "horseWeight": 476,
+          "odds": 2.7,
           "recent": [
             {
               "fin": 7,
@@ -4155,8 +4955,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "村上弘樹",
           "trainer": "沖田明子",
-          "horseWeight": null,
-          "odds": 38.7,
+          "horseWeight": 456,
+          "odds": 81.3,
           "recent": [
             {
               "fin": 1,
@@ -4213,14 +5013,112 @@ window.RACE_DATA = {
           "style": "先"
         }
       ],
-      "raceId": "202648120709"
+      "raceId": "202648120709",
+      "result": {
+        "order": [
+          3,
+          8,
+          2
+        ],
+        "payouts": {
+          "tansho": [
+            {
+              "comb": [
+                3
+              ],
+              "amount": 190
+            }
+          ],
+          "fukusho": [
+            {
+              "comb": [
+                3
+              ],
+              "amount": 170
+            },
+            {
+              "comb": [
+                8
+              ],
+              "amount": 510
+            },
+            {
+              "comb": [
+                2
+              ],
+              "amount": 250
+            }
+          ],
+          "umaren": [
+            {
+              "comb": [
+                3,
+                8
+              ],
+              "amount": 4490
+            }
+          ],
+          "wide": [
+            {
+              "comb": [
+                3,
+                8
+              ],
+              "amount": 780
+            },
+            {
+              "comb": [
+                2,
+                3
+              ],
+              "amount": 380
+            },
+            {
+              "comb": [
+                2,
+                8
+              ],
+              "amount": 4540
+            }
+          ],
+          "umatan": [
+            {
+              "comb": [
+                3,
+                8
+              ],
+              "amount": 5930
+            }
+          ],
+          "sanrenpuku": [
+            {
+              "comb": [
+                2,
+                3,
+                8
+              ],
+              "amount": 9040
+            }
+          ],
+          "sanrentan": [
+            {
+              "comb": [
+                3,
+                8,
+                2
+              ],
+              "amount": 56500
+            }
+          ]
+        }
+      }
     },
     {
       "raceNo": 10,
       "name": "すばる特別(B)",
       "distance": 1500,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "重",
       "startTime": "19:20",
       "grade": "サラ系一般 B",
       "meetingInfo": [
@@ -4238,8 +5136,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "丸野勝虎",
           "trainer": "角田輝也",
-          "horseWeight": null,
-          "odds": 9.3,
+          "horseWeight": 472,
+          "odds": 10.4,
           "recent": [
             {
               "fin": 10,
@@ -4304,8 +5202,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "細川智史",
           "trainer": "塚田隆男",
-          "horseWeight": null,
-          "odds": 32.9,
+          "horseWeight": 509,
+          "odds": 53.8,
           "recent": [
             {
               "fin": 6,
@@ -4370,8 +5268,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "木之前葵",
           "trainer": "地辺幸一",
-          "horseWeight": null,
-          "odds": 237.3,
+          "horseWeight": 490,
+          "odds": 238.8,
           "recent": [
             {
               "fin": 1,
@@ -4436,8 +5334,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "今井貴大",
           "trainer": "竹下直人",
-          "horseWeight": null,
-          "odds": 34.7,
+          "horseWeight": 495,
+          "odds": 83.1,
           "recent": [
             {
               "fin": 1,
@@ -4502,8 +5400,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "筒井勇介",
           "trainer": "迫田清美",
-          "horseWeight": null,
-          "odds": 52.6,
+          "horseWeight": 447,
+          "odds": 122.7,
           "recent": [
             {
               "fin": 4,
@@ -4568,8 +5466,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "加藤利征",
           "trainer": "伊藤勝己",
-          "horseWeight": null,
-          "odds": 384.4,
+          "horseWeight": 459,
+          "odds": 409.2,
           "recent": [
             {
               "fin": 3,
@@ -4632,8 +5530,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "望月洵輝",
           "trainer": "藤ヶ崎一",
-          "horseWeight": null,
-          "odds": 38.1,
+          "horseWeight": 447,
+          "odds": 27.5,
           "recent": [
             {
               "fin": 5,
@@ -4698,8 +5596,8 @@ window.RACE_DATA = {
           "weight": 52.0,
           "jockey": "小笠原羚",
           "trainer": "坂口義幸",
-          "horseWeight": null,
-          "odds": 3.6,
+          "horseWeight": 498,
+          "odds": 2.5,
           "recent": [
             {
               "fin": 13,
@@ -4760,8 +5658,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "大畑雅章",
           "trainer": "宇都英樹",
-          "horseWeight": null,
-          "odds": 8.4,
+          "horseWeight": 492,
+          "odds": 3.3,
           "recent": [
             {
               "fin": 10,
@@ -4822,8 +5720,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "加藤聡一",
           "trainer": "原口次夫",
-          "horseWeight": null,
-          "odds": 2.3,
+          "horseWeight": 467,
+          "odds": 3.9,
           "recent": [
             {
               "fin": 2,
@@ -4864,8 +5762,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "丹羽克輝",
           "trainer": "竹下直人",
-          "horseWeight": null,
-          "odds": 4.8,
+          "horseWeight": 511,
+          "odds": 8.4,
           "recent": [
             {
               "fin": 1,
@@ -4922,14 +5820,112 @@ window.RACE_DATA = {
           "style": "先"
         }
       ],
-      "raceId": "202648120710"
+      "raceId": "202648120710",
+      "result": {
+        "order": [
+          9,
+          11,
+          7
+        ],
+        "payouts": {
+          "tansho": [
+            {
+              "comb": [
+                9
+              ],
+              "amount": 330
+            }
+          ],
+          "fukusho": [
+            {
+              "comb": [
+                9
+              ],
+              "amount": 180
+            },
+            {
+              "comb": [
+                11
+              ],
+              "amount": 300
+            },
+            {
+              "comb": [
+                7
+              ],
+              "amount": 370
+            }
+          ],
+          "umaren": [
+            {
+              "comb": [
+                9,
+                11
+              ],
+              "amount": 1140
+            }
+          ],
+          "wide": [
+            {
+              "comb": [
+                9,
+                11
+              ],
+              "amount": 540
+            },
+            {
+              "comb": [
+                7,
+                9
+              ],
+              "amount": 1110
+            },
+            {
+              "comb": [
+                7,
+                11
+              ],
+              "amount": 1390
+            }
+          ],
+          "umatan": [
+            {
+              "comb": [
+                9,
+                11
+              ],
+              "amount": 1870
+            }
+          ],
+          "sanrenpuku": [
+            {
+              "comb": [
+                7,
+                9,
+                11
+              ],
+              "amount": 5470
+            }
+          ],
+          "sanrentan": [
+            {
+              "comb": [
+                9,
+                11,
+                7
+              ],
+              "amount": 15080
+            }
+          ]
+        }
+      }
     },
     {
       "raceNo": 11,
       "name": "プレアデス大空特別(B)",
       "distance": 2100,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "重",
       "startTime": "19:55",
       "grade": "サラ系一般 B",
       "meetingInfo": [
@@ -4947,8 +5943,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "渡辺竜也",
           "trainer": "沖田明子",
-          "horseWeight": null,
-          "odds": 2.6,
+          "horseWeight": 419,
+          "odds": 6.3,
           "recent": [
             {
               "fin": 2,
@@ -5011,8 +6007,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "丹羽克輝",
           "trainer": "竹下直人",
-          "horseWeight": null,
-          "odds": 10.5,
+          "horseWeight": 462,
+          "odds": 21.9,
           "recent": [
             {
               "fin": 14,
@@ -5073,8 +6069,8 @@ window.RACE_DATA = {
           "weight": 53.0,
           "jockey": "近藤颯羽",
           "trainer": "瀬戸口悟",
-          "horseWeight": null,
-          "odds": 237.8,
+          "horseWeight": 462,
+          "odds": 249.7,
           "recent": [
             {
               "fin": 6,
@@ -5139,8 +6135,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "大畑慧悟",
           "trainer": "竹下太",
-          "horseWeight": null,
-          "odds": 44.9,
+          "horseWeight": 435,
+          "odds": 39.4,
           "recent": [
             {
               "fin": 1,
@@ -5205,8 +6201,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "塚本征吾",
           "trainer": "櫻井今朝",
-          "horseWeight": null,
-          "odds": 38.1,
+          "horseWeight": 509,
+          "odds": 14.7,
           "recent": [
             {
               "fin": 5,
@@ -5268,11 +6264,11 @@ window.RACE_DATA = {
           "name": "パルヴェニュー",
           "horseId": "2022101909",
           "sexAge": "牡4",
-          "weight": 57.0,
-          "jockey": "柿原翔",
+          "weight": 6.0,
+          "jockey": "",
           "trainer": "藤ヶ崎一",
           "horseWeight": null,
-          "odds": 407.1,
+          "odds": null,
           "recent": [
             {
               "fin": 7,
@@ -5337,8 +6333,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "丸野勝虎",
           "trainer": "迫田清美",
-          "horseWeight": null,
-          "odds": 25.8,
+          "horseWeight": 480,
+          "odds": 32.1,
           "recent": [
             {
               "fin": 5,
@@ -5403,8 +6399,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "大畑雅章",
           "trainer": "今津博之",
-          "horseWeight": null,
-          "odds": 19.2,
+          "horseWeight": 483,
+          "odds": 16.5,
           "recent": [
             {
               "fin": 13,
@@ -5469,8 +6465,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "望月洵輝",
           "trainer": "原口次夫",
-          "horseWeight": null,
-          "odds": 1.7,
+          "horseWeight": 450,
+          "odds": 1.1,
           "recent": [
             {
               "fin": 2,
@@ -5535,8 +6531,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "松本一心",
           "trainer": "井上哲",
-          "horseWeight": null,
-          "odds": 63.1,
+          "horseWeight": 449,
+          "odds": 66.9,
           "recent": [
             {
               "fin": 4,
@@ -5593,14 +6589,118 @@ window.RACE_DATA = {
           "style": "差"
         }
       ],
-      "raceId": "202648120711"
+      "raceId": "202648120711",
+      "result": {
+        "order": [
+          1,
+          9,
+          8,
+          10,
+          7,
+          2,
+          4,
+          3,
+          5
+        ],
+        "payouts": {
+          "tansho": [
+            {
+              "comb": [
+                1
+              ],
+              "amount": 630
+            }
+          ],
+          "fukusho": [
+            {
+              "comb": [
+                1
+              ],
+              "amount": 110
+            },
+            {
+              "comb": [
+                9
+              ],
+              "amount": 100
+            },
+            {
+              "comb": [
+                8
+              ],
+              "amount": 190
+            }
+          ],
+          "umaren": [
+            {
+              "comb": [
+                1,
+                9
+              ],
+              "amount": 180
+            }
+          ],
+          "wide": [
+            {
+              "comb": [
+                1,
+                9
+              ],
+              "amount": 150
+            },
+            {
+              "comb": [
+                1,
+                8
+              ],
+              "amount": 630
+            },
+            {
+              "comb": [
+                8,
+                9
+              ],
+              "amount": 250
+            }
+          ],
+          "umatan": [
+            {
+              "comb": [
+                1,
+                9
+              ],
+              "amount": 860
+            }
+          ],
+          "sanrenpuku": [
+            {
+              "comb": [
+                1,
+                8,
+                9
+              ],
+              "amount": 730
+            }
+          ],
+          "sanrentan": [
+            {
+              "comb": [
+                1,
+                9,
+                8
+              ],
+              "amount": 5750
+            }
+          ]
+        }
+      }
     },
     {
       "raceNo": 12,
       "name": "金シャチ最終戦(C)",
       "distance": 1500,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "重",
       "startTime": "20:30",
       "grade": "サラ系一般 C",
       "meetingInfo": [
@@ -5618,8 +6718,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "細川智史",
           "trainer": "横井将人",
-          "horseWeight": null,
-          "odds": 24.1,
+          "horseWeight": 438,
+          "odds": 57.4,
           "recent": [
             {
               "fin": 11,
@@ -5644,8 +6744,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "丹羽克輝",
           "trainer": "沖田明子",
-          "horseWeight": null,
-          "odds": 17.4,
+          "horseWeight": 454,
+          "odds": 48.2,
           "recent": [
             {
               "fin": 10,
@@ -5706,8 +6806,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "阪野学",
           "trainer": "荒巻透",
-          "horseWeight": null,
-          "odds": 7.7,
+          "horseWeight": 500,
+          "odds": 30.1,
           "recent": [
             {
               "fin": 13,
@@ -5744,8 +6844,8 @@ window.RACE_DATA = {
           "weight": 53.0,
           "jockey": "木之前葵",
           "trainer": "横井将人",
-          "horseWeight": null,
-          "odds": 15.6,
+          "horseWeight": 420,
+          "odds": 17.0,
           "recent": [
             {
               "fin": 14,
@@ -5776,8 +6876,8 @@ window.RACE_DATA = {
           "weight": 54.0,
           "jockey": "小笠原羚",
           "trainer": "迫田清美",
-          "horseWeight": null,
-          "odds": 34.3,
+          "horseWeight": 442,
+          "odds": 25.5,
           "recent": [
             {
               "fin": 14,
@@ -5808,8 +6908,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "望月洵輝",
           "trainer": "井上哲",
-          "horseWeight": null,
-          "odds": 5.4,
+          "horseWeight": 461,
+          "odds": 8.4,
           "recent": [
             {
               "fin": 15,
@@ -5828,8 +6928,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "丸山真一",
           "trainer": "錦見勇夫",
-          "horseWeight": null,
-          "odds": 5.5,
+          "horseWeight": 420,
+          "odds": 5.7,
           "recent": [
             {
               "fin": 6,
@@ -5892,8 +6992,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "加藤利征",
           "trainer": "錦見勇夫",
-          "horseWeight": null,
-          "odds": 31.0,
+          "horseWeight": 454,
+          "odds": 40.7,
           "recent": [
             {
               "fin": 6,
@@ -5954,8 +7054,8 @@ window.RACE_DATA = {
           "weight": 53.0,
           "jockey": "近藤颯羽",
           "trainer": "瀬戸口悟",
-          "horseWeight": null,
-          "odds": 9.9,
+          "horseWeight": 417,
+          "odds": 5.7,
           "recent": [
             {
               "fin": 11,
@@ -5992,8 +7092,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "村上弘樹",
           "trainer": "榎屋充",
-          "horseWeight": null,
-          "odds": 9.6,
+          "horseWeight": 431,
+          "odds": 25.6,
           "recent": [
             {
               "fin": 9,
@@ -6036,8 +7136,8 @@ window.RACE_DATA = {
           "weight": 55.0,
           "jockey": "大畑慧悟",
           "trainer": "安部幸夫",
-          "horseWeight": null,
-          "odds": 7.5,
+          "horseWeight": 458,
+          "odds": 6.1,
           "recent": [
             {
               "fin": 3,
@@ -6100,8 +7200,8 @@ window.RACE_DATA = {
           "weight": 57.0,
           "jockey": "今井貴大",
           "trainer": "竹下直人",
-          "horseWeight": null,
-          "odds": 5.2,
+          "horseWeight": 546,
+          "odds": 2.5,
           "recent": [
             {
               "fin": 12,
@@ -6130,7 +7230,105 @@ window.RACE_DATA = {
           ]
         }
       ],
-      "raceId": "202648120712"
+      "raceId": "202648120712",
+      "result": {
+        "order": [
+          9,
+          1,
+          7
+        ],
+        "payouts": {
+          "tansho": [
+            {
+              "comb": [
+                9
+              ],
+              "amount": 570
+            }
+          ],
+          "fukusho": [
+            {
+              "comb": [
+                9
+              ],
+              "amount": 200
+            },
+            {
+              "comb": [
+                1
+              ],
+              "amount": 840
+            },
+            {
+              "comb": [
+                7
+              ],
+              "amount": 220
+            }
+          ],
+          "umaren": [
+            {
+              "comb": [
+                1,
+                9
+              ],
+              "amount": 13110
+            }
+          ],
+          "wide": [
+            {
+              "comb": [
+                1,
+                9
+              ],
+              "amount": 3780
+            },
+            {
+              "comb": [
+                7,
+                9
+              ],
+              "amount": 790
+            },
+            {
+              "comb": [
+                1,
+                7
+              ],
+              "amount": 1450
+            }
+          ],
+          "umatan": [
+            {
+              "comb": [
+                9,
+                1
+              ],
+              "amount": 22050
+            }
+          ],
+          "sanrenpuku": [
+            {
+              "comb": [
+                1,
+                7,
+                9
+              ],
+              "amount": 14850
+            }
+          ],
+          "sanrentan": [
+            {
+              "comb": [
+                9,
+                1,
+                7
+              ],
+              "amount": 79960
+            }
+          ]
+        }
+      }
     }
   ]
 };
