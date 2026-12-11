@@ -14,7 +14,7 @@ window.RACE_DATA = {
       "name": "松尾幸治様社長賞受賞記念杯(C2)",
       "distance": 1400,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "不",
       "startTime": "14:40",
       "grade": "サラ系一般 C2",
       "meetingInfo": [
@@ -33,7 +33,7 @@ window.RACE_DATA = {
           "jockey": "浅野登生",
           "trainer": "高橋優子",
           "horseWeight": null,
-          "odds": 208.5,
+          "odds": 6.8,
           "recent": [
             {
               "fin": 11,
@@ -97,7 +97,7 @@ window.RACE_DATA = {
           "jockey": "服部大地",
           "trainer": "宗綱泰彦",
           "horseWeight": null,
-          "odds": 90.7,
+          "odds": 51.2,
           "recent": [
             {
               "fin": 6,
@@ -163,7 +163,7 @@ window.RACE_DATA = {
           "jockey": "魚住謙心",
           "trainer": "佐藤茂",
           "horseWeight": null,
-          "odds": 50.8,
+          "odds": 32.3,
           "recent": [
             {
               "fin": 9,
@@ -183,7 +183,7 @@ window.RACE_DATA = {
           "jockey": "吉田晃浩",
           "trainer": "田嶋弘幸",
           "horseWeight": null,
-          "odds": 45.6,
+          "odds": 31.5,
           "recent": [
             {
               "fin": 5,
@@ -247,7 +247,7 @@ window.RACE_DATA = {
           "jockey": "田知弘久",
           "trainer": "金田一昌",
           "horseWeight": null,
-          "odds": 65.8,
+          "odds": 45.5,
           "recent": [
             {
               "fin": 6,
@@ -313,7 +313,7 @@ window.RACE_DATA = {
           "jockey": "中島龍也",
           "trainer": "加藤和宏",
           "horseWeight": null,
-          "odds": 3.7,
+          "odds": 2.5,
           "recent": [
             {
               "fin": 12,
@@ -363,7 +363,7 @@ window.RACE_DATA = {
           "jockey": "青柳正義",
           "trainer": "加藤和宏",
           "horseWeight": null,
-          "odds": 1.3,
+          "odds": 2.0,
           "recent": [
             {
               "fin": 13,
@@ -425,7 +425,7 @@ window.RACE_DATA = {
           "jockey": "吉原寛人",
           "trainer": "金田一昌",
           "horseWeight": null,
-          "odds": 7.0,
+          "odds": 7.7,
           "recent": [
             {
               "fin": 15,
@@ -448,7 +448,8 @@ window.RACE_DATA = {
           ]
         }
       ],
-      "raceId": "202646121101"
+      "raceId": "202646121101",
+      "oddsUpdatedAt": "14:20"
     },
     {
       "raceNo": 2,
@@ -5632,5 +5633,6 @@ window.RACE_DATA = {
       ],
       "raceId": "202646121111"
     }
-  ]
+  ],
+  "oddsUpdatedAt": "14:20"
 };
