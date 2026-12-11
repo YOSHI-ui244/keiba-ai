@@ -416,7 +416,7 @@ window.RACE_DATA = {
       "name": "カトレアデビュー(2歳)",
       "distance": 1500,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "重",
       "startTime": "15:45",
       "grade": "サラ系２歳 2歳",
       "meetingInfo": [
@@ -435,7 +435,7 @@ window.RACE_DATA = {
           "jockey": "山口達弥",
           "trainer": "田中力",
           "horseWeight": null,
-          "odds": 7.7,
+          "odds": 37.5,
           "recent": []
         },
         {
@@ -448,7 +448,7 @@ window.RACE_DATA = {
           "jockey": "所蛍",
           "trainer": "佐々木清",
           "horseWeight": null,
-          "odds": 11.8,
+          "odds": 34.6,
           "recent": []
         },
         {
@@ -461,7 +461,7 @@ window.RACE_DATA = {
           "jockey": "笹川翼",
           "trainer": "米谷康秀",
           "horseWeight": null,
-          "odds": 3.4,
+          "odds": 28.7,
           "recent": []
         },
         {
@@ -487,7 +487,7 @@ window.RACE_DATA = {
           "jockey": "本田正重",
           "trainer": "石崎駿",
           "horseWeight": null,
-          "odds": 6.9,
+          "odds": 29.2,
           "recent": []
         },
         {
@@ -500,7 +500,7 @@ window.RACE_DATA = {
           "jockey": "篠谷葵",
           "trainer": "石井勝男",
           "horseWeight": null,
-          "odds": 7.5,
+          "odds": 22.5,
           "recent": []
         },
         {
@@ -513,7 +513,7 @@ window.RACE_DATA = {
           "jockey": "沖響主",
           "trainer": "山田信大",
           "horseWeight": null,
-          "odds": 9.3,
+          "odds": 53.2,
           "recent": []
         },
         {
@@ -526,11 +526,12 @@ window.RACE_DATA = {
           "jockey": "本橋孝太",
           "trainer": "森泰斗",
           "horseWeight": null,
-          "odds": 6.9,
+          "odds": 11.7,
           "recent": []
         }
       ],
-      "raceId": "202643121103"
+      "raceId": "202643121103",
+      "oddsUpdatedAt": "15:20"
     },
     {
       "raceNo": 4,
@@ -6586,5 +6587,5 @@ window.RACE_DATA = {
       "raceId": "202643121112"
     }
   ],
-  "oddsUpdatedAt": "15:10"
+  "oddsUpdatedAt": "15:20"
 };
