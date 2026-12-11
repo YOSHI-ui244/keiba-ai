@@ -749,7 +749,7 @@ window.RACE_DATA = {
           "jockey": "小谷周平",
           "trainer": "南弘樹",
           "horseWeight": null,
-          "odds": 38.2,
+          "odds": 44.2,
           "recent": [
             {
               "fin": 3,
@@ -815,7 +815,7 @@ window.RACE_DATA = {
           "jockey": "杉浦健太",
           "trainer": "雑賀伸一",
           "horseWeight": null,
-          "odds": 7.7,
+          "odds": 25.8,
           "recent": [
             {
               "fin": 10,
@@ -879,7 +879,7 @@ window.RACE_DATA = {
           "jockey": "小谷哲平",
           "trainer": "土屋洋之",
           "horseWeight": null,
-          "odds": 21.5,
+          "odds": 29.4,
           "recent": [
             {
               "fin": 7,
@@ -937,7 +937,7 @@ window.RACE_DATA = {
           "jockey": "竹村達也",
           "trainer": "坂本和也",
           "horseWeight": null,
-          "odds": 26.4,
+          "odds": 39.2,
           "recent": [
             {
               "fin": 6,
@@ -971,7 +971,7 @@ window.RACE_DATA = {
           "jockey": "山本咲希",
           "trainer": "諏訪貴正",
           "horseWeight": null,
-          "odds": 18.8,
+          "odds": 39.0,
           "recent": [
             {
               "fin": 9,
@@ -1033,7 +1033,7 @@ window.RACE_DATA = {
           "jockey": "廣瀬航",
           "trainer": "森澤友貴",
           "horseWeight": null,
-          "odds": 26.9,
+          "odds": 38.5,
           "recent": [
             {
               "fin": 2,
@@ -1149,7 +1149,7 @@ window.RACE_DATA = {
           "jockey": "下原理",
           "trainer": "藤川純",
           "horseWeight": null,
-          "odds": 4.1,
+          "odds": 7.4,
           "recent": [
             {
               "fin": 16,
@@ -1173,7 +1173,7 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202650121102",
-      "oddsUpdatedAt": "10:50"
+      "oddsUpdatedAt": "11:00"
     },
     {
       "raceNo": 3,
@@ -6780,5 +6780,5 @@ window.RACE_DATA = {
       "raceId": "202650121112"
     }
   ],
-  "oddsUpdatedAt": "10:50"
+  "oddsUpdatedAt": "11:00"
 };
