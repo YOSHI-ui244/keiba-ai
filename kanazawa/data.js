@@ -554,7 +554,7 @@ window.RACE_DATA = {
       "name": "C28",
       "distance": 1400,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "不",
       "startTime": "15:20",
       "grade": "サラ系一般 C2",
       "meetingInfo": [
@@ -573,7 +573,7 @@ window.RACE_DATA = {
           "jockey": "甲賀弘隆",
           "trainer": "室井眞文",
           "horseWeight": null,
-          "odds": 123.2,
+          "odds": 49.0,
           "recent": [
             {
               "fin": 11,
@@ -635,7 +635,7 @@ window.RACE_DATA = {
           "jockey": "松戸政也",
           "trainer": "宗綱泰彦",
           "horseWeight": null,
-          "odds": 17.9,
+          "odds": 13.5,
           "recent": [
             {
               "fin": 13,
@@ -691,7 +691,7 @@ window.RACE_DATA = {
           "jockey": "平瀬城久",
           "trainer": "藤田弘治",
           "horseWeight": null,
-          "odds": 10.1,
+          "odds": 7.6,
           "recent": [
             {
               "fin": 10,
@@ -717,7 +717,7 @@ window.RACE_DATA = {
           "jockey": "田知弘久",
           "trainer": "金田一昌",
           "horseWeight": null,
-          "odds": 20.0,
+          "odds": 13.8,
           "recent": [
             {
               "fin": 12,
@@ -775,7 +775,7 @@ window.RACE_DATA = {
           "jockey": "沖静男",
           "trainer": "黒木豊",
           "horseWeight": null,
-          "odds": 188.5,
+          "odds": 80.2,
           "recent": [
             {
               "fin": 9,
@@ -839,7 +839,7 @@ window.RACE_DATA = {
           "jockey": "兼子千央",
           "trainer": "加藤和宏",
           "horseWeight": null,
-          "odds": 45.0,
+          "odds": 36.8,
           "recent": [
             {
               "fin": 16,
@@ -856,7 +856,8 @@ window.RACE_DATA = {
           ]
         }
       ],
-      "raceId": "202646121102"
+      "raceId": "202646121102",
+      "oddsUpdatedAt": "15:00"
     },
     {
       "raceNo": 3,
@@ -5732,5 +5733,5 @@ window.RACE_DATA = {
       "raceId": "202646121111"
     }
   ],
-  "oddsUpdatedAt": "14:50"
+  "oddsUpdatedAt": "15:00"
 };
