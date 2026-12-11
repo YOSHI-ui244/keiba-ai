@@ -3059,7 +3059,7 @@ window.RACE_DATA = {
           "jockey": "浅野登生",
           "trainer": "鋤田誠二",
           "horseWeight": null,
-          "odds": 5.9,
+          "odds": 9.0,
           "recent": [
             {
               "fin": 2,
@@ -3191,7 +3191,7 @@ window.RACE_DATA = {
           "jockey": "中島龍也",
           "trainer": "加藤和宏",
           "horseWeight": null,
-          "odds": 6.4,
+          "odds": 4.6,
           "recent": [
             {
               "fin": 9,
@@ -3235,7 +3235,7 @@ window.RACE_DATA = {
           "jockey": "柴田勇真",
           "trainer": "中川雅之",
           "horseWeight": null,
-          "odds": 18.5,
+          "odds": 8.6,
           "recent": [
             {
               "fin": 2,
@@ -3301,7 +3301,7 @@ window.RACE_DATA = {
           "jockey": "青柳正義",
           "trainer": "堀場裕充",
           "horseWeight": null,
-          "odds": 17.2,
+          "odds": 8.9,
           "recent": [
             {
               "fin": 3,
@@ -3367,7 +3367,7 @@ window.RACE_DATA = {
           "jockey": "吉田晃浩",
           "trainer": "田嶋弘幸",
           "horseWeight": null,
-          "odds": 32.1,
+          "odds": 37.5,
           "recent": [
             {
               "fin": 8,
@@ -3433,7 +3433,7 @@ window.RACE_DATA = {
           "jockey": "松戸政也",
           "trainer": "川添明弘",
           "horseWeight": null,
-          "odds": 16.0,
+          "odds": 18.1,
           "recent": [
             {
               "fin": 14,
@@ -3459,7 +3459,7 @@ window.RACE_DATA = {
           "jockey": "魚住謙心",
           "trainer": "鋤田誠二",
           "horseWeight": null,
-          "odds": 1.3,
+          "odds": 1.6,
           "recent": [
             {
               "fin": 14,
@@ -3483,7 +3483,7 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202646121107",
-      "oddsUpdatedAt": "17:50"
+      "oddsUpdatedAt": "18:00"
     },
     {
       "raceNo": 8,
@@ -6218,5 +6218,5 @@ window.RACE_DATA = {
       "raceId": "202646121111"
     }
   ],
-  "oddsUpdatedAt": "17:50"
+  "oddsUpdatedAt": "18:00"
 };
