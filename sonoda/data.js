@@ -1297,7 +1297,7 @@ window.RACE_DATA = {
           "jockey": "高畑皓一",
           "trainer": "西村守幸",
           "horseWeight": null,
-          "odds": 30.6,
+          "odds": 91.4,
           "recent": [
             {
               "fin": 8,
@@ -1361,7 +1361,7 @@ window.RACE_DATA = {
           "jockey": "笹田知宏",
           "trainer": "石橋満",
           "horseWeight": null,
-          "odds": 1.5,
+          "odds": 1.3,
           "recent": [
             {
               "fin": 4,
@@ -1423,7 +1423,7 @@ window.RACE_DATA = {
           "jockey": "竹村達也",
           "trainer": "保利幸作",
           "horseWeight": null,
-          "odds": 9.1,
+          "odds": 11.6,
           "recent": [
             {
               "fin": 7,
@@ -1543,7 +1543,7 @@ window.RACE_DATA = {
           "jockey": "杉浦健太",
           "trainer": "玉垣光章",
           "horseWeight": null,
-          "odds": 12.9,
+          "odds": 12.5,
           "recent": [
             {
               "fin": 10,
@@ -1563,7 +1563,7 @@ window.RACE_DATA = {
           "jockey": "廣瀬航",
           "trainer": "尾林幸二",
           "horseWeight": null,
-          "odds": 6.3,
+          "odds": 6.9,
           "recent": [
             {
               "fin": 7,
@@ -1629,7 +1629,7 @@ window.RACE_DATA = {
           "jockey": "塩津璃菜",
           "trainer": "諏訪貴正",
           "horseWeight": null,
-          "odds": 15.5,
+          "odds": 10.9,
           "recent": [
             {
               "fin": 14,
@@ -1661,7 +1661,7 @@ window.RACE_DATA = {
           "jockey": "土方颯太",
           "trainer": "高馬元紘",
           "horseWeight": null,
-          "odds": 6.1,
+          "odds": 9.4,
           "recent": [
             {
               "fin": 7,
@@ -1685,7 +1685,7 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202650121103",
-      "oddsUpdatedAt": "11:20"
+      "oddsUpdatedAt": "11:30"
     },
     {
       "raceNo": 4,
@@ -6879,5 +6879,5 @@ window.RACE_DATA = {
       "raceId": "202650121112"
     }
   ],
-  "oddsUpdatedAt": "11:20"
+  "oddsUpdatedAt": "11:30"
 };
