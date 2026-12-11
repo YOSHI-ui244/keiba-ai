@@ -573,7 +573,7 @@ window.RACE_DATA = {
           "jockey": "甲賀弘隆",
           "trainer": "室井眞文",
           "horseWeight": null,
-          "odds": 49.0,
+          "odds": 53.3,
           "recent": [
             {
               "fin": 11,
@@ -635,7 +635,7 @@ window.RACE_DATA = {
           "jockey": "松戸政也",
           "trainer": "宗綱泰彦",
           "horseWeight": null,
-          "odds": 13.5,
+          "odds": 14.5,
           "recent": [
             {
               "fin": 13,
@@ -691,7 +691,7 @@ window.RACE_DATA = {
           "jockey": "平瀬城久",
           "trainer": "藤田弘治",
           "horseWeight": null,
-          "odds": 7.6,
+          "odds": 5.9,
           "recent": [
             {
               "fin": 10,
@@ -717,7 +717,7 @@ window.RACE_DATA = {
           "jockey": "田知弘久",
           "trainer": "金田一昌",
           "horseWeight": null,
-          "odds": 13.8,
+          "odds": 13.1,
           "recent": [
             {
               "fin": 12,
@@ -755,7 +755,7 @@ window.RACE_DATA = {
           "jockey": "吉原寛人",
           "trainer": "加藤和義",
           "horseWeight": null,
-          "odds": null,
+          "odds": 1.1,
           "recent": [
             {
               "fin": 16,
@@ -775,7 +775,7 @@ window.RACE_DATA = {
           "jockey": "沖静男",
           "trainer": "黒木豊",
           "horseWeight": null,
-          "odds": 80.2,
+          "odds": 88.9,
           "recent": [
             {
               "fin": 9,
@@ -839,7 +839,7 @@ window.RACE_DATA = {
           "jockey": "兼子千央",
           "trainer": "加藤和宏",
           "horseWeight": null,
-          "odds": 36.8,
+          "odds": 34.0,
           "recent": [
             {
               "fin": 16,
@@ -857,7 +857,7 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202646121102",
-      "oddsUpdatedAt": "15:00"
+      "oddsUpdatedAt": "15:10"
     },
     {
       "raceNo": 3,
@@ -5733,5 +5733,5 @@ window.RACE_DATA = {
       "raceId": "202646121111"
     }
   ],
-  "oddsUpdatedAt": "15:00"
+  "oddsUpdatedAt": "15:10"
 };
