@@ -5785,7 +5785,7 @@ window.RACE_DATA = {
       "name": "AIさがのうまこ賞(B)",
       "distance": 1400,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "稍",
       "startTime": "19:35",
       "grade": "サラ系一般 B",
       "meetingInfo": [
@@ -5804,7 +5804,7 @@ window.RACE_DATA = {
           "jockey": "松井伸也",
           "trainer": "矢野久美",
           "horseWeight": null,
-          "odds": null,
+          "odds": 12.4,
           "recent": [
             {
               "fin": 3,
@@ -5868,7 +5868,7 @@ window.RACE_DATA = {
           "jockey": "山口勲",
           "trainer": "東眞市",
           "horseWeight": null,
-          "odds": null,
+          "odds": 1.2,
           "recent": [
             {
               "fin": 15,
@@ -5930,7 +5930,7 @@ window.RACE_DATA = {
           "jockey": "竹吉徹",
           "trainer": "渡辺博文",
           "horseWeight": null,
-          "odds": null,
+          "odds": 123.6,
           "recent": [
             {
               "fin": 5,
@@ -5996,7 +5996,7 @@ window.RACE_DATA = {
           "jockey": "石川倭",
           "trainer": "真島元徳",
           "horseWeight": null,
-          "odds": null,
+          "odds": 17.4,
           "recent": [
             {
               "fin": 10,
@@ -6062,7 +6062,7 @@ window.RACE_DATA = {
           "jockey": "永野猛蔵",
           "trainer": "真島元徳",
           "horseWeight": null,
-          "odds": null,
+          "odds": 13.3,
           "recent": [
             {
               "fin": 5,
@@ -6126,7 +6126,7 @@ window.RACE_DATA = {
           "jockey": "小松丈二",
           "trainer": "中野博",
           "horseWeight": null,
-          "odds": null,
+          "odds": 52.3,
           "recent": [
             {
               "fin": 4,
@@ -6192,7 +6192,7 @@ window.RACE_DATA = {
           "jockey": "加茂飛翔",
           "trainer": "井樋明正",
           "horseWeight": null,
-          "odds": null,
+          "odds": 71.5,
           "recent": [
             {
               "fin": 8,
@@ -6256,7 +6256,7 @@ window.RACE_DATA = {
           "jockey": "長谷川蓮",
           "trainer": "東眞市",
           "horseWeight": null,
-          "odds": null,
+          "odds": 6.0,
           "recent": [
             {
               "fin": 2,
@@ -6322,7 +6322,7 @@ window.RACE_DATA = {
           "jockey": "川島拓",
           "trainer": "北村欣也",
           "horseWeight": null,
-          "odds": null,
+          "odds": 33.1,
           "recent": [
             {
               "fin": 7,
@@ -6377,7 +6377,8 @@ window.RACE_DATA = {
           "style": "追"
         }
       ],
-      "raceId": "202655121210"
+      "raceId": "202655121210",
+      "oddsUpdatedAt": "19:10"
     },
     {
       "raceNo": 11,
@@ -7904,5 +7905,5 @@ window.RACE_DATA = {
       "raceId": "202655121212"
     }
   ],
-  "oddsUpdatedAt": "19:00"
+  "oddsUpdatedAt": "19:10"
 };
