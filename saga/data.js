@@ -4531,7 +4531,7 @@ window.RACE_DATA = {
           "jockey": "山口勲",
           "trainer": "倉富隆一",
           "horseWeight": null,
-          "odds": 1.9,
+          "odds": 3.0,
           "recent": [
             {
               "fin": 13,
@@ -4593,7 +4593,7 @@ window.RACE_DATA = {
           "jockey": "永野猛蔵",
           "trainer": "真島元徳",
           "horseWeight": null,
-          "odds": 7.6,
+          "odds": 4.8,
           "recent": [
             {
               "fin": 4,
@@ -4657,7 +4657,7 @@ window.RACE_DATA = {
           "jockey": "田中純",
           "trainer": "古賀光範",
           "horseWeight": null,
-          "odds": 19.0,
+          "odds": 33.8,
           "recent": [
             {
               "fin": 5,
@@ -4723,7 +4723,7 @@ window.RACE_DATA = {
           "jockey": "山下裕貴",
           "trainer": "九日俊光",
           "horseWeight": null,
-          "odds": 8.3,
+          "odds": 15.4,
           "recent": [
             {
               "fin": 4,
@@ -4789,7 +4789,7 @@ window.RACE_DATA = {
           "jockey": "飛田愛斗",
           "trainer": "古賀光範",
           "horseWeight": null,
-          "odds": 3.7,
+          "odds": 2.5,
           "recent": [
             {
               "fin": 1,
@@ -4855,7 +4855,7 @@ window.RACE_DATA = {
           "jockey": "石川慎将",
           "trainer": "手島勝利",
           "horseWeight": null,
-          "odds": 8.1,
+          "odds": 4.7,
           "recent": [
             {
               "fin": 2,
@@ -4919,7 +4919,7 @@ window.RACE_DATA = {
           "jockey": "長谷川蓮",
           "trainer": "松島壽",
           "horseWeight": null,
-          "odds": 30.6,
+          "odds": 38.7,
           "recent": [
             {
               "fin": 6,
@@ -4977,7 +4977,7 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202655121308",
-      "oddsUpdatedAt": "18:50"
+      "oddsUpdatedAt": "19:00"
     },
     {
       "raceNo": 9,
@@ -7101,5 +7101,5 @@ window.RACE_DATA = {
       "raceId": "202655121311"
     }
   ],
-  "oddsUpdatedAt": "18:50"
+  "oddsUpdatedAt": "19:00"
 };
