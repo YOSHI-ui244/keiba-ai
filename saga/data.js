@@ -5861,7 +5861,7 @@ window.RACE_DATA = {
           "jockey": "大山真吾",
           "trainer": "山田徹",
           "horseWeight": null,
-          "odds": 55.0,
+          "odds": 54.5,
           "recent": [
             {
               "fin": 7,
@@ -5925,7 +5925,7 @@ window.RACE_DATA = {
           "jockey": "竹吉徹",
           "trainer": "山田徹",
           "horseWeight": null,
-          "odds": 18.9,
+          "odds": 28.7,
           "recent": [
             {
               "fin": 2,
@@ -5989,7 +5989,7 @@ window.RACE_DATA = {
           "jockey": "石川倭",
           "trainer": "東眞市",
           "horseWeight": null,
-          "odds": 24.8,
+          "odds": 33.6,
           "recent": [
             {
               "fin": 10,
@@ -6051,7 +6051,7 @@ window.RACE_DATA = {
           "jockey": "出水拓人",
           "trainer": "中川竜馬",
           "horseWeight": null,
-          "odds": 15.3,
+          "odds": 25.9,
           "recent": [
             {
               "fin": 7,
@@ -6117,7 +6117,7 @@ window.RACE_DATA = {
           "jockey": "田中直人",
           "trainer": "土井道隆",
           "horseWeight": null,
-          "odds": 1.9,
+          "odds": 1.8,
           "recent": [
             {
               "fin": 7,
@@ -6181,7 +6181,7 @@ window.RACE_DATA = {
           "jockey": "永野猛蔵",
           "trainer": "平山宏秀",
           "horseWeight": null,
-          "odds": 9.8,
+          "odds": 13.0,
           "recent": [
             {
               "fin": 1,
@@ -6247,7 +6247,7 @@ window.RACE_DATA = {
           "jockey": "長谷川蓮",
           "trainer": "東眞市",
           "horseWeight": null,
-          "odds": 4.8,
+          "odds": 3.6,
           "recent": [
             {
               "fin": 4,
@@ -6313,7 +6313,7 @@ window.RACE_DATA = {
           "jockey": "飛田愛斗",
           "trainer": "池田忠好",
           "horseWeight": null,
-          "odds": 5.3,
+          "odds": 5.9,
           "recent": [
             {
               "fin": 1,
@@ -6379,7 +6379,7 @@ window.RACE_DATA = {
           "jockey": "山口勲",
           "trainer": "東眞市",
           "horseWeight": null,
-          "odds": 12.7,
+          "odds": 16.3,
           "recent": [
             {
               "fin": 4,
@@ -6437,7 +6437,7 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202655121310",
-      "oddsUpdatedAt": "19:50"
+      "oddsUpdatedAt": "20:00"
     },
     {
       "raceNo": 11,
@@ -7293,5 +7293,5 @@ window.RACE_DATA = {
       "raceId": "202655121311"
     }
   ],
-  "oddsUpdatedAt": "19:50"
+  "oddsUpdatedAt": "20:00"
 };
