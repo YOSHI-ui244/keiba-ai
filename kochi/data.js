@@ -858,7 +858,7 @@ window.RACE_DATA = {
           "jockey": "赤岡修次",
           "trainer": "田中守",
           "horseWeight": null,
-          "odds": 1.6,
+          "odds": 1.4,
           "recent": [
             {
               "fin": 10,
@@ -982,7 +982,7 @@ window.RACE_DATA = {
           "jockey": "木村直輝",
           "trainer": "那俄性哲",
           "horseWeight": null,
-          "odds": 25.2,
+          "odds": 42.3,
           "recent": [
             {
               "fin": 6,
@@ -1046,7 +1046,7 @@ window.RACE_DATA = {
           "jockey": "塚本直之",
           "trainer": "胡本友晴",
           "horseWeight": null,
-          "odds": 19.0,
+          "odds": 14.7,
           "recent": [
             {
               "fin": 5,
@@ -1112,7 +1112,7 @@ window.RACE_DATA = {
           "jockey": "岡遼太郎",
           "trainer": "宮川浩一",
           "horseWeight": null,
-          "odds": 25.2,
+          "odds": 13.7,
           "recent": [
             {
               "fin": 9,
@@ -1178,7 +1178,7 @@ window.RACE_DATA = {
           "jockey": "阿部基嗣",
           "trainer": "西山裕貴",
           "horseWeight": null,
-          "odds": 5.6,
+          "odds": 9.2,
           "recent": [
             {
               "fin": 5,
@@ -1242,7 +1242,7 @@ window.RACE_DATA = {
           "jockey": "井上瑛太",
           "trainer": "国澤輝幸",
           "horseWeight": null,
-          "odds": 9.8,
+          "odds": 17.7,
           "recent": [
             {
               "fin": 3,
@@ -1306,7 +1306,7 @@ window.RACE_DATA = {
           "jockey": "濱尚美",
           "trainer": "胡本友晴",
           "horseWeight": null,
-          "odds": 27.7,
+          "odds": 27.1,
           "recent": [
             {
               "fin": 11,
@@ -1364,7 +1364,7 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202654121304",
-      "oddsUpdatedAt": "16:20"
+      "oddsUpdatedAt": "16:30"
     },
     {
       "raceNo": 5,
@@ -6961,5 +6961,5 @@ window.RACE_DATA = {
       "raceId": "202654121312"
     }
   ],
-  "oddsUpdatedAt": "16:20"
+  "oddsUpdatedAt": "16:30"
 };
