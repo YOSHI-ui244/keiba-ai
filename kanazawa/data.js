@@ -33,7 +33,7 @@ window.RACE_DATA = {
           "jockey": "中島龍也",
           "trainer": "葛山晃平",
           "horseWeight": null,
-          "odds": null,
+          "odds": 1.1,
           "recent": [
             {
               "fin": 1,
@@ -87,7 +87,7 @@ window.RACE_DATA = {
           "jockey": "吉田晃浩",
           "trainer": "佐藤茂",
           "horseWeight": null,
-          "odds": 39.2,
+          "odds": 34.3,
           "recent": [
             {
               "fin": 6,
@@ -153,7 +153,7 @@ window.RACE_DATA = {
           "jockey": "塚本征吾",
           "trainer": "加藤和宏",
           "horseWeight": null,
-          "odds": 18.7,
+          "odds": 13.3,
           "recent": [
             {
               "fin": 6,
@@ -207,7 +207,7 @@ window.RACE_DATA = {
           "jockey": "望月洵輝",
           "trainer": "井樋一也",
           "horseWeight": null,
-          "odds": 12.4,
+          "odds": 11.4,
           "recent": [
             {
               "fin": 3,
@@ -273,7 +273,7 @@ window.RACE_DATA = {
           "jockey": "栗原大河",
           "trainer": "菅原欣也",
           "horseWeight": null,
-          "odds": 26.9,
+          "odds": 20.0,
           "recent": [
             {
               "fin": 2,
@@ -339,7 +339,7 @@ window.RACE_DATA = {
           "jockey": "松戸政也",
           "trainer": "中川雅之",
           "horseWeight": null,
-          "odds": 11.6,
+          "odds": 11.0,
           "recent": [
             {
               "fin": 9,
@@ -403,7 +403,7 @@ window.RACE_DATA = {
           "jockey": "沖静男",
           "trainer": "川添明弘",
           "horseWeight": null,
-          "odds": 32.7,
+          "odds": 27.0,
           "recent": [
             {
               "fin": 6,
@@ -461,7 +461,7 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202646121301",
-      "oddsUpdatedAt": "12:50"
+      "oddsUpdatedAt": "13:00"
     },
     {
       "raceNo": 2,
@@ -4178,5 +4178,5 @@ window.RACE_DATA = {
       "raceId": "202646121309"
     }
   ],
-  "oddsUpdatedAt": "12:50"
+  "oddsUpdatedAt": "13:00"
 };
