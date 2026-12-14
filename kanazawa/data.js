@@ -1447,7 +1447,7 @@ window.RACE_DATA = {
           "jockey": "浅野登生",
           "trainer": "菅原欣也",
           "horseWeight": null,
-          "odds": 17.3,
+          "odds": 26.6,
           "recent": [
             {
               "fin": 6,
@@ -1513,7 +1513,7 @@ window.RACE_DATA = {
           "jockey": "沖静男",
           "trainer": "川添明弘",
           "horseWeight": null,
-          "odds": 1.2,
+          "odds": 1.6,
           "recent": [
             {
               "fin": 16,
@@ -1575,7 +1575,7 @@ window.RACE_DATA = {
           "jockey": "栗原大河",
           "trainer": "菅原欣也",
           "horseWeight": null,
-          "odds": 22.7,
+          "odds": 7.7,
           "recent": [
             {
               "fin": 7,
@@ -1641,7 +1641,7 @@ window.RACE_DATA = {
           "jockey": "服部大地",
           "trainer": "川添明弘",
           "horseWeight": null,
-          "odds": 119.2,
+          "odds": 81.8,
           "recent": [
             {
               "fin": 7,
@@ -1771,7 +1771,7 @@ window.RACE_DATA = {
           "jockey": "松戸政也",
           "trainer": "菅原欣也",
           "horseWeight": null,
-          "odds": 9.6,
+          "odds": 5.3,
           "recent": [
             {
               "fin": 7,
@@ -1837,7 +1837,7 @@ window.RACE_DATA = {
           "jockey": "平瀬城久",
           "trainer": "池田敦",
           "horseWeight": null,
-          "odds": 29.8,
+          "odds": 6.7,
           "recent": [
             {
               "fin": 6,
@@ -1903,7 +1903,7 @@ window.RACE_DATA = {
           "jockey": "吉田晃浩",
           "trainer": "佐藤茂",
           "horseWeight": null,
-          "odds": 8.8,
+          "odds": 15.7,
           "recent": [
             {
               "fin": 2,
@@ -1961,7 +1961,7 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202646121403",
-      "oddsUpdatedAt": "15:20"
+      "oddsUpdatedAt": "15:30"
     },
     {
       "raceNo": 4,
@@ -7368,5 +7368,5 @@ window.RACE_DATA = {
       "raceId": "202646121411"
     }
   ],
-  "oddsUpdatedAt": "15:20"
+  "oddsUpdatedAt": "15:30"
 };
