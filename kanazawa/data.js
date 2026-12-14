@@ -739,7 +739,7 @@ window.RACE_DATA = {
           "jockey": "米倉知",
           "trainer": "堀場裕充",
           "horseWeight": null,
-          "odds": 18.9,
+          "odds": 20.4,
           "recent": [
             {
               "fin": 5,
@@ -805,7 +805,7 @@ window.RACE_DATA = {
           "jockey": "甲賀弘隆",
           "trainer": "堀場裕充",
           "horseWeight": null,
-          "odds": 10.7,
+          "odds": 8.2,
           "recent": [
             {
               "fin": 10,
@@ -867,7 +867,7 @@ window.RACE_DATA = {
           "jockey": "田知弘久",
           "trainer": "金田一昌",
           "horseWeight": null,
-          "odds": 5.1,
+          "odds": 6.2,
           "recent": [
             {
               "fin": 2,
@@ -933,7 +933,7 @@ window.RACE_DATA = {
           "jockey": "吉田晃浩",
           "trainer": "宗綱泰彦",
           "horseWeight": null,
-          "odds": 30.6,
+          "odds": 50.6,
           "recent": [
             {
               "fin": 10,
@@ -999,7 +999,7 @@ window.RACE_DATA = {
           "jockey": "青柳正義",
           "trainer": "鈴木正也",
           "horseWeight": null,
-          "odds": 3.6,
+          "odds": 2.6,
           "recent": [
             {
               "fin": 5,
@@ -1063,7 +1063,7 @@ window.RACE_DATA = {
           "jockey": "服部大地",
           "trainer": "川添明弘",
           "horseWeight": null,
-          "odds": 12.8,
+          "odds": 18.6,
           "recent": [
             {
               "fin": 1,
@@ -1195,7 +1195,7 @@ window.RACE_DATA = {
           "jockey": "松戸政也",
           "trainer": "高橋優子",
           "horseWeight": null,
-          "odds": 4.8,
+          "odds": 6.6,
           "recent": [
             {
               "fin": 3,
@@ -1317,7 +1317,7 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202646121402",
-      "oddsUpdatedAt": "14:40"
+      "oddsUpdatedAt": "14:50"
     },
     {
       "raceNo": 3,
@@ -7263,5 +7263,5 @@ window.RACE_DATA = {
       "raceId": "202646121411"
     }
   ],
-  "oddsUpdatedAt": "14:40"
+  "oddsUpdatedAt": "14:50"
 };
