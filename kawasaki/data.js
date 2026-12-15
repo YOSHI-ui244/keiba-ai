@@ -14,7 +14,7 @@ window.RACE_DATA = {
       "name": "2歳6",
       "distance": 1400,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "不",
       "startTime": "15:00",
       "grade": "サラ系２歳 2歳",
       "meetingInfo": [
@@ -33,7 +33,7 @@ window.RACE_DATA = {
           "jockey": "加藤雄真",
           "trainer": "山崎尋美",
           "horseWeight": null,
-          "odds": 13.9,
+          "odds": 6.2,
           "recent": []
         },
         {
@@ -46,7 +46,7 @@ window.RACE_DATA = {
           "jockey": "町田直希",
           "trainer": "田島寿一",
           "horseWeight": null,
-          "odds": 8.6,
+          "odds": 28.0,
           "recent": []
         },
         {
@@ -59,7 +59,7 @@ window.RACE_DATA = {
           "jockey": "本橋孝太",
           "trainer": "酒井忍",
           "horseWeight": null,
-          "odds": 2.8,
+          "odds": 1.8,
           "recent": []
         },
         {
@@ -72,7 +72,7 @@ window.RACE_DATA = {
           "jockey": "岡村健司",
           "trainer": "茂木浩幸",
           "horseWeight": null,
-          "odds": 3.1,
+          "odds": 5.5,
           "recent": []
         },
         {
@@ -85,7 +85,7 @@ window.RACE_DATA = {
           "jockey": "櫻井光輔",
           "trainer": "山崎裕也",
           "horseWeight": null,
-          "odds": 7.7,
+          "odds": 10.7,
           "recent": []
         },
         {
@@ -98,7 +98,7 @@ window.RACE_DATA = {
           "jockey": "中越琉世",
           "trainer": "佐藤博紀",
           "horseWeight": null,
-          "odds": 12.4,
+          "odds": 22.1,
           "recent": []
         },
         {
@@ -111,7 +111,7 @@ window.RACE_DATA = {
           "jockey": "阿部龍",
           "trainer": "山崎尋美",
           "horseWeight": null,
-          "odds": 15.4,
+          "odds": 14.9,
           "recent": []
         },
         {
@@ -124,11 +124,12 @@ window.RACE_DATA = {
           "jockey": "神尾香澄",
           "trainer": "鈴木義久",
           "horseWeight": null,
-          "odds": 9.9,
+          "odds": 8.5,
           "recent": []
         }
       ],
-      "raceId": "202645121501"
+      "raceId": "202645121501",
+      "oddsUpdatedAt": "14:40"
     },
     {
       "raceNo": 2,
@@ -7272,5 +7273,6 @@ window.RACE_DATA = {
       ],
       "raceId": "202645121512"
     }
-  ]
+  ],
+  "oddsUpdatedAt": "14:40"
 };
