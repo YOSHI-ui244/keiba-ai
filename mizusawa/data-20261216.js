@@ -1,0 +1,6355 @@
+// このファイルは fetch_data.py により自動生成されています
+// 取得日時: 2026-12-15 12:00
+window.RACE_DATA = {
+  "venue": "水沢競馬場",
+  "date": "2026年12月16日(水)",
+  "meeting": "第9回 水沢開催 3日目",
+  "fetchedAt": "2026-12-15 12:00",
+  "source": "netkeiba",
+  "isArchive": false,
+  "isPreview": true,
+  "races": [
+    {
+      "raceNo": 1,
+      "name": "2歳",
+      "distance": 1400,
+      "surface": "ダ",
+      "condition": "−",
+      "startTime": "10:30",
+      "grade": "サラ系２歳 2歳",
+      "meetingInfo": [
+        "9回",
+        "水沢",
+        "3日目"
+      ],
+      "horses": [
+        {
+          "num": 1,
+          "waku": 1,
+          "name": "エグゼクティブ",
+          "horseId": "2024101665",
+          "sexAge": "牝2",
+          "weight": 53.0,
+          "jockey": "坂井瑛音",
+          "trainer": "小林俊彦",
+          "horseWeight": null,
+          "odds": 12.8,
+          "recent": []
+        },
+        {
+          "num": 2,
+          "waku": 2,
+          "name": "アルミノダンク",
+          "horseId": "2024103900",
+          "sexAge": "牝2",
+          "weight": 54.0,
+          "jockey": "菅原辰徳",
+          "trainer": "瀬戸幸一",
+          "horseWeight": null,
+          "odds": 20.6,
+          "recent": []
+        },
+        {
+          "num": 3,
+          "waku": 3,
+          "name": "レオーネ",
+          "horseId": "2024101751",
+          "sexAge": "牝2",
+          "weight": 54.0,
+          "jockey": "阿部英俊",
+          "trainer": "吉田司",
+          "horseWeight": null,
+          "odds": 24.3,
+          "recent": []
+        },
+        {
+          "num": 4,
+          "waku": 4,
+          "name": "カイノマクアケ",
+          "horseId": "2024105429",
+          "sexAge": "牡2",
+          "weight": 55.0,
+          "jockey": "小林凌",
+          "trainer": "飯田弘道",
+          "horseWeight": null,
+          "odds": 8.6,
+          "recent": []
+        },
+        {
+          "num": 5,
+          "waku": 5,
+          "name": "ブライティアセレブ",
+          "horseId": "2024101449",
+          "sexAge": "牝2",
+          "weight": 54.0,
+          "jockey": "塚本涼人",
+          "trainer": "佐々木由",
+          "horseWeight": null,
+          "odds": 82.8,
+          "recent": []
+        },
+        {
+          "num": 6,
+          "waku": 6,
+          "name": "ラスティングボイス",
+          "horseId": "2024106405",
+          "sexAge": "牡2",
+          "weight": 55.0,
+          "jockey": "南郷家全",
+          "trainer": "佐々木由",
+          "horseWeight": null,
+          "odds": 8.6,
+          "recent": []
+        },
+        {
+          "num": 7,
+          "waku": 7,
+          "name": "カラーウィール",
+          "horseId": "2024105241",
+          "sexAge": "牡2",
+          "weight": 55.0,
+          "jockey": "山本政聡",
+          "trainer": "橘友和",
+          "horseWeight": null,
+          "odds": 2.4,
+          "recent": []
+        },
+        {
+          "num": 8,
+          "waku": 7,
+          "name": "ピカンチチェリー",
+          "horseId": "2024101512",
+          "sexAge": "牝2",
+          "weight": 54.0,
+          "jockey": "鈴木祐",
+          "trainer": "板垣吉則",
+          "horseWeight": null,
+          "odds": 13.1,
+          "recent": []
+        },
+        {
+          "num": 9,
+          "waku": 8,
+          "name": "マルケイルピナス",
+          "horseId": "2024107282",
+          "sexAge": "牝2",
+          "weight": 54.0,
+          "jockey": "村上忍",
+          "trainer": "石川栄",
+          "horseWeight": null,
+          "odds": 5.2,
+          "recent": []
+        },
+        {
+          "num": 10,
+          "waku": 8,
+          "name": "テンビーキャッスル",
+          "horseId": "2024103906",
+          "sexAge": "牝2",
+          "weight": 54.0,
+          "jockey": "岩本怜",
+          "trainer": "佐々木由",
+          "horseWeight": null,
+          "odds": 7.0,
+          "recent": []
+        }
+      ],
+      "raceId": "202636121601"
+    },
+    {
+      "raceNo": 2,
+      "name": "2歳",
+      "distance": 1400,
+      "surface": "ダ",
+      "condition": "−",
+      "startTime": "11:05",
+      "grade": "サラ系２歳 2歳",
+      "meetingInfo": [
+        "9回",
+        "水沢",
+        "3日目"
+      ],
+      "horses": [
+        {
+          "num": 1,
+          "waku": 1,
+          "name": "ラブゴート",
+          "horseId": "2024107406",
+          "sexAge": "牝2",
+          "weight": 53.0,
+          "jockey": "坂井瑛音",
+          "trainer": "菅原勲",
+          "horseWeight": null,
+          "odds": 32.9,
+          "recent": []
+        },
+        {
+          "num": 2,
+          "waku": 2,
+          "name": "パフスリーブ",
+          "horseId": "2024100409",
+          "sexAge": "牝2",
+          "weight": 54.0,
+          "jockey": "菅原辰徳",
+          "trainer": "菅原右吉",
+          "horseWeight": null,
+          "odds": 14.5,
+          "recent": []
+        },
+        {
+          "num": 3,
+          "waku": 3,
+          "name": "ミッドナイトハニー",
+          "horseId": "2024105529",
+          "sexAge": "牝2",
+          "weight": 52.0,
+          "jockey": "関本玲花",
+          "trainer": "木村暁",
+          "horseWeight": null,
+          "odds": 4.7,
+          "recent": []
+        },
+        {
+          "num": 4,
+          "waku": 4,
+          "name": "ジャンダルマン",
+          "horseId": "2024109062",
+          "sexAge": "牡2",
+          "weight": 55.0,
+          "jockey": "南郷家全",
+          "trainer": "櫻田浩樹",
+          "horseWeight": null,
+          "odds": 131.2,
+          "recent": []
+        },
+        {
+          "num": 5,
+          "waku": 5,
+          "name": "デイジーサンデー",
+          "horseId": "2024104810",
+          "sexAge": "牝2",
+          "weight": 54.0,
+          "jockey": "塚本涼人",
+          "trainer": "瀬戸幸一",
+          "horseWeight": null,
+          "odds": 12.2,
+          "recent": [
+            {
+              "fin": 7,
+              "date": "20260609",
+              "baba": "重",
+              "dist": "ダ1000"
+            },
+            {
+              "fin": 9,
+              "date": "20260520",
+              "baba": "良",
+              "dist": "ダ1100"
+            }
+          ],
+          "spd": 95,
+          "style": "追"
+        },
+        {
+          "num": 6,
+          "waku": 6,
+          "name": "フークプティット",
+          "horseId": "2024100854",
+          "sexAge": "牝2",
+          "weight": 54.0,
+          "jockey": "山本聡紀",
+          "trainer": "関本浩司",
+          "horseWeight": null,
+          "odds": 9.1,
+          "recent": [
+            {
+              "fin": 10,
+              "date": "20260610",
+              "baba": "稍",
+              "dist": "ダ1000"
+            }
+          ],
+          "spd": 86,
+          "style": "追"
+        },
+        {
+          "num": 7,
+          "waku": 7,
+          "name": "ゴールドシリウス",
+          "horseId": "2024101484",
+          "sexAge": "牡2",
+          "weight": 55.0,
+          "jockey": "小林凌",
+          "trainer": "高橋純",
+          "horseWeight": null,
+          "odds": 48.2,
+          "recent": [
+            {
+              "fin": 5,
+              "date": "20260528",
+              "baba": "稍",
+              "dist": "ダ1000"
+            }
+          ],
+          "spd": 90,
+          "style": "追"
+        },
+        {
+          "num": 8,
+          "waku": 7,
+          "name": "セブンスキメラ",
+          "horseId": "2024100406",
+          "sexAge": "牝2",
+          "weight": 54.0,
+          "jockey": "鈴木祐",
+          "trainer": "小林俊彦",
+          "horseWeight": null,
+          "odds": 8.0,
+          "recent": []
+        },
+        {
+          "num": 9,
+          "waku": 8,
+          "name": "ワクワク",
+          "horseId": "2024100198",
+          "sexAge": "牝2",
+          "weight": 54.0,
+          "jockey": "岩本怜",
+          "trainer": "佐藤祐司",
+          "horseWeight": null,
+          "odds": 4.3,
+          "recent": []
+        },
+        {
+          "num": 10,
+          "waku": 8,
+          "name": "ピレネー",
+          "horseId": "2024104122",
+          "sexAge": "牝2",
+          "weight": 54.0,
+          "jockey": "村上忍",
+          "trainer": "工藤裕孝",
+          "horseWeight": null,
+          "odds": 2.8,
+          "recent": []
+        }
+      ],
+      "raceId": "202636121602"
+    },
+    {
+      "raceNo": 3,
+      "name": "C2五組",
+      "distance": 1400,
+      "surface": "ダ",
+      "condition": "−",
+      "startTime": "11:40",
+      "grade": "サラ系一般 C2",
+      "meetingInfo": [
+        "9回",
+        "水沢",
+        "3日目"
+      ],
+      "horses": [
+        {
+          "num": 1,
+          "waku": 1,
+          "name": "カノープス",
+          "horseId": "2023104855",
+          "sexAge": "牝3",
+          "weight": 54.0,
+          "jockey": "小林凌",
+          "trainer": "永田幸宏",
+          "horseWeight": null,
+          "odds": 1.9,
+          "recent": [
+            {
+              "fin": 14,
+              "date": "20260912",
+              "baba": "不",
+              "dist": "ダ1800"
+            },
+            {
+              "fin": 4,
+              "date": "20260830",
+              "baba": "稍",
+              "dist": "ダ1800"
+            },
+            {
+              "fin": 7,
+              "date": "20260822",
+              "baba": "良",
+              "dist": "ダ1800"
+            },
+            {
+              "fin": 8,
+              "date": "20260809",
+              "baba": "良",
+              "dist": "ダ1800"
+            },
+            {
+              "fin": 14,
+              "date": "20260628",
+              "baba": "良",
+              "dist": "芝2600"
+            },
+            {
+              "fin": 14,
+              "date": "20260530",
+              "baba": "良",
+              "dist": "芝2000"
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "waku": 2,
+          "name": "フォーレ",
+          "horseId": "2021104533",
+          "sexAge": "牝5",
+          "weight": 54.0,
+          "jockey": "鈴木祐",
+          "trainer": "櫻田康二",
+          "horseWeight": null,
+          "odds": 33.7,
+          "recent": [
+            {
+              "fin": 2,
+              "date": "20260518",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 7,
+              "date": "20260505",
+              "baba": "重",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 2,
+              "date": "20260420",
+              "baba": "良",
+              "dist": "ダ1300"
+            },
+            {
+              "fin": 7,
+              "date": "20260323",
+              "baba": "良",
+              "dist": "ダ1300"
+            },
+            {
+              "fin": 9,
+              "date": "20241217",
+              "baba": "不",
+              "dist": "ダ1300"
+            },
+            {
+              "fin": 6,
+              "date": "20241210",
+              "baba": "重",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 5,
+              "date": "20241203",
+              "baba": "重",
+              "dist": "ダ1300"
+            },
+            {
+              "fin": 8,
+              "date": "20240829",
+              "baba": "不",
+              "dist": "ダ1400"
+            }
+          ],
+          "central": true,
+          "transfer": false,
+          "spd": 104,
+          "style": "逃"
+        },
+        {
+          "num": 3,
+          "waku": 3,
+          "name": "オールスパイス",
+          "horseId": "2022101519",
+          "sexAge": "牝4",
+          "weight": 54.0,
+          "jockey": "岩本怜",
+          "trainer": "佐藤敏彦",
+          "horseWeight": null,
+          "odds": 27.3,
+          "recent": [
+            {
+              "fin": 9,
+              "date": "20260610",
+              "baba": "稍",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 7,
+              "date": "20260527",
+              "baba": "良",
+              "dist": "ダ1000"
+            },
+            {
+              "fin": 14,
+              "date": "20260506",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 14,
+              "date": "20260216",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 10,
+              "date": "20260113",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 3,
+              "date": "20251231",
+              "baba": "稍",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 3,
+              "date": "20251205",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 6,
+              "date": "20251025",
+              "baba": "不",
+              "dist": "ダ1300"
+            }
+          ],
+          "spd": 109,
+          "style": "差"
+        },
+        {
+          "num": 4,
+          "waku": 4,
+          "name": "ウインディナナコ",
+          "horseId": "2023100321",
+          "sexAge": "牝3",
+          "weight": 54.0,
+          "jockey": "山本聡哉",
+          "trainer": "瀬戸幸一",
+          "horseWeight": null,
+          "odds": 5.8,
+          "recent": [
+            {
+              "fin": 8,
+              "date": "20260712",
+              "baba": "稍",
+              "dist": "芝1200"
+            },
+            {
+              "fin": 4,
+              "date": "20260628",
+              "baba": "良",
+              "dist": "芝1200"
+            },
+            {
+              "fin": 11,
+              "date": "20260307",
+              "baba": "重",
+              "dist": "ダ1200"
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "waku": 5,
+          "name": "フィレルレーヴ",
+          "horseId": "2023104351",
+          "sexAge": "牝3",
+          "weight": 54.0,
+          "jockey": "山本聡紀",
+          "trainer": "千葉幸喜",
+          "horseWeight": null,
+          "odds": 10.8,
+          "recent": [
+            {
+              "fin": 12,
+              "date": "20251026",
+              "baba": "稍",
+              "dist": "芝1400"
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "waku": 5,
+          "name": "ドルチェヴィータ",
+          "horseId": "2018103953",
+          "sexAge": "牝8",
+          "weight": 54.0,
+          "jockey": "阿部英俊",
+          "trainer": "工藤裕孝",
+          "horseWeight": null,
+          "odds": 369.0,
+          "recent": [
+            {
+              "fin": 4,
+              "date": "20260607",
+              "baba": "良",
+              "dist": "ダ1300"
+            },
+            {
+              "fin": 9,
+              "date": "20260531",
+              "baba": "良",
+              "dist": "ダ1300"
+            },
+            {
+              "fin": 7,
+              "date": "20260518",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 6,
+              "date": "20260511",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 10,
+              "date": "20260505",
+              "baba": "重",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 8,
+              "date": "20260428",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 9,
+              "date": "20260414",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 6,
+              "date": "20260407",
+              "baba": "稍",
+              "dist": "ダ1400"
+            }
+          ],
+          "central": true,
+          "transfer": false,
+          "spd": 119,
+          "style": "差"
+        },
+        {
+          "num": 7,
+          "waku": 6,
+          "name": "グラスアラバニーユ",
+          "horseId": "2019100957",
+          "sexAge": "牡7",
+          "weight": 56.0,
+          "jockey": "山本政聡",
+          "trainer": "西野直樹",
+          "horseWeight": null,
+          "odds": 16.8,
+          "recent": [
+            {
+              "fin": 7,
+              "date": "20260511",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 7,
+              "date": "20260423",
+              "baba": "良",
+              "dist": "ダ1500"
+            },
+            {
+              "fin": 12,
+              "date": "20260406",
+              "baba": "重",
+              "dist": "ダ1500"
+            },
+            {
+              "fin": 5,
+              "date": "20260317",
+              "baba": "良",
+              "dist": "ダ1500"
+            },
+            {
+              "fin": 9,
+              "date": "20260304",
+              "baba": "不",
+              "dist": "ダ1500"
+            },
+            {
+              "fin": 12,
+              "date": "20260103",
+              "baba": "稍",
+              "dist": "ダ1500"
+            },
+            {
+              "fin": 5,
+              "date": "20251219",
+              "baba": "稍",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 6,
+              "date": "20251118",
+              "baba": "良",
+              "dist": "ダ1400"
+            }
+          ],
+          "spd": 113,
+          "style": "差"
+        },
+        {
+          "num": 8,
+          "waku": 6,
+          "name": "サムライタイム",
+          "horseId": "2023106663",
+          "sexAge": "牝3",
+          "weight": 52.0,
+          "jockey": "関本玲花",
+          "trainer": "工藤裕孝",
+          "horseWeight": null,
+          "odds": 18.3,
+          "recent": [
+            {
+              "fin": 9,
+              "date": "20260324",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 12,
+              "date": "20260309",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 9,
+              "date": "20260216",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 9,
+              "date": "20260126",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 13,
+              "date": "20260112",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 10,
+              "date": "20251224",
+              "baba": "重",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 12,
+              "date": "20251201",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 10,
+              "date": "20251113",
+              "baba": "稍",
+              "dist": "ダ1400"
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "waku": 7,
+          "name": "バラミブンダ",
+          "horseId": "2023100370",
+          "sexAge": "牝3",
+          "weight": 54.0,
+          "jockey": "佐々木志",
+          "trainer": "櫻田康二",
+          "horseWeight": null,
+          "odds": 42.2,
+          "recent": [
+            {
+              "fin": 6,
+              "date": "20260324",
+              "baba": "良",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 5,
+              "date": "20260310",
+              "baba": "稍",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 13,
+              "date": "20260219",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 10,
+              "date": "20260127",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 13,
+              "date": "20260113",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 3,
+              "date": "20251224",
+              "baba": "重",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 6,
+              "date": "20250916",
+              "baba": "稍",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 4,
+              "date": "20250901",
+              "baba": "良",
+              "dist": "ダ1200"
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "waku": 7,
+          "name": "イケイケルノワール",
+          "horseId": "2023106244",
+          "sexAge": "セ3",
+          "weight": 56.0,
+          "jockey": "菅原辰徳",
+          "trainer": "千葉幸喜",
+          "horseWeight": null,
+          "odds": 6.2,
+          "recent": [
+            {
+              "fin": 14,
+              "date": "20260711",
+              "baba": "良",
+              "dist": "ダ1700"
+            },
+            {
+              "fin": 15,
+              "date": "20251101",
+              "baba": "不",
+              "dist": "ダ1400"
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "waku": 8,
+          "name": "メイショウオタモイ",
+          "horseId": "2023101063",
+          "sexAge": "牝3",
+          "weight": 53.0,
+          "jockey": "坂井瑛音",
+          "trainer": "陶文峰",
+          "horseWeight": null,
+          "odds": 15.4,
+          "recent": [
+            {
+              "fin": 3,
+              "date": "20260608",
+              "baba": "重",
+              "dist": "ダ1300"
+            },
+            {
+              "fin": 4,
+              "date": "20260525",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 13,
+              "date": "20260411",
+              "baba": "重",
+              "dist": "ダ1800"
+            },
+            {
+              "fin": 11,
+              "date": "20260228",
+              "baba": "重",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 15,
+              "date": "20251220",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 8,
+              "date": "20251206",
+              "baba": "良",
+              "dist": "ダ1200"
+            }
+          ],
+          "central": true,
+          "transfer": true,
+          "spd": 104,
+          "style": "先"
+        },
+        {
+          "num": 12,
+          "waku": 8,
+          "name": "ファイストス",
+          "horseId": "2021105324",
+          "sexAge": "牝5",
+          "weight": 50.0,
+          "jockey": "斉藤友香",
+          "trainer": "千葉幸喜",
+          "horseWeight": null,
+          "odds": 67.6,
+          "recent": [
+            {
+              "fin": 1,
+              "date": "20260608",
+              "baba": "不",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 2,
+              "date": "20260519",
+              "baba": "良",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 11,
+              "date": "20260427",
+              "baba": "不",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 7,
+              "date": "20260413",
+              "baba": "良",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 9,
+              "date": "20250715",
+              "baba": "稍",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 7,
+              "date": "20250630",
+              "baba": "良",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 6,
+              "date": "20250609",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 10,
+              "date": "20250519",
+              "baba": "重",
+              "dist": "ダ1400"
+            }
+          ],
+          "spd": 101,
+          "style": "先"
+        }
+      ],
+      "raceId": "202636121603"
+    },
+    {
+      "raceNo": 4,
+      "name": "C2四組",
+      "distance": 1400,
+      "surface": "ダ",
+      "condition": "−",
+      "startTime": "12:15",
+      "grade": "サラ系一般 C2",
+      "meetingInfo": [
+        "9回",
+        "水沢",
+        "3日目"
+      ],
+      "horses": [
+        {
+          "num": 1,
+          "waku": 1,
+          "name": "ルアグロール",
+          "horseId": "2023101699",
+          "sexAge": "セ3",
+          "weight": 56.0,
+          "jockey": "鈴木祐",
+          "trainer": "橘友和",
+          "horseWeight": null,
+          "odds": 5.1,
+          "recent": [
+            {
+              "fin": 14,
+              "date": "20260719",
+              "baba": "良",
+              "dist": "芝1800"
+            },
+            {
+              "fin": 11,
+              "date": "20260517",
+              "baba": "良",
+              "dist": "芝2400"
+            },
+            {
+              "fin": 5,
+              "date": "20260215",
+              "baba": "稍",
+              "dist": "芝1800"
+            },
+            {
+              "fin": 12,
+              "date": "20260111",
+              "baba": "良",
+              "dist": "ダ1800"
+            },
+            {
+              "fin": 7,
+              "date": "20251228",
+              "baba": "良",
+              "dist": "ダ1800"
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "waku": 2,
+          "name": "クラージュクリール",
+          "horseId": "2023103645",
+          "sexAge": "セ3",
+          "weight": 52.0,
+          "jockey": "斉藤友香",
+          "trainer": "工藤裕孝",
+          "horseWeight": null,
+          "odds": 35.9,
+          "recent": [
+            {
+              "fin": 9,
+              "date": "20260602",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 6,
+              "date": "20260519",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 3,
+              "date": "20260506",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 5,
+              "date": "20260421",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 6,
+              "date": "20260406",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 2,
+              "date": "20260315",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 6,
+              "date": "20251222",
+              "baba": "重",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 9,
+              "date": "20251210",
+              "baba": "不",
+              "dist": "ダ1400"
+            }
+          ],
+          "spd": 100,
+          "style": "先"
+        },
+        {
+          "num": 3,
+          "waku": 3,
+          "name": "アルティマローネ",
+          "horseId": "2023106811",
+          "sexAge": "牝3",
+          "weight": 54.0,
+          "jockey": "高橋悠里",
+          "trainer": "高橋純",
+          "horseWeight": null,
+          "odds": 28.1,
+          "recent": [
+            {
+              "fin": 7,
+              "date": "20260829",
+              "baba": "稍",
+              "dist": "芝2200"
+            },
+            {
+              "fin": 7,
+              "date": "20260816",
+              "baba": "良",
+              "dist": "芝2400"
+            },
+            {
+              "fin": 2,
+              "date": "20260704",
+              "baba": "良",
+              "dist": "芝2000"
+            },
+            {
+              "fin": 8,
+              "date": "20260418",
+              "baba": "良",
+              "dist": "芝2000"
+            },
+            {
+              "fin": 5,
+              "date": "20260125",
+              "baba": "良",
+              "dist": "芝2000"
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "waku": 4,
+          "name": "カピトリーノ",
+          "horseId": "2022102803",
+          "sexAge": "セ4",
+          "weight": 54.0,
+          "jockey": "関本玲花",
+          "trainer": "永田幸宏",
+          "horseWeight": null,
+          "odds": 137.7,
+          "recent": [
+            {
+              "fin": 7,
+              "date": "20260330",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 9,
+              "date": "20260315",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 11,
+              "date": "20250902",
+              "baba": "重",
+              "dist": "芝1700"
+            },
+            {
+              "fin": 9,
+              "date": "20250819",
+              "baba": "良",
+              "dist": "芝1700"
+            },
+            {
+              "fin": 11,
+              "date": "20250805",
+              "baba": "稍",
+              "dist": "芝1700"
+            },
+            {
+              "fin": 10,
+              "date": "20250407",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 1,
+              "date": "20250310",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 8,
+              "date": "20241217",
+              "baba": "不",
+              "dist": "ダ1400"
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "waku": 5,
+          "name": "ファンタズマ",
+          "horseId": "2022105048",
+          "sexAge": "牡4",
+          "weight": 56.0,
+          "jockey": "村上忍",
+          "trainer": "及川良春",
+          "horseWeight": null,
+          "odds": 8.9,
+          "recent": [
+            {
+              "fin": 5,
+              "date": "20260607",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 8,
+              "date": "20260517",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 6,
+              "date": "20260504",
+              "baba": "不",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 6,
+              "date": "20260406",
+              "baba": "稍",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 7,
+              "date": "20260324",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 8,
+              "date": "20260310",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 6,
+              "date": "20251209",
+              "baba": "不",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 5,
+              "date": "20251126",
+              "baba": "稍",
+              "dist": "ダ1600"
+            }
+          ],
+          "central": true,
+          "transfer": false,
+          "spd": 110,
+          "style": "差"
+        },
+        {
+          "num": 6,
+          "waku": 5,
+          "name": "エムティヒビキ",
+          "horseId": "2020100567",
+          "sexAge": "セ6",
+          "weight": 56.0,
+          "jockey": "岩本怜",
+          "trainer": "佐藤敏彦",
+          "horseWeight": null,
+          "odds": 329.2,
+          "recent": [
+            {
+              "fin": 6,
+              "date": "20260608",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 10,
+              "date": "20260525",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 3,
+              "date": "20260518",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 8,
+              "date": "20260511",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 9,
+              "date": "20260505",
+              "baba": "重",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 10,
+              "date": "20260428",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 9,
+              "date": "20260421",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 7,
+              "date": "20260414",
+              "baba": "良",
+              "dist": "ダ1400"
+            }
+          ],
+          "spd": 109,
+          "style": "差"
+        },
+        {
+          "num": 7,
+          "waku": 6,
+          "name": "ハッピーダンス",
+          "horseId": "2021105916",
+          "sexAge": "牝5",
+          "weight": 54.0,
+          "jockey": "山本政聡",
+          "trainer": "伊藤和忍",
+          "horseWeight": null,
+          "odds": 17.7,
+          "recent": [
+            {
+              "fin": 12,
+              "date": "20260531",
+              "baba": "良",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 9,
+              "date": "20260322",
+              "baba": "稍",
+              "dist": "ダ1300"
+            },
+            {
+              "fin": 10,
+              "date": "20260306",
+              "baba": "不",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 8,
+              "date": "20260222",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 8,
+              "date": "20260212",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 9,
+              "date": "20260129",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 7,
+              "date": "20260110",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 9,
+              "date": "20251220",
+              "baba": "良",
+              "dist": "ダ1400"
+            }
+          ],
+          "central": true,
+          "transfer": false,
+          "spd": 115,
+          "style": "追"
+        },
+        {
+          "num": 8,
+          "waku": 6,
+          "name": "フラワーカンパニー",
+          "horseId": "2021104909",
+          "sexAge": "牝5",
+          "weight": 54.0,
+          "jockey": "佐々木志",
+          "trainer": "永田幸宏",
+          "horseWeight": null,
+          "odds": 69.9,
+          "recent": [
+            {
+              "fin": 4,
+              "date": "20260608",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 6,
+              "date": "20260525",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 7,
+              "date": "20260506",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 7,
+              "date": "20260421",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 5,
+              "date": "20260407",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 8,
+              "date": "20260201",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 9,
+              "date": "20260117",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 5,
+              "date": "20251228",
+              "baba": "稍",
+              "dist": "ダ1400"
+            }
+          ],
+          "spd": 111,
+          "style": "追"
+        },
+        {
+          "num": 9,
+          "waku": 7,
+          "name": "トーレス",
+          "horseId": "2023100645",
+          "sexAge": "牡3",
+          "weight": 56.0,
+          "jockey": "山本聡哉",
+          "trainer": "菅原勲",
+          "horseWeight": null,
+          "odds": 1.5,
+          "recent": [
+            {
+              "fin": 12,
+              "date": "20260816",
+              "baba": "良",
+              "dist": "芝2000"
+            },
+            {
+              "fin": 9,
+              "date": "20260719",
+              "baba": "不",
+              "dist": "ダ1700"
+            },
+            {
+              "fin": 8,
+              "date": "20260627",
+              "baba": "不",
+              "dist": "ダ1700"
+            },
+            {
+              "fin": 8,
+              "date": "20260613",
+              "baba": "稍",
+              "dist": "ダ1700"
+            },
+            {
+              "fin": 6,
+              "date": "20260328",
+              "baba": "稍",
+              "dist": "ダ1800"
+            },
+            {
+              "fin": 11,
+              "date": "20260308",
+              "baba": "良",
+              "dist": "ダ1800"
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "waku": 7,
+          "name": "ダイビングキャッチ",
+          "horseId": "2023103476",
+          "sexAge": "セ3",
+          "weight": 56.0,
+          "jockey": "阿部英俊",
+          "trainer": "工藤裕孝",
+          "horseWeight": null,
+          "odds": 10.2,
+          "recent": [
+            {
+              "fin": 5,
+              "date": "20260603",
+              "baba": "良",
+              "dist": "ダ1000"
+            },
+            {
+              "fin": 16,
+              "date": "20260419",
+              "baba": "良",
+              "dist": "芝2000"
+            },
+            {
+              "fin": 16,
+              "date": "20260411",
+              "baba": "良",
+              "dist": "芝2000"
+            },
+            {
+              "fin": 17,
+              "date": "20260104",
+              "baba": "良",
+              "dist": "芝2000"
+            }
+          ],
+          "central": true,
+          "transfer": true,
+          "spd": 96,
+          "style": "差"
+        },
+        {
+          "num": 11,
+          "waku": 8,
+          "name": "ルビーサンセット",
+          "horseId": "2023107338",
+          "sexAge": "牝3",
+          "weight": 54.0,
+          "jockey": "菅原辰徳",
+          "trainer": "新田守",
+          "horseWeight": null,
+          "odds": 24.5,
+          "recent": [
+            {
+              "fin": 18,
+              "date": "20260802",
+              "baba": "良",
+              "dist": "芝1800"
+            },
+            {
+              "fin": 14,
+              "date": "20260719",
+              "baba": "良",
+              "dist": "芝2000"
+            },
+            {
+              "fin": 16,
+              "date": "20260509",
+              "baba": "良",
+              "dist": "芝1400"
+            },
+            {
+              "fin": 10,
+              "date": "20260214",
+              "baba": "良",
+              "dist": "ダ1400"
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "waku": 8,
+          "name": "ボグラーモデル",
+          "horseId": "2023106435",
+          "sexAge": "牡3",
+          "weight": 55.0,
+          "jockey": "坂井瑛音",
+          "trainer": "畠山信一",
+          "horseWeight": null,
+          "odds": 110.9,
+          "recent": [
+            {
+              "fin": 12,
+              "date": "20260602",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 7,
+              "date": "20260519",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 2,
+              "date": "20260506",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 1,
+              "date": "20260412",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 2,
+              "date": "20260330",
+              "baba": "稍",
+              "dist": "ダ1300"
+            },
+            {
+              "fin": 3,
+              "date": "20260316",
+              "baba": "良",
+              "dist": "ダ1300"
+            },
+            {
+              "fin": 15,
+              "date": "20260201",
+              "baba": "良",
+              "dist": "芝2000"
+            },
+            {
+              "fin": 13,
+              "date": "20260105",
+              "baba": "良",
+              "dist": "芝2000"
+            }
+          ],
+          "central": true,
+          "transfer": false,
+          "spd": 106,
+          "style": "先"
+        }
+      ],
+      "raceId": "202636121604"
+    },
+    {
+      "raceNo": 5,
+      "name": "C2三組",
+      "distance": 1400,
+      "surface": "ダ",
+      "condition": "−",
+      "startTime": "12:50",
+      "grade": "サラ系一般 C2",
+      "meetingInfo": [
+        "9回",
+        "水沢",
+        "3日目"
+      ],
+      "horses": [
+        {
+          "num": 1,
+          "waku": 1,
+          "name": "ジュレヴァー",
+          "horseId": "2021101320",
+          "sexAge": "牝5",
+          "weight": 53.0,
+          "jockey": "坂井瑛音",
+          "trainer": "菅原右吉",
+          "horseWeight": null,
+          "odds": 9.6,
+          "recent": [
+            {
+              "fin": 10,
+              "date": "20260607",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 6,
+              "date": "20260526",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 9,
+              "date": "20260512",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 1,
+              "date": "20260427",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 11,
+              "date": "20260414",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 7,
+              "date": "20260331",
+              "baba": "不",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 8,
+              "date": "20260317",
+              "baba": "良",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 2,
+              "date": "20251230",
+              "baba": "重",
+              "dist": "ダ1400"
+            }
+          ],
+          "spd": 107,
+          "style": "先"
+        },
+        {
+          "num": 2,
+          "waku": 2,
+          "name": "エバーアリエル",
+          "horseId": "2021105822",
+          "sexAge": "牝5",
+          "weight": 52.0,
+          "jockey": "関本玲花",
+          "trainer": "工藤裕孝",
+          "horseWeight": null,
+          "odds": 19.7,
+          "recent": [
+            {
+              "fin": 4,
+              "date": "20260531",
+              "baba": "良",
+              "dist": "ダ1300"
+            },
+            {
+              "fin": 8,
+              "date": "20260524",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 4,
+              "date": "20260510",
+              "baba": "稍",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 7,
+              "date": "20260427",
+              "baba": "良",
+              "dist": "ダ1300"
+            },
+            {
+              "fin": 7,
+              "date": "20260419",
+              "baba": "良",
+              "dist": "ダ1300"
+            },
+            {
+              "fin": 8,
+              "date": "20260405",
+              "baba": "重",
+              "dist": "ダ1300"
+            },
+            {
+              "fin": 7,
+              "date": "20260330",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 5,
+              "date": "20260316",
+              "baba": "良",
+              "dist": "ダ1400"
+            }
+          ],
+          "central": true,
+          "transfer": false,
+          "spd": 117,
+          "style": "差"
+        },
+        {
+          "num": 3,
+          "waku": 3,
+          "name": "ヤマニンバルトロ",
+          "horseId": "2018102011",
+          "sexAge": "牡8",
+          "weight": 56.0,
+          "jockey": "山本聡紀",
+          "trainer": "伊藤和",
+          "horseWeight": null,
+          "odds": 7.9,
+          "recent": [
+            {
+              "fin": 11,
+              "date": "20260517",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 6,
+              "date": "20260506",
+              "baba": "良",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 8,
+              "date": "20260406",
+              "baba": "稍",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 7,
+              "date": "20260322",
+              "baba": "良",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 8,
+              "date": "20260308",
+              "baba": "稍",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 8,
+              "date": "20251222",
+              "baba": "重",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 6,
+              "date": "20251209",
+              "baba": "不",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 4,
+              "date": "20251125",
+              "baba": "稍",
+              "dist": "ダ1400"
+            }
+          ],
+          "central": true,
+          "transfer": false,
+          "spd": 122,
+          "style": "追"
+        },
+        {
+          "num": 4,
+          "waku": 4,
+          "name": "フオメンタ",
+          "horseId": "2022103377",
+          "sexAge": "牝4",
+          "weight": 54.0,
+          "jockey": "鈴木祐",
+          "trainer": "橘友和",
+          "horseWeight": null,
+          "odds": 5.2,
+          "recent": [
+            {
+              "fin": 2,
+              "date": "20260609",
+              "baba": "重",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 8,
+              "date": "20260526",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 1,
+              "date": "20260511",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 9,
+              "date": "20260414",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 8,
+              "date": "20260324",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 7,
+              "date": "20260310",
+              "baba": "稍",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 3,
+              "date": "20251110",
+              "baba": "稍",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 6,
+              "date": "20251021",
+              "baba": "稍",
+              "dist": "ダ1200"
+            }
+          ],
+          "spd": 109,
+          "style": "先"
+        },
+        {
+          "num": 5,
+          "waku": 5,
+          "name": "アジャイブ",
+          "horseId": "2023102676",
+          "sexAge": "牝3",
+          "weight": 54.0,
+          "jockey": "小林凌",
+          "trainer": "飯田弘道",
+          "horseWeight": null,
+          "odds": 13.7,
+          "recent": [
+            {
+              "fin": 15,
+              "date": "20260725",
+              "baba": "稍",
+              "dist": "ダ1800"
+            },
+            {
+              "fin": 8,
+              "date": "20260523",
+              "baba": "稍",
+              "dist": "ダ1800"
+            },
+            {
+              "fin": 14,
+              "date": "20260503",
+              "baba": "稍",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 18,
+              "date": "20260307",
+              "baba": "稍",
+              "dist": "芝2000"
+            },
+            {
+              "fin": 14,
+              "date": "20251213",
+              "baba": "良",
+              "dist": "芝1600"
+            },
+            {
+              "fin": 11,
+              "date": "20251124",
+              "baba": "良",
+              "dist": "芝1600"
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "waku": 5,
+          "name": "エムティトップ",
+          "horseId": "2021104816",
+          "sexAge": "牝5",
+          "weight": 50.0,
+          "jockey": "斉藤友香",
+          "trainer": "斉藤雄一",
+          "horseWeight": null,
+          "odds": 7.4,
+          "recent": [
+            {
+              "fin": 4,
+              "date": "20260531",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 10,
+              "date": "20260519",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 7,
+              "date": "20260501",
+              "baba": "重",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 6,
+              "date": "20260419",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 7,
+              "date": "20260407",
+              "baba": "稍",
+              "dist": "ダ1500"
+            },
+            {
+              "fin": 9,
+              "date": "20260324",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 6,
+              "date": "20260311",
+              "baba": "重",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 8,
+              "date": "20251214",
+              "baba": "不",
+              "dist": "ダ1500"
+            }
+          ],
+          "spd": 124,
+          "style": "差"
+        },
+        {
+          "num": 7,
+          "waku": 6,
+          "name": "ウチュウノハナ",
+          "horseId": "2023101549",
+          "sexAge": "牝3",
+          "weight": 54.0,
+          "jockey": "菅原辰徳",
+          "trainer": "櫻田浩樹",
+          "horseWeight": null,
+          "odds": 26.8,
+          "recent": [
+            {
+              "fin": 11,
+              "date": "20260602",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 1,
+              "date": "20260510",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 1,
+              "date": "20260428",
+              "baba": "良",
+              "dist": "ダ1300"
+            },
+            {
+              "fin": 15,
+              "date": "20260321",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 11,
+              "date": "20260117",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 10,
+              "date": "20251129",
+              "baba": "良",
+              "dist": "ダ1400"
+            }
+          ],
+          "central": true,
+          "transfer": false,
+          "spd": 97,
+          "style": "差"
+        },
+        {
+          "num": 8,
+          "waku": 6,
+          "name": "オウケンアマゾネス",
+          "horseId": "2017106207",
+          "sexAge": "牝9",
+          "weight": 54.0,
+          "jockey": "山本政聡",
+          "trainer": "三野宮通",
+          "horseWeight": null,
+          "odds": 9.9,
+          "recent": [
+            {
+              "fin": 3,
+              "date": "20260609",
+              "baba": "重",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 7,
+              "date": "20260526",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 5,
+              "date": "20260511",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 6,
+              "date": "20260429",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 3,
+              "date": "20260412",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 7,
+              "date": "20260329",
+              "baba": "稍",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 6,
+              "date": "20260317",
+              "baba": "良",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 8,
+              "date": "20251223",
+              "baba": "重",
+              "dist": "ダ1600"
+            }
+          ],
+          "central": true,
+          "transfer": false,
+          "spd": 117,
+          "style": "差"
+        },
+        {
+          "num": 9,
+          "waku": 7,
+          "name": "グレイスショコラ",
+          "horseId": "2021102226",
+          "sexAge": "牝5",
+          "weight": 54.0,
+          "jockey": "佐々木志",
+          "trainer": "菅原右吉",
+          "horseWeight": null,
+          "odds": 27.1,
+          "recent": [
+            {
+              "fin": 3,
+              "date": "20260609",
+              "baba": "不",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 5,
+              "date": "20260602",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 3,
+              "date": "20260519",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 4,
+              "date": "20260506",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 4,
+              "date": "20260429",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 8,
+              "date": "20260421",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 9,
+              "date": "20260412",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 4,
+              "date": "20260331",
+              "baba": "不",
+              "dist": "ダ1400"
+            }
+          ],
+          "spd": 109,
+          "style": "追"
+        },
+        {
+          "num": 10,
+          "waku": 7,
+          "name": "シャンペトルブーケ",
+          "horseId": "2023104942",
+          "sexAge": "牝3",
+          "weight": 54.0,
+          "jockey": "高橋悠里",
+          "trainer": "伊藤和忍",
+          "horseWeight": null,
+          "odds": 12.1,
+          "recent": [
+            {
+              "fin": 16,
+              "date": "20260523",
+              "baba": "稍",
+              "dist": "芝1400"
+            },
+            {
+              "fin": 8,
+              "date": "20251220",
+              "baba": "良",
+              "dist": "芝1600"
+            },
+            {
+              "fin": 14,
+              "date": "20251109",
+              "baba": "良",
+              "dist": "芝1200"
+            },
+            {
+              "fin": 7,
+              "date": "20250831",
+              "baba": "良",
+              "dist": "芝1400"
+            },
+            {
+              "fin": 3,
+              "date": "20250726",
+              "baba": "良",
+              "dist": "芝1400"
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "waku": 8,
+          "name": "コスモエスメラルダ",
+          "horseId": "2021106785",
+          "sexAge": "牝5",
+          "weight": 54.0,
+          "jockey": "塚本涼人",
+          "trainer": "酒井仁",
+          "horseWeight": null,
+          "odds": 14.9,
+          "recent": [
+            {
+              "fin": 5,
+              "date": "20260609",
+              "baba": "重",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 3,
+              "date": "20260511",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 8,
+              "date": "20260429",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 8,
+              "date": "20260402",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 8,
+              "date": "20260316",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 6,
+              "date": "20260303",
+              "baba": "不",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 2,
+              "date": "20260218",
+              "baba": "良",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 3,
+              "date": "20260205",
+              "baba": "良",
+              "dist": "ダ1600"
+            }
+          ],
+          "central": true,
+          "transfer": false,
+          "spd": 118,
+          "style": "追"
+        },
+        {
+          "num": 12,
+          "waku": 8,
+          "name": "リンクビーナス",
+          "horseId": "2021101970",
+          "sexAge": "牝5",
+          "weight": 54.0,
+          "jockey": "岩本怜",
+          "trainer": "関本浩司",
+          "horseWeight": null,
+          "odds": 4.1,
+          "recent": [
+            {
+              "fin": 10,
+              "date": "20260519",
+              "baba": "良",
+              "dist": "ダ1000"
+            },
+            {
+              "fin": 7,
+              "date": "20260504",
+              "baba": "不",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 7,
+              "date": "20260406",
+              "baba": "重",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 10,
+              "date": "20260328",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 11,
+              "date": "20260314",
+              "baba": "良",
+              "dist": "ダ1300"
+            },
+            {
+              "fin": 7,
+              "date": "20260228",
+              "baba": "不",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 6,
+              "date": "20260214",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 1,
+              "date": "20260124",
+              "baba": "良",
+              "dist": "ダ1400"
+            }
+          ],
+          "spd": 111,
+          "style": "先"
+        }
+      ],
+      "raceId": "202636121605"
+    },
+    {
+      "raceNo": 6,
+      "name": "2歳",
+      "distance": 1400,
+      "surface": "ダ",
+      "condition": "−",
+      "startTime": "13:25",
+      "grade": "サラ系２歳 2歳",
+      "meetingInfo": [
+        "9回",
+        "水沢",
+        "3日目"
+      ],
+      "horses": [
+        {
+          "num": 1,
+          "waku": 1,
+          "name": "トモノミラグレ",
+          "horseId": "2024101187",
+          "sexAge": "牡2",
+          "weight": 55.0,
+          "jockey": "岩本怜",
+          "trainer": "三野宮通",
+          "horseWeight": null,
+          "odds": 14.7,
+          "recent": [
+            {
+              "fin": 6,
+              "date": "20260531",
+              "baba": "良",
+              "dist": "ダ850"
+            }
+          ],
+          "spd": 91,
+          "style": "先"
+        },
+        {
+          "num": 2,
+          "waku": 2,
+          "name": "スキップストーン",
+          "horseId": "2024105403",
+          "sexAge": "牡2",
+          "weight": 55.0,
+          "jockey": "村上忍",
+          "trainer": "村上実",
+          "horseWeight": null,
+          "odds": 6.9,
+          "recent": [
+            {
+              "fin": 11,
+              "date": "20260603",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 6,
+              "date": "20260514",
+              "baba": "良",
+              "dist": "ダ1100"
+            }
+          ],
+          "spd": 87,
+          "style": "差"
+        },
+        {
+          "num": 3,
+          "waku": 3,
+          "name": "マカコ",
+          "horseId": "2024100630",
+          "sexAge": "牝2",
+          "weight": 54.0,
+          "jockey": "小林凌",
+          "trainer": "飯田弘道",
+          "horseWeight": null,
+          "odds": 9.7,
+          "recent": [
+            {
+              "fin": 4,
+              "date": "20260517",
+              "baba": "良",
+              "dist": "ダ1000"
+            }
+          ],
+          "spd": 96,
+          "style": "差"
+        },
+        {
+          "num": 4,
+          "waku": 4,
+          "name": "カンパネルラ",
+          "horseId": "2024101364",
+          "sexAge": "牡2",
+          "weight": 55.0,
+          "jockey": "山本聡哉",
+          "trainer": "飯田弘道",
+          "horseWeight": null,
+          "odds": 14.0,
+          "recent": []
+        },
+        {
+          "num": 5,
+          "waku": 5,
+          "name": "マイマホウジン",
+          "horseId": "2024100783",
+          "sexAge": "牡2",
+          "weight": 55.0,
+          "jockey": "鈴木祐",
+          "trainer": "櫻田康二",
+          "horseWeight": null,
+          "odds": 68.1,
+          "recent": []
+        },
+        {
+          "num": 6,
+          "waku": 6,
+          "name": "ポップストリート",
+          "horseId": "2024107386",
+          "sexAge": "牝2",
+          "weight": 50.0,
+          "jockey": "斉藤友香",
+          "trainer": "木村暁",
+          "horseWeight": null,
+          "odds": 3.4,
+          "recent": []
+        },
+        {
+          "num": 7,
+          "waku": 7,
+          "name": "サージェントペパー",
+          "horseId": "2024100538",
+          "sexAge": "牡2",
+          "weight": 55.0,
+          "jockey": "山本政聡",
+          "trainer": "木村暁",
+          "horseWeight": null,
+          "odds": 2.4,
+          "recent": []
+        },
+        {
+          "num": 8,
+          "waku": 7,
+          "name": "タイセイアルーア",
+          "horseId": "2024101870",
+          "sexAge": "牝2",
+          "weight": 54.0,
+          "jockey": "高松亮",
+          "trainer": "佐藤雅彦",
+          "horseWeight": null,
+          "odds": 10.6,
+          "recent": []
+        },
+        {
+          "num": 9,
+          "waku": 8,
+          "name": "キミノスキナアイス",
+          "horseId": "2024104559",
+          "sexAge": "牝2",
+          "weight": 54.0,
+          "jockey": "佐々木志",
+          "trainer": "櫻田康二",
+          "horseWeight": null,
+          "odds": 60.5,
+          "recent": []
+        },
+        {
+          "num": 10,
+          "waku": 8,
+          "name": "ソルシート",
+          "horseId": "2024101801",
+          "sexAge": "牝2",
+          "weight": 54.0,
+          "jockey": "山本聡紀",
+          "trainer": "飯田弘道",
+          "horseWeight": null,
+          "odds": 43.9,
+          "recent": []
+        }
+      ],
+      "raceId": "202636121606"
+    },
+    {
+      "raceNo": 7,
+      "name": "2歳",
+      "distance": 1400,
+      "surface": "ダ",
+      "condition": "−",
+      "startTime": "14:00",
+      "grade": "サラ系２歳 2歳",
+      "meetingInfo": [
+        "9回",
+        "水沢",
+        "3日目"
+      ],
+      "horses": [
+        {
+          "num": 1,
+          "waku": 1,
+          "name": "ササキンライラック",
+          "horseId": "2024101659",
+          "sexAge": "牝2",
+          "weight": 54.0,
+          "jockey": "小林凌",
+          "trainer": "飯田弘道",
+          "horseWeight": null,
+          "odds": 77.0,
+          "recent": []
+        },
+        {
+          "num": 2,
+          "waku": 2,
+          "name": "リュウノソイジャー",
+          "horseId": "2024102136",
+          "sexAge": "牡2",
+          "weight": 55.0,
+          "jockey": "塚本涼人",
+          "trainer": "酒井仁",
+          "horseWeight": null,
+          "odds": 10.1,
+          "recent": []
+        },
+        {
+          "num": 3,
+          "waku": 3,
+          "name": "ジョーバローズ",
+          "horseId": "2024101769",
+          "sexAge": "セ2",
+          "weight": 55.0,
+          "jockey": "山本聡哉",
+          "trainer": "菅原勲",
+          "horseWeight": null,
+          "odds": 2.4,
+          "recent": [
+            {
+              "fin": 7,
+              "date": "20260531",
+              "baba": "良",
+              "dist": "ダ850"
+            }
+          ],
+          "spd": 90,
+          "style": "追"
+        },
+        {
+          "num": 4,
+          "waku": 4,
+          "name": "ヴィクトールキック",
+          "horseId": "2024104388",
+          "sexAge": "牡2",
+          "weight": 55.0,
+          "jockey": "村上忍",
+          "trainer": "千葉幸喜",
+          "horseWeight": null,
+          "odds": 10.8,
+          "recent": []
+        },
+        {
+          "num": 5,
+          "waku": 5,
+          "name": "チェリーロード",
+          "horseId": "2024105171",
+          "sexAge": "牝2",
+          "weight": 54.0,
+          "jockey": "高橋悠里",
+          "trainer": "畠山信一",
+          "horseWeight": null,
+          "odds": 34.4,
+          "recent": []
+        },
+        {
+          "num": 6,
+          "waku": 6,
+          "name": "エヴァロン",
+          "horseId": "2024105255",
+          "sexAge": "牝2",
+          "weight": 54.0,
+          "jockey": "佐々木志",
+          "trainer": "飯田弘道",
+          "horseWeight": null,
+          "odds": 44.3,
+          "recent": []
+        },
+        {
+          "num": 7,
+          "waku": 7,
+          "name": "トチノロマン",
+          "horseId": "2024102565",
+          "sexAge": "牡2",
+          "weight": 55.0,
+          "jockey": "山本聡紀",
+          "trainer": "畠山信一",
+          "horseWeight": null,
+          "odds": 21.6,
+          "recent": []
+        },
+        {
+          "num": 8,
+          "waku": 7,
+          "name": "オーラムブレイズ",
+          "horseId": "2024101040",
+          "sexAge": "牡2",
+          "weight": 55.0,
+          "jockey": "山本政聡",
+          "trainer": "千葉幸喜",
+          "horseWeight": null,
+          "odds": 2.7,
+          "recent": []
+        },
+        {
+          "num": 9,
+          "waku": 8,
+          "name": "サンエイチェリー",
+          "horseId": "2024104798",
+          "sexAge": "牝2",
+          "weight": 54.0,
+          "jockey": "鈴木祐",
+          "trainer": "酒井仁",
+          "horseWeight": null,
+          "odds": 9.0,
+          "recent": [
+            {
+              "fin": 5,
+              "date": "20260517",
+              "baba": "良",
+              "dist": "ダ1000"
+            }
+          ],
+          "spd": 90,
+          "style": "逃"
+        },
+        {
+          "num": 10,
+          "waku": 8,
+          "name": "フミタツアクション",
+          "horseId": "2024109070",
+          "sexAge": "牡2",
+          "weight": 55.0,
+          "jockey": "阿部英俊",
+          "trainer": "及川良春",
+          "horseWeight": null,
+          "odds": 21.6,
+          "recent": []
+        }
+      ],
+      "raceId": "202636121607"
+    },
+    {
+      "raceNo": 8,
+      "name": "B1B2混合",
+      "distance": 850,
+      "surface": "ダ",
+      "condition": "−",
+      "startTime": "14:35",
+      "grade": "サラ系一般 B1B2",
+      "meetingInfo": [
+        "9回",
+        "水沢",
+        "3日目"
+      ],
+      "horses": [
+        {
+          "num": 1,
+          "waku": 1,
+          "name": "サンマルセレッソ",
+          "horseId": "2018101379",
+          "sexAge": "牝8",
+          "weight": 54.0,
+          "jockey": "高橋悠里",
+          "trainer": "伊藤和忍",
+          "horseWeight": null,
+          "odds": 24.8,
+          "recent": [
+            {
+              "fin": 1,
+              "date": "20260601",
+              "baba": "良",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 6,
+              "date": "20260518",
+              "baba": "良",
+              "dist": "ダ1000"
+            },
+            {
+              "fin": 8,
+              "date": "20260322",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 5,
+              "date": "20260309",
+              "baba": "稍",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 5,
+              "date": "20251231",
+              "baba": "重",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 6,
+              "date": "20251216",
+              "baba": "重",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 1,
+              "date": "20251202",
+              "baba": "稍",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 8,
+              "date": "20251118",
+              "baba": "良",
+              "dist": "ダ1200"
+            }
+          ],
+          "central": true,
+          "transfer": false,
+          "spd": 113,
+          "style": "差"
+        },
+        {
+          "num": 2,
+          "waku": 2,
+          "name": "ヨアケ",
+          "horseId": "2023101238",
+          "sexAge": "牝3",
+          "weight": 54.0,
+          "jockey": "山本聡哉",
+          "trainer": "佐藤雅彦",
+          "horseWeight": null,
+          "odds": 23.7,
+          "recent": [
+            {
+              "fin": 16,
+              "date": "20260522",
+              "baba": "不",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 1,
+              "date": "20260428",
+              "baba": "不",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 5,
+              "date": "20260414",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 3,
+              "date": "20251113",
+              "baba": "稍",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 5,
+              "date": "20250903",
+              "baba": "稍",
+              "dist": "ダ1000"
+            },
+            {
+              "fin": 1,
+              "date": "20250729",
+              "baba": "重",
+              "dist": "ダ1100"
+            },
+            {
+              "fin": 6,
+              "date": "20250702",
+              "baba": "良",
+              "dist": "ダ1000"
+            },
+            {
+              "fin": 5,
+              "date": "20250611",
+              "baba": "稍",
+              "dist": "ダ1000"
+            }
+          ],
+          "spd": 103,
+          "style": "先"
+        },
+        {
+          "num": 3,
+          "waku": 3,
+          "name": "チャルドーニ",
+          "horseId": "2021104946",
+          "sexAge": "牝5",
+          "weight": 52.0,
+          "jockey": "関本玲花",
+          "trainer": "橘友和",
+          "horseWeight": null,
+          "odds": 2.5,
+          "recent": [
+            {
+              "fin": 1,
+              "date": "20260405",
+              "baba": "重",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 4,
+              "date": "20260324",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 6,
+              "date": "20260308",
+              "baba": "稍",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 4,
+              "date": "20251223",
+              "baba": "重",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 9,
+              "date": "20251125",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 1,
+              "date": "20251110",
+              "baba": "稍",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 6,
+              "date": "20251028",
+              "baba": "稍",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 8,
+              "date": "20251014",
+              "baba": "良",
+              "dist": "ダ1200"
+            }
+          ],
+          "central": true,
+          "transfer": false,
+          "spd": 116,
+          "style": "逃"
+        },
+        {
+          "num": 4,
+          "waku": 4,
+          "name": "コンバットグランデ",
+          "horseId": "2020101680",
+          "sexAge": "牝6",
+          "weight": 55.0,
+          "jockey": "岩本怜",
+          "trainer": "三野宮通",
+          "horseWeight": null,
+          "odds": 36.9,
+          "recent": [
+            {
+              "fin": 5,
+              "date": "20260601",
+              "baba": "良",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 5,
+              "date": "20260518",
+              "baba": "良",
+              "dist": "ダ1000"
+            },
+            {
+              "fin": 4,
+              "date": "20260505",
+              "baba": "重",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 7,
+              "date": "20260405",
+              "baba": "重",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 6,
+              "date": "20260310",
+              "baba": "稍",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 2,
+              "date": "20251221",
+              "baba": "重",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 2,
+              "date": "20251208",
+              "baba": "不",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 4,
+              "date": "20251118",
+              "baba": "良",
+              "dist": "ダ1200"
+            }
+          ],
+          "spd": 122,
+          "style": "差"
+        },
+        {
+          "num": 5,
+          "waku": 5,
+          "name": "ビッグヤシチルーフ",
+          "horseId": "2021102345",
+          "sexAge": "牡5",
+          "weight": 56.0,
+          "jockey": "菅原辰徳",
+          "trainer": "瀬戸幸一",
+          "horseWeight": null,
+          "odds": 66.3,
+          "recent": [
+            {
+              "fin": 7,
+              "date": "20260609",
+              "baba": "不",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 10,
+              "date": "20260526",
+              "baba": "良",
+              "dist": "ダ1000"
+            },
+            {
+              "fin": 7,
+              "date": "20260512",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 9,
+              "date": "20260429",
+              "baba": "稍",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 9,
+              "date": "20260412",
+              "baba": "稍",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 1,
+              "date": "20260331",
+              "baba": "稍",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 5,
+              "date": "20260317",
+              "baba": "良",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 5,
+              "date": "20251231",
+              "baba": "重",
+              "dist": "ダ1400"
+            }
+          ],
+          "spd": 109,
+          "style": "差"
+        },
+        {
+          "num": 6,
+          "waku": 6,
+          "name": "ゴープラチナム",
+          "horseId": "2017103286",
+          "sexAge": "牝9",
+          "weight": 54.0,
+          "jockey": "坂井瑛音",
+          "trainer": "村上実",
+          "horseWeight": null,
+          "odds": 25.9,
+          "recent": [
+            {
+              "fin": 6,
+              "date": "20260601",
+              "baba": "良",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 11,
+              "date": "20260518",
+              "baba": "良",
+              "dist": "ダ1000"
+            },
+            {
+              "fin": 2,
+              "date": "20260428",
+              "baba": "良",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 4,
+              "date": "20260420",
+              "baba": "良",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 1,
+              "date": "20260413",
+              "baba": "稍",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 2,
+              "date": "20260406",
+              "baba": "稍",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 1,
+              "date": "20260323",
+              "baba": "良",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 1,
+              "date": "20260309",
+              "baba": "稍",
+              "dist": "ダ850"
+            }
+          ],
+          "central": true,
+          "transfer": false,
+          "spd": 132,
+          "style": "逃"
+        },
+        {
+          "num": 7,
+          "waku": 7,
+          "name": "スカイルーク",
+          "horseId": "2015109143",
+          "sexAge": "牡11",
+          "weight": 57.0,
+          "jockey": "鈴木祐",
+          "trainer": "佐々木由",
+          "horseWeight": null,
+          "odds": 80.8,
+          "recent": [
+            {
+              "fin": 1,
+              "date": "20260609",
+              "baba": "重",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 9,
+              "date": "20260526",
+              "baba": "良",
+              "dist": "ダ1000"
+            },
+            {
+              "fin": 2,
+              "date": "20260512",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 3,
+              "date": "20260429",
+              "baba": "稍",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 4,
+              "date": "20260414",
+              "baba": "良",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 3,
+              "date": "20260331",
+              "baba": "稍",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 2,
+              "date": "20260317",
+              "baba": "良",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 3,
+              "date": "20251231",
+              "baba": "重",
+              "dist": "ダ850"
+            }
+          ],
+          "central": true,
+          "transfer": false,
+          "spd": 129,
+          "style": "先"
+        },
+        {
+          "num": 8,
+          "waku": 7,
+          "name": "タカマキスリー",
+          "horseId": "2021102514",
+          "sexAge": "牡5",
+          "weight": 57.0,
+          "jockey": "小林凌",
+          "trainer": "菅原右吉",
+          "horseWeight": null,
+          "odds": 14.4,
+          "recent": [
+            {
+              "fin": 8,
+              "date": "20260531",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 4,
+              "date": "20260519",
+              "baba": "良",
+              "dist": "ダ1000"
+            },
+            {
+              "fin": 1,
+              "date": "20260506",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 7,
+              "date": "20260421",
+              "baba": "良",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 1,
+              "date": "20260407",
+              "baba": "稍",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 3,
+              "date": "20260324",
+              "baba": "良",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 3,
+              "date": "20260309",
+              "baba": "稍",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 3,
+              "date": "20251221",
+              "baba": "重",
+              "dist": "ダ850"
+            }
+          ],
+          "spd": 119,
+          "style": "先"
+        },
+        {
+          "num": 9,
+          "waku": 8,
+          "name": "タカマキフォー",
+          "horseId": "2022103937",
+          "sexAge": "牝4",
+          "weight": 54.0,
+          "jockey": "佐々木志",
+          "trainer": "佐藤祐司",
+          "horseWeight": null,
+          "odds": 34.7,
+          "recent": [
+            {
+              "fin": 9,
+              "date": "20260526",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 2,
+              "date": "20260512",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 2,
+              "date": "20260429",
+              "baba": "稍",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 10,
+              "date": "20260414",
+              "baba": "良",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 4,
+              "date": "20260322",
+              "baba": "良",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 6,
+              "date": "20260308",
+              "baba": "稍",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 1,
+              "date": "20251110",
+              "baba": "稍",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 5,
+              "date": "20251027",
+              "baba": "稍",
+              "dist": "ダ1000"
+            }
+          ],
+          "spd": 109,
+          "style": "先"
+        },
+        {
+          "num": 10,
+          "waku": 8,
+          "name": "デュアルロンド",
+          "horseId": "2021106264",
+          "sexAge": "牡5",
+          "weight": 57.0,
+          "jockey": "村上忍",
+          "trainer": "新田守",
+          "horseWeight": null,
+          "odds": 1.7,
+          "recent": [
+            {
+              "fin": 10,
+              "date": "20260309",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 13,
+              "date": "20260210",
+              "baba": "良",
+              "dist": "ダ1000"
+            },
+            {
+              "fin": 8,
+              "date": "20260113",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 11,
+              "date": "20251229",
+              "baba": "重",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 8,
+              "date": "20251111",
+              "baba": "稍",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 7,
+              "date": "20251021",
+              "baba": "稍",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 5,
+              "date": "20251007",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 9,
+              "date": "20250704",
+              "baba": "良",
+              "dist": "ダ1400"
+            }
+          ]
+        }
+      ],
+      "raceId": "202636121608"
+    },
+    {
+      "raceNo": 9,
+      "name": "B1",
+      "distance": 850,
+      "surface": "ダ",
+      "condition": "−",
+      "startTime": "15:10",
+      "grade": "サラ系一般 B1",
+      "meetingInfo": [
+        "9回",
+        "水沢",
+        "3日目"
+      ],
+      "horses": [
+        {
+          "num": 1,
+          "waku": 1,
+          "name": "ポップグルーヴ",
+          "horseId": "2022103443",
+          "sexAge": "牝4",
+          "weight": 54.0,
+          "jockey": "小林凌",
+          "trainer": "櫻田康二",
+          "horseWeight": null,
+          "odds": 3.2,
+          "recent": [
+            {
+              "fin": 17,
+              "date": "20261017",
+              "baba": "良",
+              "dist": "芝1000"
+            },
+            {
+              "fin": 9,
+              "date": "20260823",
+              "baba": "良",
+              "dist": "芝1000"
+            },
+            {
+              "fin": 17,
+              "date": "20260222",
+              "baba": "良",
+              "dist": "芝1200"
+            },
+            {
+              "fin": 14,
+              "date": "20251115",
+              "baba": "良",
+              "dist": "芝1200"
+            },
+            {
+              "fin": 11,
+              "date": "20250816",
+              "baba": "良",
+              "dist": "芝1000"
+            },
+            {
+              "fin": 12,
+              "date": "20250629",
+              "baba": "良",
+              "dist": "ダ1150"
+            },
+            {
+              "fin": 14,
+              "date": "20250330",
+              "baba": "稍",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 13,
+              "date": "20250208",
+              "baba": "良",
+              "dist": "芝1400"
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "waku": 2,
+          "name": "ゴージャスレディ",
+          "horseId": "2022100303",
+          "sexAge": "牝4",
+          "weight": 54.0,
+          "jockey": "南郷家全",
+          "trainer": "櫻田浩樹",
+          "horseWeight": null,
+          "odds": 42.5,
+          "recent": [
+            {
+              "fin": 1,
+              "date": "20260515",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 8,
+              "date": "20260430",
+              "baba": "良",
+              "dist": "ダ1580"
+            },
+            {
+              "fin": 3,
+              "date": "20260417",
+              "baba": "良",
+              "dist": "ダ1580"
+            },
+            {
+              "fin": 2,
+              "date": "20260403",
+              "baba": "良",
+              "dist": "ダ1580"
+            },
+            {
+              "fin": 2,
+              "date": "20260320",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 9,
+              "date": "20260219",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 13,
+              "date": "20260129",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 10,
+              "date": "20251009",
+              "baba": "良",
+              "dist": "ダ1200"
+            }
+          ],
+          "spd": 108,
+          "style": "逃"
+        },
+        {
+          "num": 3,
+          "waku": 3,
+          "name": "フタバ",
+          "horseId": "2021102963",
+          "sexAge": "牝5",
+          "weight": 54.0,
+          "jockey": "高橋悠里",
+          "trainer": "板垣吉則",
+          "horseWeight": null,
+          "odds": 31.4,
+          "recent": [
+            {
+              "fin": 14,
+              "date": "20241210",
+              "baba": "良",
+              "dist": "ダ1500"
+            },
+            {
+              "fin": 2,
+              "date": "20241010",
+              "baba": "重",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 12,
+              "date": "20240713",
+              "baba": "良",
+              "dist": "芝1200"
+            },
+            {
+              "fin": 7,
+              "date": "20240706",
+              "baba": "良",
+              "dist": "芝1200"
+            },
+            {
+              "fin": 12,
+              "date": "20240630",
+              "baba": "良",
+              "dist": "ダ1700"
+            },
+            {
+              "fin": 10,
+              "date": "20240615",
+              "baba": "良",
+              "dist": "ダ1000"
+            },
+            {
+              "fin": 8,
+              "date": "20240309",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 9,
+              "date": "20240303",
+              "baba": "稍",
+              "dist": "ダ1200"
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "waku": 4,
+          "name": "ストームサージ",
+          "horseId": "2019101865",
+          "sexAge": "セ7",
+          "weight": 56.0,
+          "jockey": "高松亮",
+          "trainer": "畠山信一",
+          "horseWeight": null,
+          "odds": 24.4,
+          "recent": [
+            {
+              "fin": 4,
+              "date": "20260602",
+              "baba": "良",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 11,
+              "date": "20260519",
+              "baba": "良",
+              "dist": "ダ1000"
+            },
+            {
+              "fin": 7,
+              "date": "20260506",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 4,
+              "date": "20260412",
+              "baba": "稍",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 5,
+              "date": "20260330",
+              "baba": "稍",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 5,
+              "date": "20251223",
+              "baba": "重",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 1,
+              "date": "20251210",
+              "baba": "不",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 4,
+              "date": "20251125",
+              "baba": "稍",
+              "dist": "ダ1400"
+            }
+          ],
+          "central": true,
+          "transfer": false,
+          "spd": 123,
+          "style": "差"
+        },
+        {
+          "num": 5,
+          "waku": 5,
+          "name": "エイシンビアビア",
+          "horseId": "2023105496",
+          "sexAge": "牝3",
+          "weight": 54.0,
+          "jockey": "山本聡紀",
+          "trainer": "板垣吉則",
+          "horseWeight": null,
+          "odds": 35.5,
+          "recent": [
+            {
+              "fin": 1,
+              "date": "20250701",
+              "baba": "良",
+              "dist": "ダ1000"
+            },
+            {
+              "fin": 4,
+              "date": "20250508",
+              "baba": "良",
+              "dist": "ダ1000"
+            },
+            {
+              "fin": 2,
+              "date": "20250424",
+              "baba": "重",
+              "dist": "ダ1100"
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "waku": 6,
+          "name": "コスモタラゴン",
+          "horseId": "2021106778",
+          "sexAge": "牡5",
+          "weight": 56.0,
+          "jockey": "村上忍",
+          "trainer": "陶文峰",
+          "horseWeight": null,
+          "odds": 6.0,
+          "recent": [
+            {
+              "fin": 3,
+              "date": "20260602",
+              "baba": "良",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 2,
+              "date": "20260519",
+              "baba": "良",
+              "dist": "ダ1000"
+            },
+            {
+              "fin": 3,
+              "date": "20260506",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 2,
+              "date": "20260421",
+              "baba": "良",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 2,
+              "date": "20260407",
+              "baba": "稍",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 7,
+              "date": "20260304",
+              "baba": "不",
+              "dist": "ダ900"
+            },
+            {
+              "fin": 12,
+              "date": "20260203",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 1,
+              "date": "20251231",
+              "baba": "重",
+              "dist": "ダ850"
+            }
+          ],
+          "spd": 121,
+          "style": "逃"
+        },
+        {
+          "num": 7,
+          "waku": 7,
+          "name": "オスカーブレイン",
+          "horseId": "2021100876",
+          "sexAge": "牡5",
+          "weight": 56.0,
+          "jockey": "菅原辰徳",
+          "trainer": "小林俊彦",
+          "horseWeight": null,
+          "odds": 31.2,
+          "recent": [
+            {
+              "fin": 9,
+              "date": "20260605",
+              "baba": "稍",
+              "dist": "ダ1000"
+            },
+            {
+              "fin": 9,
+              "date": "20260512",
+              "baba": "良",
+              "dist": "ダ900"
+            },
+            {
+              "fin": 7,
+              "date": "20260406",
+              "baba": "重",
+              "dist": "ダ900"
+            },
+            {
+              "fin": 2,
+              "date": "20260302",
+              "baba": "稍",
+              "dist": "ダ900"
+            },
+            {
+              "fin": 4,
+              "date": "20260202",
+              "baba": "良",
+              "dist": "ダ900"
+            },
+            {
+              "fin": 6,
+              "date": "20251116",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 1,
+              "date": "20251104",
+              "baba": "稍",
+              "dist": "ダ1000"
+            },
+            {
+              "fin": 4,
+              "date": "20251021",
+              "baba": "稍",
+              "dist": "ダ1200"
+            }
+          ],
+          "spd": 126,
+          "style": "先"
+        },
+        {
+          "num": 8,
+          "waku": 7,
+          "name": "ミヤビグラント",
+          "horseId": "2023105907",
+          "sexAge": "牝3",
+          "weight": 54.0,
+          "jockey": "塚本涼人",
+          "trainer": "瀬戸幸一",
+          "horseWeight": null,
+          "odds": 178.5,
+          "recent": [
+            {
+              "fin": 7,
+              "date": "20260528",
+              "baba": "稍",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 7,
+              "date": "20260514",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 8,
+              "date": "20260415",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 9,
+              "date": "20251016",
+              "baba": "稍",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 7,
+              "date": "20250911",
+              "baba": "良",
+              "dist": "ダ1000"
+            },
+            {
+              "fin": 6,
+              "date": "20250828",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 1,
+              "date": "20250716",
+              "baba": "稍",
+              "dist": "ダ1000"
+            }
+          ],
+          "spd": 102,
+          "style": "追"
+        },
+        {
+          "num": 9,
+          "waku": 8,
+          "name": "リトルシスター",
+          "horseId": "2021109021",
+          "sexAge": "牝5",
+          "weight": 54.0,
+          "jockey": "佐々木志",
+          "trainer": "石川栄",
+          "horseWeight": null,
+          "odds": 68.2,
+          "recent": [
+            {
+              "fin": 10,
+              "date": "20260531",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 8,
+              "date": "20260519",
+              "baba": "良",
+              "dist": "ダ1000"
+            },
+            {
+              "fin": 11,
+              "date": "20260506",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 10,
+              "date": "20260412",
+              "baba": "稍",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 4,
+              "date": "20251216",
+              "baba": "重",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 6,
+              "date": "20251202",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 9,
+              "date": "20251104",
+              "baba": "稍",
+              "dist": "ダ1000"
+            },
+            {
+              "fin": 1,
+              "date": "20251021",
+              "baba": "稍",
+              "dist": "ダ1200"
+            }
+          ],
+          "spd": 119,
+          "style": "差"
+        },
+        {
+          "num": 10,
+          "waku": 8,
+          "name": "ブルドッグキング",
+          "horseId": "2022101616",
+          "sexAge": "牡4",
+          "weight": 56.0,
+          "jockey": "山本聡哉",
+          "trainer": "木村暁",
+          "horseWeight": null,
+          "odds": 1.7,
+          "recent": [
+            {
+              "fin": 10,
+              "date": "20260609",
+              "baba": "重",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 2,
+              "date": "20260506",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 1,
+              "date": "20260421",
+              "baba": "良",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 2,
+              "date": "20260407",
+              "baba": "稍",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 1,
+              "date": "20260324",
+              "baba": "良",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 12,
+              "date": "20260209",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 6,
+              "date": "20251015",
+              "baba": "重",
+              "dist": "ダ900"
+            },
+            {
+              "fin": 12,
+              "date": "20250925",
+              "baba": "良",
+              "dist": "ダ1400"
+            }
+          ],
+          "central": true,
+          "transfer": false,
+          "spd": 119,
+          "style": "先"
+        }
+      ],
+      "raceId": "202636121609"
+    },
+    {
+      "raceNo": 10,
+      "name": "B2三組",
+      "distance": 1600,
+      "surface": "ダ",
+      "condition": "−",
+      "startTime": "15:50",
+      "grade": "サラ系一般 B2",
+      "meetingInfo": [
+        "9回",
+        "水沢",
+        "3日目"
+      ],
+      "horses": [
+        {
+          "num": 1,
+          "waku": 1,
+          "name": "ヴァンナチュール",
+          "horseId": "2020105137",
+          "sexAge": "牡6",
+          "weight": 56.0,
+          "jockey": "鈴木祐",
+          "trainer": "橘友和",
+          "horseWeight": null,
+          "odds": 22.6,
+          "recent": [
+            {
+              "fin": 5,
+              "date": "20260531",
+              "baba": "良",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 4,
+              "date": "20260406",
+              "baba": "稍",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 2,
+              "date": "20260323",
+              "baba": "良",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 3,
+              "date": "20260309",
+              "baba": "稍",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 8,
+              "date": "20251222",
+              "baba": "重",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 3,
+              "date": "20251126",
+              "baba": "稍",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 1,
+              "date": "20251111",
+              "baba": "良",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 13,
+              "date": "20250727",
+              "baba": "良",
+              "dist": "ダ1800"
+            }
+          ],
+          "central": true,
+          "transfer": false,
+          "spd": 127,
+          "style": "差"
+        },
+        {
+          "num": 2,
+          "waku": 2,
+          "name": "サムズアップ",
+          "horseId": "2017101447",
+          "sexAge": "牡9",
+          "weight": 56.0,
+          "jockey": "南郷家全",
+          "trainer": "佐藤敏彦",
+          "horseWeight": null,
+          "odds": 25.5,
+          "recent": [
+            {
+              "fin": 5,
+              "date": "20260601",
+              "baba": "良",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 6,
+              "date": "20260517",
+              "baba": "良",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 5,
+              "date": "20260506",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 4,
+              "date": "20260420",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 9,
+              "date": "20260405",
+              "baba": "重",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 7,
+              "date": "20260322",
+              "baba": "良",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 9,
+              "date": "20260308",
+              "baba": "稍",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 6,
+              "date": "20251222",
+              "baba": "重",
+              "dist": "ダ1600"
+            }
+          ],
+          "spd": 117,
+          "style": "追"
+        },
+        {
+          "num": 3,
+          "waku": 3,
+          "name": "サウンドノバ",
+          "horseId": "2021103250",
+          "sexAge": "牡5",
+          "weight": 56.0,
+          "jockey": "塚本涼人",
+          "trainer": "酒井仁",
+          "horseWeight": null,
+          "odds": 8.1,
+          "recent": [
+            {
+              "fin": 6,
+              "date": "20260530",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 7,
+              "date": "20260516",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 6,
+              "date": "20260504",
+              "baba": "重",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 7,
+              "date": "20260418",
+              "baba": "重",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 7,
+              "date": "20260404",
+              "baba": "不",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 8,
+              "date": "20260320",
+              "baba": "稍",
+              "dist": "ダ1300"
+            },
+            {
+              "fin": 8,
+              "date": "20260308",
+              "baba": "重",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 6,
+              "date": "20260225",
+              "baba": "不",
+              "dist": "ダ1400"
+            }
+          ],
+          "central": true,
+          "transfer": false,
+          "spd": 121,
+          "style": "追"
+        },
+        {
+          "num": 4,
+          "waku": 4,
+          "name": "サクラカゼ",
+          "horseId": "2022106962",
+          "sexAge": "牝4",
+          "weight": 54.0,
+          "jockey": "阿部英俊",
+          "trainer": "千葉幸喜",
+          "horseWeight": null,
+          "odds": 49.7,
+          "recent": [
+            {
+              "fin": 5,
+              "date": "20260609",
+              "baba": "不",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 5,
+              "date": "20260602",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 2,
+              "date": "20260519",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 8,
+              "date": "20260511",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 7,
+              "date": "20260413",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 4,
+              "date": "20260330",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 2,
+              "date": "20260316",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 2,
+              "date": "20251230",
+              "baba": "重",
+              "dist": "ダ1400"
+            }
+          ],
+          "central": true,
+          "transfer": false,
+          "spd": 115,
+          "style": "追"
+        },
+        {
+          "num": 5,
+          "waku": 5,
+          "name": "ナーシリーヤ",
+          "horseId": "2023101142",
+          "sexAge": "牡3",
+          "weight": 56.0,
+          "jockey": "高松亮",
+          "trainer": "畠山信一",
+          "horseWeight": null,
+          "odds": 2.3,
+          "recent": [
+            {
+              "fin": 6,
+              "date": "20260725",
+              "baba": "稍",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 7,
+              "date": "20260517",
+              "baba": "良",
+              "dist": "ダ1400"
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "waku": 5,
+          "name": "ヴィグルズマン",
+          "horseId": "2018102799",
+          "sexAge": "セ8",
+          "weight": 56.0,
+          "jockey": "岩本怜",
+          "trainer": "佐藤祐司",
+          "horseWeight": null,
+          "odds": 26.5,
+          "recent": [
+            {
+              "fin": 8,
+              "date": "20260602",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 10,
+              "date": "20260517",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 2,
+              "date": "20260504",
+              "baba": "不",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 1,
+              "date": "20260414",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 10,
+              "date": "20260331",
+              "baba": "不",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 2,
+              "date": "20260317",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 2,
+              "date": "20251223",
+              "baba": "重",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 7,
+              "date": "20251210",
+              "baba": "不",
+              "dist": "ダ1600"
+            }
+          ],
+          "central": true,
+          "transfer": false,
+          "spd": 111,
+          "style": "先"
+        },
+        {
+          "num": 7,
+          "waku": 6,
+          "name": "ミアルーチェ",
+          "horseId": "2023107408",
+          "sexAge": "牝3",
+          "weight": 54.0,
+          "jockey": "村上忍",
+          "trainer": "工藤裕孝",
+          "horseWeight": null,
+          "odds": 3.8,
+          "recent": [
+            {
+              "fin": 12,
+              "date": "20261018",
+              "baba": "良",
+              "dist": "ダ1800"
+            },
+            {
+              "fin": 6,
+              "date": "20260926",
+              "baba": "重",
+              "dist": "ダ1800"
+            },
+            {
+              "fin": 13,
+              "date": "20260614",
+              "baba": "稍",
+              "dist": "ダ2100"
+            },
+            {
+              "fin": 1,
+              "date": "20260502",
+              "baba": "不",
+              "dist": "ダ1800"
+            },
+            {
+              "fin": 3,
+              "date": "20260405",
+              "baba": "不",
+              "dist": "ダ1800"
+            },
+            {
+              "fin": 5,
+              "date": "20260307",
+              "baba": "重",
+              "dist": "ダ1800"
+            },
+            {
+              "fin": 8,
+              "date": "20260214",
+              "baba": "良",
+              "dist": "ダ1400"
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "waku": 6,
+          "name": "ビアンカ",
+          "horseId": "2020106958",
+          "sexAge": "牝6",
+          "weight": 50.0,
+          "jockey": "斉藤友香",
+          "trainer": "佐藤祐司",
+          "horseWeight": null,
+          "odds": 100.7,
+          "recent": [
+            {
+              "fin": 3,
+              "date": "20260609",
+              "baba": "不",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 2,
+              "date": "20260526",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 1,
+              "date": "20260519",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 3,
+              "date": "20260512",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 3,
+              "date": "20260505",
+              "baba": "重",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 1,
+              "date": "20260419",
+              "baba": "良",
+              "dist": "ダ1300"
+            },
+            {
+              "fin": 6,
+              "date": "20260412",
+              "baba": "稍",
+              "dist": "ダ1300"
+            },
+            {
+              "fin": 2,
+              "date": "20260405",
+              "baba": "不",
+              "dist": "ダ1300"
+            }
+          ],
+          "central": true,
+          "transfer": false,
+          "spd": 112,
+          "style": "差"
+        },
+        {
+          "num": 9,
+          "waku": 7,
+          "name": "オムブラーヴ",
+          "horseId": "2022106906",
+          "sexAge": "牡4",
+          "weight": 55.0,
+          "jockey": "坂井瑛音",
+          "trainer": "千葉博次",
+          "horseWeight": null,
+          "odds": 168.4,
+          "recent": [
+            {
+              "fin": 4,
+              "date": "20260601",
+              "baba": "良",
+              "dist": "ダ1300"
+            },
+            {
+              "fin": 1,
+              "date": "20260524",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 2,
+              "date": "20260517",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 6,
+              "date": "20260422",
+              "baba": "良",
+              "dist": "ダ1500"
+            },
+            {
+              "fin": 11,
+              "date": "20260330",
+              "baba": "稍",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 7,
+              "date": "20260318",
+              "baba": "稍",
+              "dist": "ダ1300"
+            },
+            {
+              "fin": 6,
+              "date": "20260228",
+              "baba": "重",
+              "dist": "ダ1300"
+            },
+            {
+              "fin": 8,
+              "date": "20260204",
+              "baba": "良",
+              "dist": "ダ1400"
+            }
+          ],
+          "spd": 103,
+          "style": "先"
+        },
+        {
+          "num": 10,
+          "waku": 7,
+          "name": "ストロングフーヴス",
+          "horseId": "2017100328",
+          "sexAge": "牡9",
+          "weight": 56.0,
+          "jockey": "高橋悠里",
+          "trainer": "伊藤和忍",
+          "horseWeight": null,
+          "odds": 35.3,
+          "recent": [
+            {
+              "fin": 3,
+              "date": "20260419",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 4,
+              "date": "20260407",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 6,
+              "date": "20260323",
+              "baba": "良",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 3,
+              "date": "20260308",
+              "baba": "稍",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 4,
+              "date": "20251223",
+              "baba": "重",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 10,
+              "date": "20251210",
+              "baba": "不",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 2,
+              "date": "20250930",
+              "baba": "稍",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 5,
+              "date": "20250914",
+              "baba": "稍",
+              "dist": "ダ1600"
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "waku": 8,
+          "name": "キャッスルバジオウ",
+          "horseId": "2020104322",
+          "sexAge": "牡6",
+          "weight": 56.0,
+          "jockey": "佐々木志",
+          "trainer": "櫻田浩樹",
+          "horseWeight": null,
+          "odds": 41.5,
+          "recent": [
+            {
+              "fin": 7,
+              "date": "20260606",
+              "baba": "不",
+              "dist": "ダ1300"
+            },
+            {
+              "fin": 10,
+              "date": "20260523",
+              "baba": "不",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 8,
+              "date": "20260510",
+              "baba": "稍",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 8,
+              "date": "20260426",
+              "baba": "不",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 9,
+              "date": "20260324",
+              "baba": "稍",
+              "dist": "ダ1300"
+            },
+            {
+              "fin": 5,
+              "date": "20260311",
+              "baba": "稍",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 1,
+              "date": "20260223",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 7,
+              "date": "20260210",
+              "baba": "良",
+              "dist": "ダ1300"
+            }
+          ],
+          "spd": 108,
+          "style": "追"
+        },
+        {
+          "num": 12,
+          "waku": 8,
+          "name": "クラフトキング",
+          "horseId": "2022102814",
+          "sexAge": "牡4",
+          "weight": 56.0,
+          "jockey": "山本聡哉",
+          "trainer": "木村暁",
+          "horseWeight": null,
+          "odds": 4.5,
+          "recent": [
+            {
+              "fin": 7,
+              "date": "20260602",
+              "baba": "良",
+              "dist": "ダ1500"
+            },
+            {
+              "fin": 9,
+              "date": "20260513",
+              "baba": "良",
+              "dist": "ダ1500"
+            },
+            {
+              "fin": 7,
+              "date": "20260407",
+              "baba": "重",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 5,
+              "date": "20260303",
+              "baba": "不",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 3,
+              "date": "20260204",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 9,
+              "date": "20260102",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 8,
+              "date": "20251217",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 8,
+              "date": "20251113",
+              "baba": "稍",
+              "dist": "ダ1000"
+            }
+          ],
+          "spd": 108,
+          "style": "追"
+        }
+      ],
+      "raceId": "202636121610"
+    },
+    {
+      "raceNo": 11,
+      "name": "B2二組",
+      "distance": 1600,
+      "surface": "ダ",
+      "condition": "−",
+      "startTime": "16:25",
+      "grade": "サラ系一般 B2",
+      "meetingInfo": [
+        "9回",
+        "水沢",
+        "3日目"
+      ],
+      "horses": [
+        {
+          "num": 1,
+          "waku": 1,
+          "name": "ディーンズリスター",
+          "horseId": "2019105490",
+          "sexAge": "セ7",
+          "weight": 56.0,
+          "jockey": "村上忍",
+          "trainer": "畠山信一",
+          "horseWeight": null,
+          "odds": 32.1,
+          "recent": [
+            {
+              "fin": 7,
+              "date": "20260829",
+              "baba": "稍",
+              "dist": "芝2200"
+            },
+            {
+              "fin": 8,
+              "date": "20260517",
+              "baba": "良",
+              "dist": "芝2000"
+            },
+            {
+              "fin": 6,
+              "date": "20260329",
+              "baba": "良",
+              "dist": "芝2200"
+            },
+            {
+              "fin": 3,
+              "date": "20260314",
+              "baba": "良",
+              "dist": "芝2200"
+            },
+            {
+              "fin": 6,
+              "date": "20251221",
+              "baba": "稍",
+              "dist": "芝1600"
+            },
+            {
+              "fin": 6,
+              "date": "20230604",
+              "baba": "良",
+              "dist": "芝2000"
+            },
+            {
+              "fin": 10,
+              "date": "20220626",
+              "baba": "良",
+              "dist": "芝2200"
+            },
+            {
+              "fin": 1,
+              "date": "20220528",
+              "baba": "良",
+              "dist": "芝2200"
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "waku": 2,
+          "name": "カラフルピーチ",
+          "horseId": "2021102450",
+          "sexAge": "牝5",
+          "weight": 54.0,
+          "jockey": "山本聡哉",
+          "trainer": "佐藤祐司",
+          "horseWeight": null,
+          "odds": 9.5,
+          "recent": [
+            {
+              "fin": 6,
+              "date": "20260526",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 9,
+              "date": "20260511",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 5,
+              "date": "20260423",
+              "baba": "良",
+              "dist": "ダ1500"
+            },
+            {
+              "fin": 9,
+              "date": "20260317",
+              "baba": "良",
+              "dist": "ダ1500"
+            },
+            {
+              "fin": 11,
+              "date": "20260226",
+              "baba": "不",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 2,
+              "date": "20251030",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 3,
+              "date": "20250924",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 2,
+              "date": "20250908",
+              "baba": "稍",
+              "dist": "ダ1500"
+            }
+          ],
+          "spd": 110,
+          "style": "差"
+        },
+        {
+          "num": 3,
+          "waku": 3,
+          "name": "ベルベストランナー",
+          "horseId": "2021103591",
+          "sexAge": "牡5",
+          "weight": 56.0,
+          "jockey": "小林凌",
+          "trainer": "千葉幸喜",
+          "horseWeight": null,
+          "odds": 54.0,
+          "recent": [
+            {
+              "fin": 11,
+              "date": "20260607",
+              "baba": "良",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 5,
+              "date": "20260525",
+              "baba": "良",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 7,
+              "date": "20260512",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 1,
+              "date": "20260429",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 2,
+              "date": "20260407",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 2,
+              "date": "20260331",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 10,
+              "date": "20260316",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 4,
+              "date": "20251231",
+              "baba": "重",
+              "dist": "ダ1400"
+            }
+          ],
+          "central": true,
+          "transfer": false,
+          "spd": 119,
+          "style": "追"
+        },
+        {
+          "num": 4,
+          "waku": 4,
+          "name": "アクロスザシーズ",
+          "horseId": "2021104847",
+          "sexAge": "牝5",
+          "weight": 54.0,
+          "jockey": "佐々木志",
+          "trainer": "佐藤祐司",
+          "horseWeight": null,
+          "odds": 106.9,
+          "recent": [
+            {
+              "fin": 4,
+              "date": "20250831",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 2,
+              "date": "20250812",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 1,
+              "date": "20250721",
+              "baba": "稍",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 5,
+              "date": "20250527",
+              "baba": "稍",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 1,
+              "date": "20250504",
+              "baba": "不",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 8,
+              "date": "20250103",
+              "baba": "良",
+              "dist": "ダ820"
+            },
+            {
+              "fin": 4,
+              "date": "20241218",
+              "baba": "良",
+              "dist": "ダ820"
+            },
+            {
+              "fin": 5,
+              "date": "20241121",
+              "baba": "良",
+              "dist": "ダ1230"
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "waku": 5,
+          "name": "ツインビスケッツ",
+          "horseId": "2020102949",
+          "sexAge": "牝6",
+          "weight": 54.0,
+          "jockey": "山本政聡",
+          "trainer": "関本浩司",
+          "horseWeight": null,
+          "odds": 5.4,
+          "recent": [
+            {
+              "fin": 7,
+              "date": "20260601",
+              "baba": "良",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 7,
+              "date": "20260514",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 12,
+              "date": "20260505",
+              "baba": "良",
+              "dist": "ダ1000"
+            },
+            {
+              "fin": 12,
+              "date": "20260422",
+              "baba": "良",
+              "dist": "ダ1500"
+            },
+            {
+              "fin": 10,
+              "date": "20260330",
+              "baba": "稍",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 9,
+              "date": "20260309",
+              "baba": "良",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 10,
+              "date": "20260225",
+              "baba": "重",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 11,
+              "date": "20260209",
+              "baba": "良",
+              "dist": "ダ1600"
+            }
+          ],
+          "central": true,
+          "transfer": false,
+          "spd": 111,
+          "style": "追"
+        },
+        {
+          "num": 6,
+          "waku": 5,
+          "name": "キイチヘリオス",
+          "horseId": "2023106790",
+          "sexAge": "牡3",
+          "weight": 56.0,
+          "jockey": "塚本涼人",
+          "trainer": "新田守",
+          "horseWeight": null,
+          "odds": 30.2,
+          "recent": [
+            {
+              "fin": 2,
+              "date": "20260602",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 2,
+              "date": "20260519",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 4,
+              "date": "20260506",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 8,
+              "date": "20260407",
+              "baba": "重",
+              "dist": "ダ1500"
+            },
+            {
+              "fin": 10,
+              "date": "20260311",
+              "baba": "良",
+              "dist": "ダ1500"
+            },
+            {
+              "fin": 11,
+              "date": "20260304",
+              "baba": "不",
+              "dist": "ダ1500"
+            },
+            {
+              "fin": 10,
+              "date": "20251118",
+              "baba": "良",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 5,
+              "date": "20251028",
+              "baba": "重",
+              "dist": "ダ1400"
+            }
+          ],
+          "spd": 111,
+          "style": "差"
+        },
+        {
+          "num": 7,
+          "waku": 6,
+          "name": "フジフックハンド",
+          "horseId": "2023105509",
+          "sexAge": "牡3",
+          "weight": 56.0,
+          "jockey": "菅原辰徳",
+          "trainer": "瀬戸幸一",
+          "horseWeight": null,
+          "odds": 5.6,
+          "recent": [
+            {
+              "fin": 4,
+              "date": "20260601",
+              "baba": "良",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 5,
+              "date": "20260505",
+              "baba": "重",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 1,
+              "date": "20260420",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 6,
+              "date": "20260406",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 3,
+              "date": "20260309",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 4,
+              "date": "20251222",
+              "baba": "重",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 2,
+              "date": "20251209",
+              "baba": "不",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 4,
+              "date": "20251112",
+              "baba": "良",
+              "dist": "ダ1400"
+            }
+          ],
+          "spd": 107,
+          "style": "先"
+        },
+        {
+          "num": 8,
+          "waku": 6,
+          "name": "ピュアジャスミン",
+          "horseId": "2021100492",
+          "sexAge": "牝5",
+          "weight": 54.0,
+          "jockey": "山本聡紀",
+          "trainer": "佐藤浩一",
+          "horseWeight": null,
+          "odds": 31.4,
+          "recent": [
+            {
+              "fin": 7,
+              "date": "20260504",
+              "baba": "稍",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 2,
+              "date": "20260401",
+              "baba": "重",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 2,
+              "date": "20260311",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 4,
+              "date": "20260209",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 8,
+              "date": "20260122",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 10,
+              "date": "20250929",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 2,
+              "date": "20250830",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 1,
+              "date": "20250729",
+              "baba": "良",
+              "dist": "ダ1200"
+            }
+          ],
+          "spd": 112,
+          "style": "先"
+        },
+        {
+          "num": 9,
+          "waku": 7,
+          "name": "パワームーブ",
+          "horseId": "2021104089",
+          "sexAge": "牡5",
+          "weight": 55.0,
+          "jockey": "坂井瑛音",
+          "trainer": "高橋純",
+          "horseWeight": null,
+          "odds": 257.5,
+          "recent": [
+            {
+              "fin": 1,
+              "date": "20260607",
+              "baba": "良",
+              "dist": "ダ1300"
+            },
+            {
+              "fin": 3,
+              "date": "20260524",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 2,
+              "date": "20260517",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 3,
+              "date": "20260504",
+              "baba": "不",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 8,
+              "date": "20260427",
+              "baba": "良",
+              "dist": "ダ1300"
+            },
+            {
+              "fin": 10,
+              "date": "20260419",
+              "baba": "良",
+              "dist": "ダ1300"
+            },
+            {
+              "fin": 7,
+              "date": "20260405",
+              "baba": "不",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 9,
+              "date": "20260329",
+              "baba": "稍",
+              "dist": "ダ850"
+            }
+          ],
+          "spd": 110,
+          "style": "先"
+        },
+        {
+          "num": 10,
+          "waku": 7,
+          "name": "フィアレスハート",
+          "horseId": "2017104857",
+          "sexAge": "セ9",
+          "weight": 56.0,
+          "jockey": "鈴木祐",
+          "trainer": "飯田弘道",
+          "horseWeight": null,
+          "odds": 140.7,
+          "recent": [
+            {
+              "fin": 3,
+              "date": "20260609",
+              "baba": "重",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 4,
+              "date": "20260526",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 1,
+              "date": "20260505",
+              "baba": "重",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 2,
+              "date": "20260420",
+              "baba": "良",
+              "dist": "ダ1300"
+            },
+            {
+              "fin": 6,
+              "date": "20260325",
+              "baba": "不",
+              "dist": "ダ1300"
+            },
+            {
+              "fin": 6,
+              "date": "20260318",
+              "baba": "重",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 9,
+              "date": "20260311",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 9,
+              "date": "20260303",
+              "baba": "不",
+              "dist": "ダ1300"
+            }
+          ],
+          "central": true,
+          "transfer": false,
+          "spd": 113,
+          "style": "先"
+        },
+        {
+          "num": 11,
+          "waku": 8,
+          "name": "フォルナカリア",
+          "horseId": "2023106959",
+          "sexAge": "牡3",
+          "weight": 56.0,
+          "jockey": "高松亮",
+          "trainer": "小林俊彦",
+          "horseWeight": null,
+          "odds": 1.8,
+          "recent": [
+            {
+              "fin": 6,
+              "date": "20260613",
+              "baba": "重",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 2,
+              "date": "20260421",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 5,
+              "date": "20260131",
+              "baba": "良",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 7,
+              "date": "20250920",
+              "baba": "良",
+              "dist": "芝1600"
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "waku": 8,
+          "name": "ロジータサンライズ",
+          "horseId": "2023104175",
+          "sexAge": "牡3",
+          "weight": 56.0,
+          "jockey": "高橋悠里",
+          "trainer": "斉藤雄一",
+          "horseWeight": null,
+          "odds": 11.3,
+          "recent": [
+            {
+              "fin": 6,
+              "date": "20260531",
+              "baba": "良",
+              "dist": "ダ2000"
+            },
+            {
+              "fin": 5,
+              "date": "20260518",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 3,
+              "date": "20260419",
+              "baba": "良",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 5,
+              "date": "20260322",
+              "baba": "良",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 2,
+              "date": "20260308",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 5,
+              "date": "20251221",
+              "baba": "重",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 5,
+              "date": "20251124",
+              "baba": "良",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 4,
+              "date": "20251026",
+              "baba": "稍",
+              "dist": "ダ1600"
+            }
+          ],
+          "spd": 111,
+          "style": "先"
+        }
+      ],
+      "raceId": "202636121611"
+    },
+    {
+      "raceNo": 12,
+      "name": "パンジー賞(B2)",
+      "distance": 1600,
+      "surface": "ダ",
+      "condition": "−",
+      "startTime": "17:00",
+      "grade": "サラ系一般 B2",
+      "meetingInfo": [
+        "9回",
+        "水沢",
+        "3日目"
+      ],
+      "horses": [
+        {
+          "num": 1,
+          "waku": 1,
+          "name": "モズハッピーロード",
+          "horseId": "2018110081",
+          "sexAge": "牡8",
+          "weight": 56.0,
+          "jockey": "佐々木志",
+          "trainer": "佐藤祐司",
+          "horseWeight": null,
+          "odds": 39.4,
+          "recent": [
+            {
+              "fin": 8,
+              "date": "20260121",
+              "baba": "良",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 6,
+              "date": "20260109",
+              "baba": "良",
+              "dist": "ダ1500"
+            },
+            {
+              "fin": 4,
+              "date": "20251223",
+              "baba": "良",
+              "dist": "ダ1500"
+            },
+            {
+              "fin": 5,
+              "date": "20251126",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 11,
+              "date": "20251106",
+              "baba": "稍",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 5,
+              "date": "20251031",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 6,
+              "date": "20250626",
+              "baba": "重",
+              "dist": "ダ2000"
+            },
+            {
+              "fin": 2,
+              "date": "20250530",
+              "baba": "不",
+              "dist": "ダ1500"
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "waku": 2,
+          "name": "ファルヴォーレ",
+          "horseId": "2018102910",
+          "sexAge": "牡8",
+          "weight": 56.0,
+          "jockey": "高橋悠里",
+          "trainer": "菅原学",
+          "horseWeight": null,
+          "odds": 107.8,
+          "recent": [
+            {
+              "fin": 7,
+              "date": "20260601",
+              "baba": "良",
+              "dist": "ダ1900"
+            },
+            {
+              "fin": 1,
+              "date": "20260504",
+              "baba": "不",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 5,
+              "date": "20260421",
+              "baba": "良",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 5,
+              "date": "20260407",
+              "baba": "稍",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 9,
+              "date": "20260324",
+              "baba": "良",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 1,
+              "date": "20260310",
+              "baba": "稍",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 2,
+              "date": "20251222",
+              "baba": "重",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 6,
+              "date": "20251210",
+              "baba": "不",
+              "dist": "ダ1600"
+            }
+          ],
+          "central": true,
+          "transfer": false,
+          "spd": 135,
+          "style": "先"
+        },
+        {
+          "num": 3,
+          "waku": 3,
+          "name": "ミヤコプレジール",
+          "horseId": "2019103130",
+          "sexAge": "セ7",
+          "weight": 56.0,
+          "jockey": "山本政聡",
+          "trainer": "石川栄",
+          "horseWeight": null,
+          "odds": 20.0,
+          "recent": [
+            {
+              "fin": 1,
+              "date": "20260607",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 4,
+              "date": "20260517",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 7,
+              "date": "20260506",
+              "baba": "良",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 8,
+              "date": "20260406",
+              "baba": "稍",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 12,
+              "date": "20251013",
+              "baba": "良",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 6,
+              "date": "20250902",
+              "baba": "不",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 10,
+              "date": "20250818",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 3,
+              "date": "20250721",
+              "baba": "稍",
+              "dist": "ダ1400"
+            }
+          ],
+          "central": true,
+          "transfer": false,
+          "spd": 116,
+          "style": "差"
+        },
+        {
+          "num": 4,
+          "waku": 4,
+          "name": "タイセイアダマス",
+          "horseId": "2022101137",
+          "sexAge": "牡4",
+          "weight": 56.0,
+          "jockey": "小林凌",
+          "trainer": "佐藤雅彦",
+          "horseWeight": null,
+          "odds": 9.3,
+          "recent": [
+            {
+              "fin": 5,
+              "date": "20260531",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 7,
+              "date": "20260519",
+              "baba": "良",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 7,
+              "date": "20260505",
+              "baba": "重",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 3,
+              "date": "20260420",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 8,
+              "date": "20260407",
+              "baba": "稍",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 8,
+              "date": "20260324",
+              "baba": "良",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 8,
+              "date": "20260302",
+              "baba": "稍",
+              "dist": "ダ1500"
+            },
+            {
+              "fin": 1,
+              "date": "20260204",
+              "baba": "良",
+              "dist": "ダ1400"
+            }
+          ],
+          "central": true,
+          "transfer": false,
+          "spd": 117,
+          "style": "差"
+        },
+        {
+          "num": 5,
+          "waku": 5,
+          "name": "ファームフレッシュ",
+          "horseId": "2020101837",
+          "sexAge": "牝6",
+          "weight": 52.0,
+          "jockey": "関本玲花",
+          "trainer": "橘友和",
+          "horseWeight": null,
+          "odds": 78.6,
+          "recent": [
+            {
+              "fin": 4,
+              "date": "20260601",
+              "baba": "良",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 9,
+              "date": "20260505",
+              "baba": "重",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 1,
+              "date": "20260419",
+              "baba": "良",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 7,
+              "date": "20260405",
+              "baba": "重",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 6,
+              "date": "20260324",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 1,
+              "date": "20260309",
+              "baba": "稍",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 5,
+              "date": "20250916",
+              "baba": "稍",
+              "dist": "ダ850"
+            },
+            {
+              "fin": 7,
+              "date": "20250831",
+              "baba": "良",
+              "dist": "芝1700"
+            }
+          ],
+          "central": true,
+          "transfer": false,
+          "spd": 115,
+          "style": "差"
+        },
+        {
+          "num": 6,
+          "waku": 5,
+          "name": "ピュアマケナ",
+          "horseId": "2022107016",
+          "sexAge": "セ4",
+          "weight": 56.0,
+          "jockey": "菅原辰徳",
+          "trainer": "千葉博次",
+          "horseWeight": null,
+          "odds": 65.5,
+          "recent": [
+            {
+              "fin": 3,
+              "date": "20260607",
+              "baba": "良",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 2,
+              "date": "20260526",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 2,
+              "date": "20260511",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 4,
+              "date": "20260429",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 9,
+              "date": "20260413",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 3,
+              "date": "20251223",
+              "baba": "重",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 4,
+              "date": "20251216",
+              "baba": "重",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 2,
+              "date": "20251202",
+              "baba": "稍",
+              "dist": "ダ1400"
+            }
+          ],
+          "central": true,
+          "transfer": false,
+          "spd": 115,
+          "style": "逃"
+        },
+        {
+          "num": 7,
+          "waku": 6,
+          "name": "ダイバリオン",
+          "horseId": "2019105383",
+          "sexAge": "牡7",
+          "weight": 56.0,
+          "jockey": "山本聡哉",
+          "trainer": "酒井仁",
+          "horseWeight": null,
+          "odds": 2.3,
+          "recent": [
+            {
+              "fin": 8,
+              "date": "20260413",
+              "baba": "良",
+              "dist": "ダ1800"
+            },
+            {
+              "fin": 5,
+              "date": "20260323",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 4,
+              "date": "20260309",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 7,
+              "date": "20260218",
+              "baba": "良",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 8,
+              "date": "20260128",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 8,
+              "date": "20260113",
+              "baba": "良",
+              "dist": "ダ1800"
+            },
+            {
+              "fin": 7,
+              "date": "20251226",
+              "baba": "重",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 11,
+              "date": "20251202",
+              "baba": "良",
+              "dist": "ダ1400"
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "waku": 6,
+          "name": "ダイセンルージュ",
+          "horseId": "2022101829",
+          "sexAge": "牝4",
+          "weight": 54.0,
+          "jockey": "阿部英俊",
+          "trainer": "千葉幸喜",
+          "horseWeight": null,
+          "odds": 133.5,
+          "recent": [
+            {
+              "fin": 3,
+              "date": "20260607",
+              "baba": "良",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 5,
+              "date": "20260504",
+              "baba": "稍",
+              "dist": "ダ1500"
+            },
+            {
+              "fin": 11,
+              "date": "20260330",
+              "baba": "稍",
+              "dist": "ダ1500"
+            },
+            {
+              "fin": 9,
+              "date": "20260309",
+              "baba": "良",
+              "dist": "ダ1500"
+            },
+            {
+              "fin": 2,
+              "date": "20250829",
+              "baba": "良",
+              "dist": "ダ1500"
+            },
+            {
+              "fin": 3,
+              "date": "20250729",
+              "baba": "良",
+              "dist": "ダ1500"
+            },
+            {
+              "fin": 6,
+              "date": "20250630",
+              "baba": "良",
+              "dist": "ダ1500"
+            },
+            {
+              "fin": 4,
+              "date": "20250617",
+              "baba": "稍",
+              "dist": "ダ1500"
+            }
+          ],
+          "spd": 111,
+          "style": "差"
+        },
+        {
+          "num": 9,
+          "waku": 7,
+          "name": "ヤマノマタカ",
+          "horseId": "2017103008",
+          "sexAge": "牡9",
+          "weight": 55.0,
+          "jockey": "坂井瑛音",
+          "trainer": "新田守",
+          "horseWeight": null,
+          "odds": 156.2,
+          "recent": [
+            {
+              "fin": 8,
+              "date": "20260609",
+              "baba": "重",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 9,
+              "date": "20260526",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 4,
+              "date": "20260512",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 1,
+              "date": "20260505",
+              "baba": "重",
+              "dist": "ダ1200"
+            },
+            {
+              "fin": 2,
+              "date": "20260428",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 10,
+              "date": "20260420",
+              "baba": "良",
+              "dist": "ダ1300"
+            },
+            {
+              "fin": 6,
+              "date": "20260315",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 8,
+              "date": "20260308",
+              "baba": "重",
+              "dist": "ダ1400"
+            }
+          ],
+          "central": true,
+          "transfer": false,
+          "spd": 117,
+          "style": "差"
+        },
+        {
+          "num": 10,
+          "waku": 7,
+          "name": "クラキンカ",
+          "horseId": "2020101436",
+          "sexAge": "牡6",
+          "weight": 56.0,
+          "jockey": "山本聡紀",
+          "trainer": "佐藤祐司",
+          "horseWeight": null,
+          "odds": 57.1,
+          "recent": [
+            {
+              "fin": 3,
+              "date": "20260510",
+              "baba": "稍",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 5,
+              "date": "20260428",
+              "baba": "稍",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 5,
+              "date": "20260406",
+              "baba": "稍",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 1,
+              "date": "20260317",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 1,
+              "date": "20260310",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 1,
+              "date": "20251214",
+              "baba": "不",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 4,
+              "date": "20251202",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 11,
+              "date": "20251030",
+              "baba": "稍",
+              "dist": "ダ1200"
+            }
+          ],
+          "spd": 118,
+          "style": "差"
+        },
+        {
+          "num": 11,
+          "waku": 8,
+          "name": "ヒロイックテイル",
+          "horseId": "2017104867",
+          "sexAge": "セ9",
+          "weight": 56.0,
+          "jockey": "村上忍",
+          "trainer": "伊藤和忍",
+          "horseWeight": null,
+          "odds": 1.8,
+          "recent": [
+            {
+              "fin": 8,
+              "date": "20260524",
+              "baba": "稍",
+              "dist": "ダ1800"
+            },
+            {
+              "fin": 9,
+              "date": "20260510",
+              "baba": "稍",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 4,
+              "date": "20260427",
+              "baba": "稍",
+              "dist": "ダ1900"
+            },
+            {
+              "fin": 9,
+              "date": "20260414",
+              "baba": "良",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 7,
+              "date": "20260329",
+              "baba": "稍",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 6,
+              "date": "20260315",
+              "baba": "良",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 8,
+              "date": "20251230",
+              "baba": "重",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 6,
+              "date": "20251202",
+              "baba": "稍",
+              "dist": "ダ1400"
+            }
+          ],
+          "central": true,
+          "transfer": false,
+          "spd": 125,
+          "style": "追"
+        },
+        {
+          "num": 12,
+          "waku": 8,
+          "name": "ゴールドクレスト",
+          "horseId": "2017106576",
+          "sexAge": "牡9",
+          "weight": 52.0,
+          "jockey": "斉藤友香",
+          "trainer": "斉藤雄一",
+          "horseWeight": null,
+          "odds": 193.4,
+          "recent": [
+            {
+              "fin": 6,
+              "date": "20260531",
+              "baba": "良",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 7,
+              "date": "20260525",
+              "baba": "良",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 1,
+              "date": "20260510",
+              "baba": "稍",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 4,
+              "date": "20260429",
+              "baba": "稍",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 3,
+              "date": "20260412",
+              "baba": "稍",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 3,
+              "date": "20260329",
+              "baba": "稍",
+              "dist": "ダ1600"
+            },
+            {
+              "fin": 4,
+              "date": "20260316",
+              "baba": "良",
+              "dist": "ダ1400"
+            },
+            {
+              "fin": 6,
+              "date": "20251222",
+              "baba": "重",
+              "dist": "ダ1600"
+            }
+          ],
+          "central": true,
+          "transfer": false,
+          "spd": 119,
+          "style": "差"
+        }
+      ],
+      "raceId": "202636121612"
+    }
+  ]
+};
