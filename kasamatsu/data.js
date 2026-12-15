@@ -1134,7 +1134,7 @@ window.RACE_DATA = {
           "jockey": "黒澤愛斗",
           "trainer": "森山英雄",
           "horseWeight": null,
-          "odds": 33.9,
+          "odds": 53.3,
           "recent": [
             {
               "fin": 14,
@@ -1166,7 +1166,7 @@ window.RACE_DATA = {
           "jockey": "塚本征吾",
           "trainer": "伊藤強一",
           "horseWeight": null,
-          "odds": 27.0,
+          "odds": 58.7,
           "recent": [
             {
               "fin": 9,
@@ -1230,7 +1230,7 @@ window.RACE_DATA = {
           "jockey": "筒井勇介",
           "trainer": "森山広大",
           "horseWeight": null,
-          "odds": 5.0,
+          "odds": 6.4,
           "recent": [
             {
               "fin": 14,
@@ -1256,7 +1256,7 @@ window.RACE_DATA = {
           "jockey": "森島貴之",
           "trainer": "伊藤勝好",
           "horseWeight": null,
-          "odds": 77.0,
+          "odds": 66.8,
           "recent": [
             {
               "fin": 3,
@@ -1320,7 +1320,7 @@ window.RACE_DATA = {
           "jockey": "東川慎",
           "trainer": "後藤正義",
           "horseWeight": null,
-          "odds": 28.2,
+          "odds": 20.6,
           "recent": [
             {
               "fin": 7,
@@ -1352,7 +1352,7 @@ window.RACE_DATA = {
           "jockey": "深澤杏花",
           "trainer": "後藤正義",
           "horseWeight": null,
-          "odds": 46.5,
+          "odds": 53.1,
           "recent": [
             {
               "fin": 7,
@@ -1438,7 +1438,7 @@ window.RACE_DATA = {
           "jockey": "松本一心",
           "trainer": "加藤幸保",
           "horseWeight": null,
-          "odds": 4.6,
+          "odds": 3.4,
           "recent": [
             {
               "fin": 14,
@@ -1474,7 +1474,7 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202647121504",
-      "oddsUpdatedAt": "12:20"
+      "oddsUpdatedAt": "12:30"
     },
     {
       "raceNo": 5,
@@ -4261,5 +4261,5 @@ window.RACE_DATA = {
       "raceId": "202647121510"
     }
   ],
-  "oddsUpdatedAt": "12:20"
+  "oddsUpdatedAt": "12:30"
 };
