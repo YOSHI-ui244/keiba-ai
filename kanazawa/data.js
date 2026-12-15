@@ -3592,7 +3592,7 @@ window.RACE_DATA = {
           "jockey": "柴田勇真",
           "trainer": "田嶋弘幸",
           "horseWeight": null,
-          "odds": 5.7,
+          "odds": 5.1,
           "recent": [
             {
               "fin": 6,
@@ -3656,7 +3656,7 @@ window.RACE_DATA = {
           "jockey": "平瀬城久",
           "trainer": "黒木豊",
           "horseWeight": null,
-          "odds": 34.2,
+          "odds": 26.0,
           "recent": [
             {
               "fin": 6,
@@ -3720,7 +3720,7 @@ window.RACE_DATA = {
           "jockey": "沖静男",
           "trainer": "藤田弘治",
           "horseWeight": null,
-          "odds": 28.4,
+          "odds": 26.5,
           "recent": [
             {
               "fin": 7,
@@ -3786,7 +3786,7 @@ window.RACE_DATA = {
           "jockey": "青柳正義",
           "trainer": "鈴木正也",
           "horseWeight": null,
-          "odds": 9.2,
+          "odds": 7.1,
           "recent": [
             {
               "fin": 2,
@@ -3840,7 +3840,7 @@ window.RACE_DATA = {
           "jockey": "米倉知",
           "trainer": "藤田弘治",
           "horseWeight": null,
-          "odds": 1.7,
+          "odds": 1.8,
           "recent": [
             {
               "fin": 1,
@@ -3878,7 +3878,7 @@ window.RACE_DATA = {
           "jockey": "吉原寛人",
           "trainer": "加藤和義",
           "horseWeight": null,
-          "odds": 4.6,
+          "odds": 5.3,
           "recent": [
             {
               "fin": 11,
@@ -3904,7 +3904,7 @@ window.RACE_DATA = {
           "jockey": "吉田晃浩",
           "trainer": "田嶋弘幸",
           "horseWeight": null,
-          "odds": 9.6,
+          "odds": 9.3,
           "recent": [
             {
               "fin": 1,
@@ -3958,7 +3958,7 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202646121507",
-      "oddsUpdatedAt": "17:20"
+      "oddsUpdatedAt": "17:30"
     },
     {
       "raceNo": 8,
@@ -6909,5 +6909,5 @@ window.RACE_DATA = {
       "raceId": "202646121512"
     }
   ],
-  "oddsUpdatedAt": "17:20"
+  "oddsUpdatedAt": "17:30"
 };
