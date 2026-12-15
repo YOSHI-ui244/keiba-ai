@@ -695,7 +695,7 @@ window.RACE_DATA = {
           "jockey": "坂井瑛音",
           "trainer": "千葉博次",
           "horseWeight": null,
-          "odds": 43.5,
+          "odds": 78.6,
           "recent": [
             {
               "fin": 3,
@@ -761,7 +761,7 @@ window.RACE_DATA = {
           "jockey": "高橋悠里",
           "trainer": "高橋純",
           "horseWeight": null,
-          "odds": 4.5,
+          "odds": 4.3,
           "recent": [
             {
               "fin": 14,
@@ -813,7 +813,7 @@ window.RACE_DATA = {
           "jockey": "岩本怜",
           "trainer": "三野宮通",
           "horseWeight": null,
-          "odds": 87.0,
+          "odds": 139.6,
           "recent": [
             {
               "fin": 9,
@@ -845,7 +845,7 @@ window.RACE_DATA = {
           "jockey": "小林凌",
           "trainer": "櫻田康二",
           "horseWeight": null,
-          "odds": 56.6,
+          "odds": 66.5,
           "recent": [
             {
               "fin": 7,
@@ -887,7 +887,7 @@ window.RACE_DATA = {
           "jockey": "塚本涼人",
           "trainer": "酒井仁",
           "horseWeight": null,
-          "odds": 35.0,
+          "odds": 27.8,
           "recent": [
             {
               "fin": 9,
@@ -919,7 +919,7 @@ window.RACE_DATA = {
           "jockey": "関本玲花",
           "trainer": "千葉博次",
           "horseWeight": null,
-          "odds": 29.5,
+          "odds": 40.4,
           "recent": [
             {
               "fin": 4,
@@ -985,7 +985,7 @@ window.RACE_DATA = {
           "jockey": "山本聡紀",
           "trainer": "板垣吉則",
           "horseWeight": null,
-          "odds": 7.1,
+          "odds": 7.0,
           "recent": [
             {
               "fin": 11,
@@ -1023,7 +1023,7 @@ window.RACE_DATA = {
           "jockey": "斉藤友香",
           "trainer": "永田幸宏",
           "horseWeight": null,
-          "odds": 48.5,
+          "odds": 79.4,
           "recent": [
             {
               "fin": 9,
@@ -1087,7 +1087,7 @@ window.RACE_DATA = {
           "jockey": "鈴木祐",
           "trainer": "工藤裕孝",
           "horseWeight": null,
-          "odds": 57.5,
+          "odds": 79.4,
           "recent": [
             {
               "fin": 5,
@@ -1135,7 +1135,7 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202636121502",
-      "oddsUpdatedAt": "10:50"
+      "oddsUpdatedAt": "11:00"
     },
     {
       "raceNo": 3,
@@ -8047,5 +8047,5 @@ window.RACE_DATA = {
       "raceId": "202636121512"
     }
   ],
-  "oddsUpdatedAt": "10:50"
+  "oddsUpdatedAt": "11:00"
 };
