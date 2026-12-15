@@ -3474,14 +3474,106 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202646121506",
-      "oddsUpdatedAt": "17:00"
+      "oddsUpdatedAt": "17:00",
+      "result": {
+        "order": [
+          4,
+          2,
+          7
+        ],
+        "payouts": {
+          "tansho": [
+            {
+              "comb": [
+                4
+              ],
+              "amount": 170
+            }
+          ],
+          "fukusho": [
+            {
+              "comb": [
+                4
+              ],
+              "amount": 120
+            },
+            {
+              "comb": [
+                2
+              ],
+              "amount": 150
+            }
+          ],
+          "umaren": [
+            {
+              "comb": [
+                2,
+                4
+              ],
+              "amount": 280
+            }
+          ],
+          "wide": [
+            {
+              "comb": [
+                2,
+                4
+              ],
+              "amount": 170
+            },
+            {
+              "comb": [
+                4,
+                7
+              ],
+              "amount": 250
+            },
+            {
+              "comb": [
+                2,
+                7
+              ],
+              "amount": 260
+            }
+          ],
+          "umatan": [
+            {
+              "comb": [
+                4,
+                2
+              ],
+              "amount": 400
+            }
+          ],
+          "sanrenpuku": [
+            {
+              "comb": [
+                2,
+                4,
+                7
+              ],
+              "amount": 640
+            }
+          ],
+          "sanrentan": [
+            {
+              "comb": [
+                4,
+                2,
+                7
+              ],
+              "amount": 1390
+            }
+          ]
+        }
+      }
     },
     {
       "raceNo": 7,
       "name": "モリス☆ロリィタはストリートウェアで賞(C1特別)",
       "distance": 1400,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "不",
       "startTime": "17:45",
       "grade": "サラ系一般 C1特別",
       "meetingInfo": [
@@ -3500,7 +3592,7 @@ window.RACE_DATA = {
           "jockey": "柴田勇真",
           "trainer": "田嶋弘幸",
           "horseWeight": null,
-          "odds": 8.4,
+          "odds": 5.7,
           "recent": [
             {
               "fin": 6,
@@ -3564,7 +3656,7 @@ window.RACE_DATA = {
           "jockey": "平瀬城久",
           "trainer": "黒木豊",
           "horseWeight": null,
-          "odds": 16.3,
+          "odds": 34.2,
           "recent": [
             {
               "fin": 6,
@@ -3628,7 +3720,7 @@ window.RACE_DATA = {
           "jockey": "沖静男",
           "trainer": "藤田弘治",
           "horseWeight": null,
-          "odds": 26.4,
+          "odds": 28.4,
           "recent": [
             {
               "fin": 7,
@@ -3694,7 +3786,7 @@ window.RACE_DATA = {
           "jockey": "青柳正義",
           "trainer": "鈴木正也",
           "horseWeight": null,
-          "odds": 6.2,
+          "odds": 9.2,
           "recent": [
             {
               "fin": 2,
@@ -3748,7 +3840,7 @@ window.RACE_DATA = {
           "jockey": "米倉知",
           "trainer": "藤田弘治",
           "horseWeight": null,
-          "odds": 5.2,
+          "odds": 1.7,
           "recent": [
             {
               "fin": 1,
@@ -3786,7 +3878,7 @@ window.RACE_DATA = {
           "jockey": "吉原寛人",
           "trainer": "加藤和義",
           "horseWeight": null,
-          "odds": 2.3,
+          "odds": 4.6,
           "recent": [
             {
               "fin": 11,
@@ -3812,7 +3904,7 @@ window.RACE_DATA = {
           "jockey": "吉田晃浩",
           "trainer": "田嶋弘幸",
           "horseWeight": null,
-          "odds": 4.2,
+          "odds": 9.6,
           "recent": [
             {
               "fin": 1,
@@ -3865,7 +3957,8 @@ window.RACE_DATA = {
           ]
         }
       ],
-      "raceId": "202646121507"
+      "raceId": "202646121507",
+      "oddsUpdatedAt": "17:20"
     },
     {
       "raceNo": 8,
@@ -6816,5 +6909,5 @@ window.RACE_DATA = {
       "raceId": "202646121512"
     }
   ],
-  "oddsUpdatedAt": "17:00"
+  "oddsUpdatedAt": "17:20"
 };
