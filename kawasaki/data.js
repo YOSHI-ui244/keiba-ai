@@ -442,7 +442,7 @@ window.RACE_DATA = {
       "name": "あさま賞(2歳)",
       "distance": 900,
       "surface": "ダ",
-      "condition": "不",
+      "condition": "重",
       "startTime": "16:00",
       "grade": "サラ系２歳 2歳",
       "meetingInfo": [
@@ -461,7 +461,7 @@ window.RACE_DATA = {
           "jockey": "木間塚龍",
           "trainer": "新井清重",
           "horseWeight": null,
-          "odds": 93.6,
+          "odds": 56.4,
           "recent": [
             {
               "fin": 9,
@@ -489,7 +489,7 @@ window.RACE_DATA = {
           "jockey": "町田直希",
           "trainer": "山崎尋美",
           "horseWeight": null,
-          "odds": 1.3,
+          "odds": 2.1,
           "recent": [
             {
               "fin": 3,
@@ -517,7 +517,7 @@ window.RACE_DATA = {
           "jockey": "福原杏",
           "trainer": "山崎裕也",
           "horseWeight": null,
-          "odds": 35.2,
+          "odds": 36.5,
           "recent": [
             {
               "fin": 5,
@@ -545,7 +545,7 @@ window.RACE_DATA = {
           "jockey": "野畑凌",
           "trainer": "甲田悟史",
           "horseWeight": null,
-          "odds": 3.4,
+          "odds": 2.0,
           "recent": [
             {
               "fin": 6,
@@ -573,7 +573,7 @@ window.RACE_DATA = {
           "jockey": "矢野貴之",
           "trainer": "山崎裕也",
           "horseWeight": null,
-          "odds": 10.5,
+          "odds": 9.9,
           "recent": [
             {
               "fin": 1,
@@ -613,7 +613,7 @@ window.RACE_DATA = {
           "jockey": "佐野遥久",
           "trainer": "久保秀男",
           "horseWeight": null,
-          "odds": 20.3,
+          "odds": 13.1,
           "recent": []
         },
         {
@@ -626,7 +626,7 @@ window.RACE_DATA = {
           "jockey": "藤本現暉",
           "trainer": "佐々木仁",
           "horseWeight": null,
-          "odds": 28.5,
+          "odds": 31.7,
           "recent": []
         },
         {
@@ -639,7 +639,7 @@ window.RACE_DATA = {
           "jockey": "笹川翼",
           "trainer": "高月賢一",
           "horseWeight": null,
-          "odds": 53.0,
+          "odds": 25.8,
           "recent": [
             {
               "fin": 4,
@@ -657,7 +657,7 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202645121503",
-      "oddsUpdatedAt": "15:40"
+      "oddsUpdatedAt": "15:50"
     },
     {
       "raceNo": 4,
@@ -7466,5 +7466,5 @@ window.RACE_DATA = {
       "raceId": "202645121512"
     }
   ],
-  "oddsUpdatedAt": "15:40"
+  "oddsUpdatedAt": "15:50"
 };
