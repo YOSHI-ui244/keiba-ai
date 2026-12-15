@@ -4716,14 +4716,112 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202645121508",
-      "oddsUpdatedAt": "18:20"
+      "oddsUpdatedAt": "18:20",
+      "result": {
+        "order": [
+          10,
+          3,
+          9
+        ],
+        "payouts": {
+          "tansho": [
+            {
+              "comb": [
+                10
+              ],
+              "amount": 430
+            }
+          ],
+          "fukusho": [
+            {
+              "comb": [
+                10
+              ],
+              "amount": 150
+            },
+            {
+              "comb": [
+                3
+              ],
+              "amount": 130
+            },
+            {
+              "comb": [
+                9
+              ],
+              "amount": 210
+            }
+          ],
+          "umaren": [
+            {
+              "comb": [
+                3,
+                10
+              ],
+              "amount": 600
+            }
+          ],
+          "wide": [
+            {
+              "comb": [
+                3,
+                10
+              ],
+              "amount": 300
+            },
+            {
+              "comb": [
+                9,
+                10
+              ],
+              "amount": 490
+            },
+            {
+              "comb": [
+                3,
+                9
+              ],
+              "amount": 490
+            }
+          ],
+          "umatan": [
+            {
+              "comb": [
+                10,
+                3
+              ],
+              "amount": 1540
+            }
+          ],
+          "sanrenpuku": [
+            {
+              "comb": [
+                3,
+                9,
+                10
+              ],
+              "amount": 1380
+            }
+          ],
+          "sanrentan": [
+            {
+              "comb": [
+                10,
+                3,
+                9
+              ],
+              "amount": 8350
+            }
+          ]
+        }
+      }
     },
     {
       "raceNo": 9,
       "name": "OMOTANはだの賞(C1)",
       "distance": 1500,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "重",
       "startTime": "19:05",
       "grade": "サラ系一般 C1",
       "meetingInfo": [
@@ -4742,7 +4840,7 @@ window.RACE_DATA = {
           "jockey": "野畑凌",
           "trainer": "山崎裕也",
           "horseWeight": null,
-          "odds": 4.8,
+          "odds": 3.6,
           "recent": [
             {
               "fin": 2,
@@ -4780,7 +4878,7 @@ window.RACE_DATA = {
           "jockey": "加藤雄真",
           "trainer": "河津裕昭",
           "horseWeight": null,
-          "odds": 234.3,
+          "odds": 115.8,
           "recent": [
             {
               "fin": 3,
@@ -4844,7 +4942,7 @@ window.RACE_DATA = {
           "jockey": "古岡勇樹",
           "trainer": "山田質",
           "horseWeight": null,
-          "odds": 233.4,
+          "odds": 69.8,
           "recent": [
             {
               "fin": 11,
@@ -4910,7 +5008,7 @@ window.RACE_DATA = {
           "jockey": "櫻井光輔",
           "trainer": "田辺陽一",
           "horseWeight": null,
-          "odds": 26.7,
+          "odds": 19.1,
           "recent": [
             {
               "fin": 4,
@@ -4974,7 +5072,7 @@ window.RACE_DATA = {
           "jockey": "矢野貴之",
           "trainer": "加藤誠一",
           "horseWeight": null,
-          "odds": 2.2,
+          "odds": 3.7,
           "recent": [
             {
               "fin": 1,
@@ -5000,7 +5098,7 @@ window.RACE_DATA = {
           "jockey": "和田譲治",
           "trainer": "佐々木仁",
           "horseWeight": null,
-          "odds": 19.6,
+          "odds": 11.7,
           "recent": [
             {
               "fin": 2,
@@ -5026,7 +5124,7 @@ window.RACE_DATA = {
           "jockey": "新原周馬",
           "trainer": "長友豊",
           "horseWeight": null,
-          "odds": 9.2,
+          "odds": 6.7,
           "recent": [
             {
               "fin": 5,
@@ -5092,7 +5190,7 @@ window.RACE_DATA = {
           "jockey": "田中涼",
           "trainer": "鈴木義久",
           "horseWeight": null,
-          "odds": 11.2,
+          "odds": 54.9,
           "recent": [
             {
               "fin": 3,
@@ -5154,7 +5252,7 @@ window.RACE_DATA = {
           "jockey": "岡村裕基",
           "trainer": "安池成実",
           "horseWeight": null,
-          "odds": 71.2,
+          "odds": 42.1,
           "recent": [
             {
               "fin": 6,
@@ -5218,7 +5316,7 @@ window.RACE_DATA = {
           "jockey": "阿部龍",
           "trainer": "山崎尋美",
           "horseWeight": null,
-          "odds": 34.7,
+          "odds": 23.5,
           "recent": [
             {
               "fin": 5,
@@ -5284,7 +5382,7 @@ window.RACE_DATA = {
           "jockey": "岡村健司",
           "trainer": "平田正一",
           "horseWeight": null,
-          "odds": 99.9,
+          "odds": 125.4,
           "recent": [
             {
               "fin": 13,
@@ -5334,7 +5432,7 @@ window.RACE_DATA = {
           "jockey": "佐野遥久",
           "trainer": "鈴木義久",
           "horseWeight": null,
-          "odds": 21.1,
+          "odds": 48.8,
           "recent": [
             {
               "fin": 8,
@@ -5390,7 +5488,7 @@ window.RACE_DATA = {
           "jockey": "御神本訓",
           "trainer": "茂木浩幸",
           "horseWeight": null,
-          "odds": 6.8,
+          "odds": 5.2,
           "recent": [
             {
               "fin": 6,
@@ -5452,7 +5550,7 @@ window.RACE_DATA = {
           "jockey": "笹川翼",
           "trainer": "林隆之",
           "horseWeight": null,
-          "odds": 18.8,
+          "odds": 10.5,
           "recent": [
             {
               "fin": 2,
@@ -5501,7 +5599,8 @@ window.RACE_DATA = {
           "style": "差"
         }
       ],
-      "raceId": "202645121509"
+      "raceId": "202645121509",
+      "oddsUpdatedAt": "18:40"
     },
     {
       "raceNo": 10,
@@ -7961,5 +8060,5 @@ window.RACE_DATA = {
       "raceId": "202645121512"
     }
   ],
-  "oddsUpdatedAt": "18:20"
+  "oddsUpdatedAt": "18:40"
 };
