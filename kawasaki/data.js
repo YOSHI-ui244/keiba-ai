@@ -1666,7 +1666,7 @@ window.RACE_DATA = {
       "name": "つるぎ賞(2歳)",
       "distance": 900,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "重",
       "startTime": "15:45",
       "grade": "サラ系２歳 2歳",
       "meetingInfo": [
@@ -1685,7 +1685,7 @@ window.RACE_DATA = {
           "jockey": "西優哉",
           "trainer": "吉橋淳一",
           "horseWeight": null,
-          "odds": 15.8,
+          "odds": 15.6,
           "recent": [
             {
               "fin": 3,
@@ -1725,7 +1725,7 @@ window.RACE_DATA = {
           "jockey": "古岡勇樹",
           "trainer": "田辺陽一",
           "horseWeight": null,
-          "odds": 8.5,
+          "odds": 12.5,
           "recent": []
         },
         {
@@ -1738,7 +1738,7 @@ window.RACE_DATA = {
           "jockey": "野畑凌",
           "trainer": "高月賢一",
           "horseWeight": null,
-          "odds": 2.7,
+          "odds": 2.2,
           "recent": [
             {
               "fin": 4,
@@ -1760,7 +1760,7 @@ window.RACE_DATA = {
           "jockey": "町田直希",
           "trainer": "平田正一",
           "horseWeight": null,
-          "odds": 3.2,
+          "odds": 3.6,
           "recent": []
         },
         {
@@ -1773,7 +1773,7 @@ window.RACE_DATA = {
           "jockey": "所蛍",
           "trainer": "久保勇",
           "horseWeight": null,
-          "odds": 63.3,
+          "odds": 17.0,
           "recent": []
         },
         {
@@ -1786,7 +1786,7 @@ window.RACE_DATA = {
           "jockey": "望月洵輝",
           "trainer": "山田質",
           "horseWeight": null,
-          "odds": 3.0,
+          "odds": 3.8,
           "recent": []
         },
         {
@@ -1799,11 +1799,12 @@ window.RACE_DATA = {
           "jockey": "新原周馬",
           "trainer": "田辺陽一",
           "horseWeight": null,
-          "odds": 27.9,
+          "odds": 13.5,
           "recent": []
         }
       ],
-      "raceId": "202645121603"
+      "raceId": "202645121603",
+      "oddsUpdatedAt": "15:20"
     },
     {
       "raceNo": 4,
@@ -8070,5 +8071,5 @@ window.RACE_DATA = {
       "raceId": "202645121612"
     }
   ],
-  "oddsUpdatedAt": "15:10"
+  "oddsUpdatedAt": "15:20"
 };
