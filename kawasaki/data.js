@@ -8042,7 +8042,22 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202645121611",
-      "oddsUpdatedAt": "20:00"
+      "oddsUpdatedAt": "20:00",
+      "result": {
+        "order": [
+          5
+        ],
+        "payouts": {
+          "tansho": [
+            {
+              "comb": [
+                5
+              ],
+              "amount": 150
+            }
+          ]
+        }
+      }
     },
     {
       "raceNo": 12,
@@ -8964,5 +8979,5 @@ window.RACE_DATA = {
       "raceId": "202645121612"
     }
   ],
-  "oddsUpdatedAt": "20:00"
+  "oddsUpdatedAt": "20:20"
 };
