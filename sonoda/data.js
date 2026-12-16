@@ -981,7 +981,7 @@ window.RACE_DATA = {
           "jockey": "田野豊三",
           "trainer": "石橋満",
           "horseWeight": null,
-          "odds": 6.6,
+          "odds": 8.5,
           "recent": [
             {
               "fin": 8,
@@ -1013,7 +1013,7 @@ window.RACE_DATA = {
           "jockey": "南部楓馬",
           "trainer": "松平幸秀",
           "horseWeight": null,
-          "odds": 141.6,
+          "odds": 90.6,
           "recent": [
             {
               "fin": 9,
@@ -1065,7 +1065,7 @@ window.RACE_DATA = {
           "jockey": "大山真吾",
           "trainer": "大塚信次",
           "horseWeight": null,
-          "odds": 8.8,
+          "odds": 14.4,
           "recent": [
             {
               "fin": 2,
@@ -1129,7 +1129,7 @@ window.RACE_DATA = {
           "jockey": "廣瀬航",
           "trainer": "飯田良弘",
           "horseWeight": null,
-          "odds": 3.3,
+          "odds": 3.7,
           "recent": [
             {
               "fin": 11,
@@ -1191,7 +1191,7 @@ window.RACE_DATA = {
           "jockey": "高橋洸佑",
           "trainer": "保利良平",
           "horseWeight": null,
-          "odds": 8.8,
+          "odds": 9.1,
           "recent": [
             {
               "fin": 3,
@@ -1307,7 +1307,7 @@ window.RACE_DATA = {
           "jockey": "吉村智洋",
           "trainer": "坂本和也",
           "horseWeight": null,
-          "odds": 4.8,
+          "odds": 3.0,
           "recent": [
             {
               "fin": 6,
@@ -1369,7 +1369,7 @@ window.RACE_DATA = {
           "jockey": "下原理",
           "trainer": "長倉功",
           "horseWeight": null,
-          "odds": 9.2,
+          "odds": 10.7,
           "recent": [
             {
               "fin": 6,
@@ -1427,7 +1427,7 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202650121603",
-      "oddsUpdatedAt": "11:20"
+      "oddsUpdatedAt": "11:30"
     },
     {
       "raceNo": 4,
@@ -7110,5 +7110,5 @@ window.RACE_DATA = {
       "raceId": "202650121612"
     }
   ],
-  "oddsUpdatedAt": "11:20"
+  "oddsUpdatedAt": "11:30"
 };
