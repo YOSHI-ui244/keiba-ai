@@ -5242,7 +5242,7 @@ window.RACE_DATA = {
           "jockey": "明星晴大",
           "trainer": "伊藤強一",
           "horseWeight": null,
-          "odds": null,
+          "odds": 63.8,
           "recent": [
             {
               "fin": 7,
@@ -5308,7 +5308,7 @@ window.RACE_DATA = {
           "jockey": "筒井勇介",
           "trainer": "畑端省吾",
           "horseWeight": null,
-          "odds": null,
+          "odds": 3.3,
           "recent": [
             {
               "fin": 8,
@@ -5370,7 +5370,7 @@ window.RACE_DATA = {
           "jockey": "今井貴大",
           "trainer": "宮徹",
           "horseWeight": null,
-          "odds": null,
+          "odds": 14.2,
           "recent": [
             {
               "fin": 7,
@@ -5432,7 +5432,7 @@ window.RACE_DATA = {
           "jockey": "渡辺竜也",
           "trainer": "森秀行",
           "horseWeight": null,
-          "odds": null,
+          "odds": 2.5,
           "recent": [
             {
               "fin": 6,
@@ -5494,7 +5494,7 @@ window.RACE_DATA = {
           "jockey": "加藤聡一",
           "trainer": "高橋康之",
           "horseWeight": null,
-          "odds": null,
+          "odds": 5.2,
           "recent": [
             {
               "fin": 10,
@@ -5556,7 +5556,7 @@ window.RACE_DATA = {
           "jockey": "長岡禎仁",
           "trainer": "宮徹",
           "horseWeight": null,
-          "odds": null,
+          "odds": 8.3,
           "recent": [
             {
               "fin": 13,
@@ -5618,7 +5618,7 @@ window.RACE_DATA = {
           "jockey": "丸野勝虎",
           "trainer": "加藤幸保",
           "horseWeight": null,
-          "odds": null,
+          "odds": 40.9,
           "recent": [
             {
               "fin": 6,
@@ -5684,7 +5684,7 @@ window.RACE_DATA = {
           "jockey": "塚本征吾",
           "trainer": "水野貴広",
           "horseWeight": null,
-          "odds": null,
+          "odds": 7.3,
           "recent": [
             {
               "fin": 1,
@@ -5725,7 +5725,8 @@ window.RACE_DATA = {
           ]
         }
       ],
-      "raceId": "202647121610"
+      "raceId": "202647121610",
+      "oddsUpdatedAt": "15:10"
     },
     {
       "raceNo": 11,
@@ -6331,5 +6332,5 @@ window.RACE_DATA = {
       "raceId": "202647121611"
     }
   ],
-  "oddsUpdatedAt": "15:00"
+  "oddsUpdatedAt": "15:10"
 };
