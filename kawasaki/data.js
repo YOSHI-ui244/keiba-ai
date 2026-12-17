@@ -4733,7 +4733,7 @@ window.RACE_DATA = {
       "name": "シャイニングドリーム賞(2歳)OP",
       "distance": 1600,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "不",
       "startTime": "18:55",
       "grade": "サラ系２歳 2歳",
       "meetingInfo": [
@@ -4752,7 +4752,7 @@ window.RACE_DATA = {
           "jockey": "本田正重",
           "trainer": "山崎裕也",
           "horseWeight": null,
-          "odds": 13.3,
+          "odds": 14.2,
           "recent": []
         },
         {
@@ -4765,7 +4765,7 @@ window.RACE_DATA = {
           "jockey": "岡村健司",
           "trainer": "高月賢一",
           "horseWeight": null,
-          "odds": 27.0,
+          "odds": 18.2,
           "recent": [
             {
               "fin": 3,
@@ -4787,7 +4787,7 @@ window.RACE_DATA = {
           "jockey": "木間塚龍",
           "trainer": "大津剛",
           "horseWeight": null,
-          "odds": 10.0,
+          "odds": 22.6,
           "recent": [
             {
               "fin": 4,
@@ -4815,7 +4815,7 @@ window.RACE_DATA = {
           "jockey": "佐野遥久",
           "trainer": "藤原智行",
           "horseWeight": null,
-          "odds": 3.7,
+          "odds": 7.8,
           "recent": []
         },
         {
@@ -4828,7 +4828,7 @@ window.RACE_DATA = {
           "jockey": "笹川翼",
           "trainer": "佐藤博紀",
           "horseWeight": null,
-          "odds": 10.2,
+          "odds": 12.5,
           "recent": []
         },
         {
@@ -4841,7 +4841,7 @@ window.RACE_DATA = {
           "jockey": "櫻井光輔",
           "trainer": "甲田悟史",
           "horseWeight": null,
-          "odds": 3.6,
+          "odds": 1.4,
           "recent": []
         },
         {
@@ -4854,11 +4854,12 @@ window.RACE_DATA = {
           "jockey": "野畑凌",
           "trainer": "今井輝和",
           "horseWeight": null,
-          "odds": 2.6,
+          "odds": 5.0,
           "recent": []
         }
       ],
-      "raceId": "202645121709"
+      "raceId": "202645121709",
+      "oddsUpdatedAt": "18:30"
     },
     {
       "raceNo": 10,
@@ -6936,5 +6937,5 @@ window.RACE_DATA = {
       "raceId": "202645121712"
     }
   ],
-  "oddsUpdatedAt": "18:20"
+  "oddsUpdatedAt": "18:30"
 };
