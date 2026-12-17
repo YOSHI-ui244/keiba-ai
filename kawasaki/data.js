@@ -5822,7 +5822,7 @@ window.RACE_DATA = {
       "name": "リゲル特別(B1B2)",
       "distance": 2000,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "不",
       "startTime": "20:10",
       "grade": "サラ系一般 B1B2",
       "meetingInfo": [
@@ -5841,7 +5841,7 @@ window.RACE_DATA = {
           "jockey": "岡村健司",
           "trainer": "嶋田幸晴",
           "horseWeight": null,
-          "odds": 32.3,
+          "odds": 21.8,
           "recent": [
             {
               "fin": 3,
@@ -5903,7 +5903,7 @@ window.RACE_DATA = {
           "jockey": "川島正太",
           "trainer": "稲益貴弘",
           "horseWeight": null,
-          "odds": 17.4,
+          "odds": 9.5,
           "recent": [
             {
               "fin": 12,
@@ -5969,7 +5969,7 @@ window.RACE_DATA = {
           "jockey": "矢野貴之",
           "trainer": "森泰斗",
           "horseWeight": null,
-          "odds": 4.6,
+          "odds": 3.3,
           "recent": [
             {
               "fin": 2,
@@ -6031,7 +6031,7 @@ window.RACE_DATA = {
           "jockey": "本田正重",
           "trainer": "水野貴史",
           "horseWeight": null,
-          "odds": 17.2,
+          "odds": 12.1,
           "recent": [
             {
               "fin": 9,
@@ -6093,7 +6093,7 @@ window.RACE_DATA = {
           "jockey": "見越彬央",
           "trainer": "小久保智",
           "horseWeight": null,
-          "odds": 6.3,
+          "odds": 4.2,
           "recent": [
             {
               "fin": 4,
@@ -6159,7 +6159,7 @@ window.RACE_DATA = {
           "jockey": "御神本訓",
           "trainer": "河津裕昭",
           "horseWeight": null,
-          "odds": 1.6,
+          "odds": 2.4,
           "recent": [
             {
               "fin": 16,
@@ -6225,7 +6225,7 @@ window.RACE_DATA = {
           "jockey": "新原周馬",
           "trainer": "山崎裕也",
           "horseWeight": null,
-          "odds": 23.6,
+          "odds": 36.4,
           "recent": [
             {
               "fin": 5,
@@ -6287,7 +6287,7 @@ window.RACE_DATA = {
           "jockey": "山中悠希",
           "trainer": "佐藤裕太",
           "horseWeight": null,
-          "odds": 16.9,
+          "odds": 36.4,
           "recent": [
             {
               "fin": 8,
@@ -6349,7 +6349,7 @@ window.RACE_DATA = {
           "jockey": "笠野雄大",
           "trainer": "山中尊徳",
           "horseWeight": null,
-          "odds": 116.7,
+          "odds": 61.8,
           "recent": [
             {
               "fin": 7,
@@ -6406,7 +6406,8 @@ window.RACE_DATA = {
           "style": "差"
         }
       ],
-      "raceId": "202645121711"
+      "raceId": "202645121711",
+      "oddsUpdatedAt": "19:50"
     },
     {
       "raceNo": 12,
@@ -7226,5 +7227,5 @@ window.RACE_DATA = {
       "raceId": "202645121712"
     }
   ],
-  "oddsUpdatedAt": "19:40"
+  "oddsUpdatedAt": "19:50"
 };
