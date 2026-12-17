@@ -169,7 +169,7 @@ window.RACE_DATA = {
       "name": "丙午S41還暦記念(2歳)",
       "distance": 1400,
       "surface": "ダ",
-      "condition": "重",
+      "condition": "不",
       "startTime": "11:25",
       "grade": "サラ系２歳 2歳",
       "meetingInfo": [
@@ -188,7 +188,7 @@ window.RACE_DATA = {
           "jockey": "加藤聡一",
           "trainer": "伊藤強一",
           "horseWeight": null,
-          "odds": null,
+          "odds": 41.6,
           "recent": []
         },
         {
@@ -201,7 +201,7 @@ window.RACE_DATA = {
           "jockey": "明星晴大",
           "trainer": "後藤佑耶",
           "horseWeight": null,
-          "odds": null,
+          "odds": 9.7,
           "recent": []
         },
         {
@@ -214,7 +214,7 @@ window.RACE_DATA = {
           "jockey": "森島貴之",
           "trainer": "伊藤強一",
           "horseWeight": null,
-          "odds": null,
+          "odds": 4.8,
           "recent": []
         },
         {
@@ -227,7 +227,7 @@ window.RACE_DATA = {
           "jockey": "藤原幹生",
           "trainer": "大橋敬永",
           "horseWeight": null,
-          "odds": null,
+          "odds": 38.5,
           "recent": []
         },
         {
@@ -240,7 +240,7 @@ window.RACE_DATA = {
           "jockey": "井口裕貴",
           "trainer": "笹野博司",
           "horseWeight": null,
-          "odds": null,
+          "odds": 74.3,
           "recent": [
             {
               "fin": 6,
@@ -260,7 +260,7 @@ window.RACE_DATA = {
           "jockey": "丸山真一",
           "trainer": "伊藤勝好",
           "horseWeight": null,
-          "odds": null,
+          "odds": 8.9,
           "recent": [
             {
               "fin": 10,
@@ -300,7 +300,7 @@ window.RACE_DATA = {
           "jockey": "塚本征吾",
           "trainer": "藤田正治",
           "horseWeight": null,
-          "odds": null,
+          "odds": 4.3,
           "recent": []
         },
         {
@@ -313,7 +313,7 @@ window.RACE_DATA = {
           "jockey": "東川慎",
           "trainer": "後藤正義",
           "horseWeight": null,
-          "odds": null,
+          "odds": 2.1,
           "recent": [
             {
               "fin": 9,
@@ -353,11 +353,12 @@ window.RACE_DATA = {
           "jockey": "向山牧",
           "trainer": "荒木道哉",
           "horseWeight": null,
-          "odds": null,
+          "odds": 15.5,
           "recent": []
         }
       ],
-      "raceId": "202647121702"
+      "raceId": "202647121702",
+      "oddsUpdatedAt": "11:00"
     },
     {
       "raceNo": 3,
@@ -4953,5 +4954,5 @@ window.RACE_DATA = {
       "raceId": "202647121711"
     }
   ],
-  "oddsUpdatedAt": "10:50"
+  "oddsUpdatedAt": "11:00"
 };

@@ -354,7 +354,7 @@ window.RACE_DATA = {
           "jockey": "渡瀬和幸",
           "trainer": "雑賀伸一",
           "horseWeight": null,
-          "odds": 8.4,
+          "odds": 12.1,
           "recent": [
             {
               "fin": 9,
@@ -416,7 +416,7 @@ window.RACE_DATA = {
           "jockey": "高橋洸佑",
           "trainer": "保利幸作",
           "horseWeight": null,
-          "odds": 81.5,
+          "odds": 85.6,
           "recent": [
             {
               "fin": 8,
@@ -482,7 +482,7 @@ window.RACE_DATA = {
           "jockey": "高畑皓一",
           "trainer": "三宅直之",
           "horseWeight": null,
-          "odds": 101.9,
+          "odds": 107.0,
           "recent": [
             {
               "fin": 8,
@@ -548,7 +548,7 @@ window.RACE_DATA = {
           "jockey": "山本咲希",
           "trainer": "田中学",
           "horseWeight": null,
-          "odds": 70.8,
+          "odds": 97.2,
           "recent": [
             {
               "fin": 13,
@@ -586,7 +586,7 @@ window.RACE_DATA = {
           "jockey": "土方颯太",
           "trainer": "高馬元紘",
           "horseWeight": null,
-          "odds": 38.8,
+          "odds": 29.7,
           "recent": [
             {
               "fin": 8,
@@ -648,7 +648,7 @@ window.RACE_DATA = {
           "jockey": "杉浦健太",
           "trainer": "石橋満",
           "horseWeight": null,
-          "odds": 3.8,
+          "odds": 5.3,
           "recent": [
             {
               "fin": 2,
@@ -780,7 +780,7 @@ window.RACE_DATA = {
           "jockey": "竹村達也",
           "trainer": "野田忍",
           "horseWeight": null,
-          "odds": 125.4,
+          "odds": 158.5,
           "recent": [
             {
               "fin": 9,
@@ -844,7 +844,7 @@ window.RACE_DATA = {
           "jockey": "井上幹太",
           "trainer": "諏訪貴正",
           "horseWeight": null,
-          "odds": 10.3,
+          "odds": 14.7,
           "recent": [
             {
               "fin": 9,
@@ -908,7 +908,7 @@ window.RACE_DATA = {
           "jockey": "南部楓馬",
           "trainer": "柏原誠路",
           "horseWeight": null,
-          "odds": 3.5,
+          "odds": 2.3,
           "recent": [
             {
               "fin": 6,
@@ -966,7 +966,7 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202650121702",
-      "oddsUpdatedAt": "10:50"
+      "oddsUpdatedAt": "11:00"
     },
     {
       "raceNo": 3,
@@ -7768,5 +7768,5 @@ window.RACE_DATA = {
       "raceId": "202650121712"
     }
   ],
-  "oddsUpdatedAt": "10:50"
+  "oddsUpdatedAt": "11:00"
 };
