@@ -14,7 +14,7 @@ window.RACE_DATA = {
       "name": "スパーキングデビュー新馬(2歳)",
       "distance": 900,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "不",
       "startTime": "14:45",
       "grade": "サラ系２歳 2歳",
       "meetingInfo": [
@@ -33,7 +33,7 @@ window.RACE_DATA = {
           "jockey": "伊藤裕人",
           "trainer": "甲田悟史",
           "horseWeight": null,
-          "odds": 9.5,
+          "odds": 9.0,
           "recent": []
         },
         {
@@ -46,7 +46,7 @@ window.RACE_DATA = {
           "jockey": "西啓太",
           "trainer": "長友豊",
           "horseWeight": null,
-          "odds": 10.9,
+          "odds": 6.6,
           "recent": []
         },
         {
@@ -59,7 +59,7 @@ window.RACE_DATA = {
           "jockey": "櫻井光輔",
           "trainer": "茂木浩幸",
           "horseWeight": null,
-          "odds": 6.8,
+          "odds": 5.6,
           "recent": []
         },
         {
@@ -85,7 +85,7 @@ window.RACE_DATA = {
           "jockey": "神尾香澄",
           "trainer": "山田質",
           "horseWeight": null,
-          "odds": 10.9,
+          "odds": 19.8,
           "recent": []
         },
         {
@@ -98,7 +98,7 @@ window.RACE_DATA = {
           "jockey": "佐野遥久",
           "trainer": "佐々木仁",
           "horseWeight": null,
-          "odds": 5.5,
+          "odds": 19.3,
           "recent": []
         },
         {
@@ -111,7 +111,7 @@ window.RACE_DATA = {
           "jockey": "古岡勇樹",
           "trainer": "田島寿一",
           "horseWeight": null,
-          "odds": 5.6,
+          "odds": 6.1,
           "recent": []
         },
         {
@@ -124,7 +124,7 @@ window.RACE_DATA = {
           "jockey": "増田充宏",
           "trainer": "佐々木仁",
           "horseWeight": null,
-          "odds": 16.8,
+          "odds": 4.0,
           "recent": []
         },
         {
@@ -137,7 +137,7 @@ window.RACE_DATA = {
           "jockey": "町田直希",
           "trainer": "内田勝義",
           "horseWeight": null,
-          "odds": 7.9,
+          "odds": 4.0,
           "recent": []
         },
         {
@@ -150,11 +150,12 @@ window.RACE_DATA = {
           "jockey": "中越琉世",
           "trainer": "古澤悟",
           "horseWeight": null,
-          "odds": 7.7,
+          "odds": 20.6,
           "recent": []
         }
       ],
-      "raceId": "202645121801"
+      "raceId": "202645121801",
+      "oddsUpdatedAt": "14:20"
     },
     {
       "raceNo": 2,
@@ -6045,5 +6046,6 @@ window.RACE_DATA = {
       ],
       "raceId": "202645121812"
     }
-  ]
+  ],
+  "oddsUpdatedAt": "14:20"
 };
