@@ -6520,7 +6520,7 @@ window.RACE_DATA = {
       "name": "48th ホワイトクリスマス賞(C1C2)",
       "distance": 1600,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "重",
       "startTime": "20:50",
       "grade": "サラ系一般 C1C2",
       "meetingInfo": [
@@ -6539,7 +6539,7 @@ window.RACE_DATA = {
           "jockey": "新原周馬",
           "trainer": "久保秀男",
           "horseWeight": null,
-          "odds": 64.3,
+          "odds": 40.5,
           "recent": [
             {
               "fin": 4,
@@ -6605,7 +6605,7 @@ window.RACE_DATA = {
           "jockey": "野畑凌",
           "trainer": "佐藤博紀",
           "horseWeight": null,
-          "odds": 27.7,
+          "odds": 9.2,
           "recent": [
             {
               "fin": 14,
@@ -6661,7 +6661,7 @@ window.RACE_DATA = {
           "jockey": "小野楓馬",
           "trainer": "長谷川忍",
           "horseWeight": null,
-          "odds": 132.6,
+          "odds": 38.0,
           "recent": [
             {
               "fin": 8,
@@ -6723,7 +6723,7 @@ window.RACE_DATA = {
           "jockey": "達城龍次",
           "trainer": "小野寺晋",
           "horseWeight": null,
-          "odds": 18.8,
+          "odds": 12.7,
           "recent": [
             {
               "fin": 3,
@@ -6789,7 +6789,7 @@ window.RACE_DATA = {
           "jockey": "杉山海波",
           "trainer": "矢内博",
           "horseWeight": null,
-          "odds": 106.1,
+          "odds": 67.5,
           "recent": [
             {
               "fin": 4,
@@ -6855,7 +6855,7 @@ window.RACE_DATA = {
           "jockey": "岡村健司",
           "trainer": "田中正人",
           "horseWeight": null,
-          "odds": 6.7,
+          "odds": 10.1,
           "recent": [
             {
               "fin": 4,
@@ -6921,7 +6921,7 @@ window.RACE_DATA = {
           "jockey": "藤本現暉",
           "trainer": "今野忠成",
           "horseWeight": null,
-          "odds": 2.0,
+          "odds": 7.4,
           "recent": [
             {
               "fin": 1,
@@ -6985,7 +6985,7 @@ window.RACE_DATA = {
           "jockey": "櫻井光輔",
           "trainer": "田辺陽一",
           "horseWeight": null,
-          "odds": 2.5,
+          "odds": 1.3,
           "recent": [
             {
               "fin": 6,
@@ -7011,7 +7011,7 @@ window.RACE_DATA = {
           "jockey": "小杉亮",
           "trainer": "山本学",
           "horseWeight": null,
-          "odds": 17.6,
+          "odds": 39.9,
           "recent": [
             {
               "fin": 8,
@@ -7075,7 +7075,7 @@ window.RACE_DATA = {
           "jockey": "佐野遥久",
           "trainer": "古澤悟",
           "horseWeight": null,
-          "odds": 106.0,
+          "odds": 60.4,
           "recent": [
             {
               "fin": 3,
@@ -7132,8 +7132,9 @@ window.RACE_DATA = {
           "style": "差"
         }
       ],
-      "raceId": "202645121812"
+      "raceId": "202645121812",
+      "oddsUpdatedAt": "20:30"
     }
   ],
-  "oddsUpdatedAt": "20:20"
+  "oddsUpdatedAt": "20:30"
 };
