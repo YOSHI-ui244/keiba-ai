@@ -948,7 +948,7 @@ window.RACE_DATA = {
       "name": "ティング賞(3歳)",
       "distance": 1400,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "重",
       "startTime": "16:45",
       "grade": "サラ系３歳 3歳",
       "meetingInfo": [
@@ -967,7 +967,7 @@ window.RACE_DATA = {
           "jockey": "新原周馬",
           "trainer": "林隆之",
           "horseWeight": null,
-          "odds": 32.5,
+          "odds": 10.7,
           "recent": []
         },
         {
@@ -980,7 +980,7 @@ window.RACE_DATA = {
           "jockey": "伊藤裕人",
           "trainer": "平田正一",
           "horseWeight": null,
-          "odds": 25.4,
+          "odds": 14.6,
           "recent": [
             {
               "fin": 5,
@@ -1034,7 +1034,7 @@ window.RACE_DATA = {
           "jockey": "本田正重",
           "trainer": "山崎誠士",
           "horseWeight": null,
-          "odds": 22.8,
+          "odds": 4.4,
           "recent": [
             {
               "fin": 2,
@@ -1100,7 +1100,7 @@ window.RACE_DATA = {
           "jockey": "笹川翼",
           "trainer": "茂木浩幸",
           "horseWeight": null,
-          "odds": 3.3,
+          "odds": 6.1,
           "recent": []
         },
         {
@@ -1113,7 +1113,7 @@ window.RACE_DATA = {
           "jockey": "野畑凌",
           "trainer": "田辺陽一",
           "horseWeight": null,
-          "odds": 1.3,
+          "odds": 1.7,
           "recent": [
             {
               "fin": 16,
@@ -1157,7 +1157,7 @@ window.RACE_DATA = {
           "jockey": "中越琉世",
           "trainer": "佐藤博紀",
           "horseWeight": null,
-          "odds": 42.5,
+          "odds": 46.8,
           "recent": [
             {
               "fin": 11,
@@ -1213,7 +1213,7 @@ window.RACE_DATA = {
           "jockey": "藤田凌",
           "trainer": "高橋宏征",
           "horseWeight": null,
-          "odds": 93.4,
+          "odds": 46.8,
           "recent": [
             {
               "fin": 7,
@@ -1259,7 +1259,7 @@ window.RACE_DATA = {
           "jockey": "加藤雄真",
           "trainer": "佐々木仁",
           "horseWeight": null,
-          "odds": 85.2,
+          "odds": 15.0,
           "recent": [
             {
               "fin": 4,
@@ -1321,7 +1321,7 @@ window.RACE_DATA = {
           "jockey": "田中涼",
           "trainer": "鈴木義久",
           "horseWeight": null,
-          "odds": 167.3,
+          "odds": 86.9,
           "recent": [
             {
               "fin": 12,
@@ -1350,7 +1350,8 @@ window.RACE_DATA = {
           ]
         }
       ],
-      "raceId": "202645121805"
+      "raceId": "202645121805",
+      "oddsUpdatedAt": "16:20"
     },
     {
       "raceNo": 6,
@@ -6344,5 +6345,5 @@ window.RACE_DATA = {
       "raceId": "202645121812"
     }
   ],
-  "oddsUpdatedAt": "16:10"
+  "oddsUpdatedAt": "16:20"
 };
