@@ -202,7 +202,7 @@ window.RACE_DATA = {
       "name": "2歳ー2組",
       "distance": 1400,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "重",
       "startTime": "15:55",
       "grade": "サラ系２歳 2歳",
       "meetingInfo": [
@@ -221,7 +221,7 @@ window.RACE_DATA = {
           "jockey": "田中純",
           "trainer": "北村欣也",
           "horseWeight": null,
-          "odds": null,
+          "odds": 33.3,
           "recent": [
             {
               "fin": 3,
@@ -249,7 +249,7 @@ window.RACE_DATA = {
           "jockey": "長田進仁",
           "trainer": "川田孝好",
           "horseWeight": null,
-          "odds": null,
+          "odds": 28.8,
           "recent": [
             {
               "fin": 4,
@@ -271,7 +271,7 @@ window.RACE_DATA = {
           "jockey": "飛田愛斗",
           "trainer": "平山宏秀",
           "horseWeight": null,
-          "odds": null,
+          "odds": 13.6,
           "recent": []
         },
         {
@@ -284,7 +284,7 @@ window.RACE_DATA = {
           "jockey": "金山昇馬",
           "trainer": "川田孝好",
           "horseWeight": null,
-          "odds": null,
+          "odds": 24.2,
           "recent": []
         },
         {
@@ -297,7 +297,7 @@ window.RACE_DATA = {
           "jockey": "竹吉徹",
           "trainer": "北村欣也",
           "horseWeight": null,
-          "odds": null,
+          "odds": 115.5,
           "recent": [
             {
               "fin": 5,
@@ -347,7 +347,7 @@ window.RACE_DATA = {
           "jockey": "川島拓",
           "trainer": "平山宏秀",
           "horseWeight": null,
-          "odds": null,
+          "odds": 100.1,
           "recent": []
         },
         {
@@ -360,7 +360,7 @@ window.RACE_DATA = {
           "jockey": "石川慎将",
           "trainer": "真島正徳",
           "horseWeight": null,
-          "odds": null,
+          "odds": 23.8,
           "recent": [
             {
               "fin": 3,
@@ -394,7 +394,7 @@ window.RACE_DATA = {
           "jockey": "山口勲",
           "trainer": "池田忠好",
           "horseWeight": null,
-          "odds": null,
+          "odds": 32.6,
           "recent": [
             {
               "fin": 1,
@@ -413,7 +413,8 @@ window.RACE_DATA = {
           "style": "逃"
         }
       ],
-      "raceId": "202655121902"
+      "raceId": "202655121902",
+      "oddsUpdatedAt": "15:30"
     },
     {
       "raceNo": 3,
@@ -6351,5 +6352,5 @@ window.RACE_DATA = {
       "raceId": "202655121911"
     }
   ],
-  "oddsUpdatedAt": "15:10"
+  "oddsUpdatedAt": "15:30"
 };
