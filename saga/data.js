@@ -14,7 +14,7 @@ window.RACE_DATA = {
       "name": "天山を駆け抜けろ!感動のOGI(2歳)",
       "distance": 1300,
       "surface": "ダ",
-      "condition": "−",
+      "condition": "重",
       "startTime": "14:45",
       "grade": "サラ系２歳 2歳",
       "meetingInfo": [
@@ -33,7 +33,7 @@ window.RACE_DATA = {
           "jockey": "飛田愛斗",
           "trainer": "池田忠好",
           "horseWeight": null,
-          "odds": null,
+          "odds": 11.1,
           "recent": [
             {
               "fin": 2,
@@ -55,7 +55,7 @@ window.RACE_DATA = {
           "jockey": "石川慎将",
           "trainer": "手島勝利",
           "horseWeight": null,
-          "odds": null,
+          "odds": 5.9,
           "recent": [
             {
               "fin": 8,
@@ -93,7 +93,7 @@ window.RACE_DATA = {
           "jockey": "田中純",
           "trainer": "濱田一夫",
           "horseWeight": null,
-          "odds": null,
+          "odds": 9.7,
           "recent": [
             {
               "fin": 10,
@@ -125,7 +125,7 @@ window.RACE_DATA = {
           "jockey": "山下裕貴",
           "trainer": "九日俊光",
           "horseWeight": null,
-          "odds": null,
+          "odds": 84.5,
           "recent": [
             {
               "fin": 9,
@@ -159,7 +159,7 @@ window.RACE_DATA = {
           "jockey": "青海大樹",
           "trainer": "真島二也",
           "horseWeight": null,
-          "odds": null,
+          "odds": 1.3,
           "recent": []
         },
         {
@@ -172,7 +172,7 @@ window.RACE_DATA = {
           "jockey": "竹吉徹",
           "trainer": "北村欣也",
           "horseWeight": null,
-          "odds": null,
+          "odds": 15.9,
           "recent": [
             {
               "fin": 3,
@@ -200,7 +200,7 @@ window.RACE_DATA = {
           "jockey": "石川倭",
           "trainer": "真島元徳",
           "horseWeight": null,
-          "odds": null,
+          "odds": 109.9,
           "recent": []
         },
         {
@@ -213,7 +213,7 @@ window.RACE_DATA = {
           "jockey": "金山昇馬",
           "trainer": "池田忠好",
           "horseWeight": null,
-          "odds": null,
+          "odds": 49.9,
           "recent": []
         },
         {
@@ -226,7 +226,7 @@ window.RACE_DATA = {
           "jockey": "長谷川蓮",
           "trainer": "矢野久美",
           "horseWeight": null,
-          "odds": null,
+          "odds": 15.9,
           "recent": [
             {
               "fin": 4,
@@ -239,7 +239,8 @@ window.RACE_DATA = {
           "style": "差"
         }
       ],
-      "raceId": "202655122101"
+      "raceId": "202655122101",
+      "oddsUpdatedAt": "14:20"
     },
     {
       "raceNo": 2,
@@ -6609,5 +6610,6 @@ window.RACE_DATA = {
       ],
       "raceId": "202655122112"
     }
-  ]
+  ],
+  "oddsUpdatedAt": "14:20"
 };
