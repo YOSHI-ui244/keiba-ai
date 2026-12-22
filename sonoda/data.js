@@ -5538,7 +5538,7 @@ window.RACE_DATA = {
           "jockey": "山本咲希",
           "trainer": "森澤友貴",
           "horseWeight": null,
-          "odds": 37.2,
+          "odds": 42.6,
           "recent": [
             {
               "fin": 15,
@@ -5582,7 +5582,7 @@ window.RACE_DATA = {
           "jockey": "下原理",
           "trainer": "藤川純",
           "horseWeight": null,
-          "odds": 45.0,
+          "odds": 44.7,
           "recent": [
             {
               "fin": 16,
@@ -5676,7 +5676,7 @@ window.RACE_DATA = {
           "jockey": "小谷哲平",
           "trainer": "南弘樹",
           "horseWeight": null,
-          "odds": 90.1,
+          "odds": 119.5,
           "recent": [
             {
               "fin": 11,
@@ -5738,7 +5738,7 @@ window.RACE_DATA = {
           "jockey": "廣瀬航",
           "trainer": "高本友芳",
           "horseWeight": null,
-          "odds": 8.4,
+          "odds": 5.5,
           "recent": [
             {
               "fin": 2,
@@ -5800,7 +5800,7 @@ window.RACE_DATA = {
           "jockey": "小谷周平",
           "trainer": "南弘樹",
           "horseWeight": null,
-          "odds": 36.8,
+          "odds": 55.5,
           "recent": [
             {
               "fin": 3,
@@ -5866,7 +5866,7 @@ window.RACE_DATA = {
           "jockey": "塩津璃菜",
           "trainer": "長南和宏",
           "horseWeight": null,
-          "odds": 34.9,
+          "odds": 28.2,
           "recent": [
             {
               "fin": 2,
@@ -5932,7 +5932,7 @@ window.RACE_DATA = {
           "jockey": "吉村智洋",
           "trainer": "坂本和也",
           "horseWeight": null,
-          "odds": 4.1,
+          "odds": 5.3,
           "recent": [
             {
               "fin": 6,
@@ -5984,7 +5984,7 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202650122209",
-      "oddsUpdatedAt": "14:40"
+      "oddsUpdatedAt": "14:50"
     },
     {
       "raceNo": 10,
@@ -7599,5 +7599,5 @@ window.RACE_DATA = {
       "raceId": "202650122212"
     }
   ],
-  "oddsUpdatedAt": "14:40"
+  "oddsUpdatedAt": "14:50"
 };
