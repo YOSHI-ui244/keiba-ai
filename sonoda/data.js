@@ -4532,7 +4532,7 @@ window.RACE_DATA = {
           "jockey": "杉浦健太",
           "trainer": "雑賀伸一",
           "horseWeight": null,
-          "odds": 65.7,
+          "odds": 75.7,
           "recent": []
         },
         {
@@ -4545,7 +4545,7 @@ window.RACE_DATA = {
           "jockey": "佐々木世",
           "trainer": "三宅直之",
           "horseWeight": null,
-          "odds": 7.5,
+          "odds": 8.7,
           "recent": [
             {
               "fin": 10,
@@ -4573,7 +4573,7 @@ window.RACE_DATA = {
           "jockey": "井上幹太",
           "trainer": "田中学",
           "horseWeight": null,
-          "odds": 9.8,
+          "odds": 10.3,
           "recent": []
         },
         {
@@ -4586,7 +4586,7 @@ window.RACE_DATA = {
           "jockey": "山本咲希",
           "trainer": "橋本忠明",
           "horseWeight": null,
-          "odds": 11.2,
+          "odds": 8.5,
           "recent": []
         },
         {
@@ -4612,7 +4612,7 @@ window.RACE_DATA = {
           "jockey": "長尾翼玖",
           "trainer": "橋本忠明",
           "horseWeight": null,
-          "odds": 104.7,
+          "odds": 120.9,
           "recent": []
         },
         {
@@ -4625,7 +4625,7 @@ window.RACE_DATA = {
           "jockey": "小谷哲平",
           "trainer": "新井隆太",
           "horseWeight": null,
-          "odds": 7.1,
+          "odds": 6.1,
           "recent": [
             {
               "fin": 12,
@@ -4669,7 +4669,7 @@ window.RACE_DATA = {
           "jockey": "小牧太",
           "trainer": "木村健",
           "horseWeight": null,
-          "odds": 5.1,
+          "odds": 6.5,
           "recent": [
             {
               "fin": 11,
@@ -4695,12 +4695,12 @@ window.RACE_DATA = {
           "jockey": "永井孝典",
           "trainer": "石橋満",
           "horseWeight": null,
-          "odds": 108.1,
+          "odds": 122.9,
           "recent": []
         }
       ],
       "raceId": "202650122207",
-      "oddsUpdatedAt": "13:40"
+      "oddsUpdatedAt": "13:50"
     },
     {
       "raceNo": 8,
@@ -7401,5 +7401,5 @@ window.RACE_DATA = {
       "raceId": "202650122212"
     }
   ],
-  "oddsUpdatedAt": "13:40"
+  "oddsUpdatedAt": "13:50"
 };
