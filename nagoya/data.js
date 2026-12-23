@@ -4564,7 +4564,105 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202648122307",
-      "oddsUpdatedAt": "17:50"
+      "oddsUpdatedAt": "17:50",
+      "result": {
+        "order": [
+          9,
+          5,
+          3
+        ],
+        "payouts": {
+          "tansho": [
+            {
+              "comb": [
+                9
+              ],
+              "amount": 940
+            }
+          ],
+          "fukusho": [
+            {
+              "comb": [
+                9
+              ],
+              "amount": 230
+            },
+            {
+              "comb": [
+                5
+              ],
+              "amount": 200
+            },
+            {
+              "comb": [
+                3
+              ],
+              "amount": 180
+            }
+          ],
+          "umaren": [
+            {
+              "comb": [
+                5,
+                9
+              ],
+              "amount": 4620
+            }
+          ],
+          "wide": [
+            {
+              "comb": [
+                5,
+                9
+              ],
+              "amount": 1200
+            },
+            {
+              "comb": [
+                3,
+                9
+              ],
+              "amount": 800
+            },
+            {
+              "comb": [
+                3,
+                5
+              ],
+              "amount": 1030
+            }
+          ],
+          "umatan": [
+            {
+              "comb": [
+                9,
+                5
+              ],
+              "amount": 7350
+            }
+          ],
+          "sanrenpuku": [
+            {
+              "comb": [
+                3,
+                5,
+                9
+              ],
+              "amount": 5890
+            }
+          ],
+          "sanrentan": [
+            {
+              "comb": [
+                9,
+                5,
+                3
+              ],
+              "amount": 36480
+            }
+          ]
+        }
+      }
     },
     {
       "raceNo": 8,
@@ -4590,7 +4688,7 @@ window.RACE_DATA = {
           "jockey": "渡辺竜也",
           "trainer": "原口次夫",
           "horseWeight": null,
-          "odds": null,
+          "odds": 25.1,
           "recent": [
             {
               "fin": 6,
@@ -4654,7 +4752,7 @@ window.RACE_DATA = {
           "jockey": "細川智史",
           "trainer": "服部功",
           "horseWeight": null,
-          "odds": null,
+          "odds": 17.5,
           "recent": [
             {
               "fin": 2,
@@ -4720,7 +4818,7 @@ window.RACE_DATA = {
           "jockey": "大畑慧悟",
           "trainer": "今津勝之",
           "horseWeight": null,
-          "odds": null,
+          "odds": 19.7,
           "recent": [
             {
               "fin": 4,
@@ -4844,7 +4942,7 @@ window.RACE_DATA = {
           "jockey": "加藤利征",
           "trainer": "錦見勇夫",
           "horseWeight": null,
-          "odds": null,
+          "odds": 41.8,
           "recent": [
             {
               "fin": 6,
@@ -4910,7 +5008,7 @@ window.RACE_DATA = {
           "jockey": "大畑雅章",
           "trainer": "横井将人",
           "horseWeight": null,
-          "odds": null,
+          "odds": 13.7,
           "recent": [
             {
               "fin": 1,
@@ -5042,7 +5140,7 @@ window.RACE_DATA = {
           "jockey": "小笠原羚",
           "trainer": "地辺幸一",
           "horseWeight": null,
-          "odds": null,
+          "odds": 37.6,
           "recent": [
             {
               "fin": 11,
@@ -5108,7 +5206,7 @@ window.RACE_DATA = {
           "jockey": "塚本征吾",
           "trainer": "櫻井今朝",
           "horseWeight": null,
-          "odds": null,
+          "odds": 21.5,
           "recent": [
             {
               "fin": 2,
@@ -5174,7 +5272,7 @@ window.RACE_DATA = {
           "jockey": "丸野勝虎",
           "trainer": "竹下直人",
           "horseWeight": null,
-          "odds": null,
+          "odds": 61.1,
           "recent": [
             {
               "fin": 11,
@@ -5229,7 +5327,8 @@ window.RACE_DATA = {
           "style": "先"
         }
       ],
-      "raceId": "202648122308"
+      "raceId": "202648122308",
+      "oddsUpdatedAt": "18:10"
     },
     {
       "raceNo": 9,
@@ -7538,5 +7637,5 @@ window.RACE_DATA = {
       "raceId": "202648122312"
     }
   ],
-  "oddsUpdatedAt": "17:50"
+  "oddsUpdatedAt": "18:10"
 };
