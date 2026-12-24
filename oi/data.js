@@ -1214,7 +1214,7 @@ window.RACE_DATA = {
           "jockey": "谷内貫太",
           "trainer": "嶋田幸晴",
           "horseWeight": null,
-          "odds": 11.3,
+          "odds": 23.0,
           "recent": []
         },
         {
@@ -1227,7 +1227,7 @@ window.RACE_DATA = {
           "jockey": "笹川翼",
           "trainer": "高野毅",
           "horseWeight": null,
-          "odds": 12.1,
+          "odds": 8.0,
           "recent": []
         },
         {
@@ -1240,7 +1240,7 @@ window.RACE_DATA = {
           "jockey": "矢野貴之",
           "trainer": "鈴木啓之",
           "horseWeight": null,
-          "odds": 3.2,
+          "odds": 2.0,
           "recent": []
         },
         {
@@ -1253,7 +1253,7 @@ window.RACE_DATA = {
           "jockey": "西優哉",
           "trainer": "澤佳宏",
           "horseWeight": null,
-          "odds": 21.6,
+          "odds": 32.0,
           "recent": []
         },
         {
@@ -1266,7 +1266,7 @@ window.RACE_DATA = {
           "jockey": "藤本現暉",
           "trainer": "高橋清顕",
           "horseWeight": null,
-          "odds": 18.0,
+          "odds": 31.4,
           "recent": []
         },
         {
@@ -1279,7 +1279,7 @@ window.RACE_DATA = {
           "jockey": "達城龍次",
           "trainer": "渡部則夫",
           "horseWeight": null,
-          "odds": 5.5,
+          "odds": 9.5,
           "recent": []
         },
         {
@@ -1292,7 +1292,7 @@ window.RACE_DATA = {
           "jockey": "藤田凌",
           "trainer": "立花伸",
           "horseWeight": null,
-          "odds": 2.9,
+          "odds": 4.0,
           "recent": []
         },
         {
@@ -1305,12 +1305,12 @@ window.RACE_DATA = {
           "jockey": "小野楓馬",
           "trainer": "荒山勝徳",
           "horseWeight": null,
-          "odds": 6.7,
+          "odds": 5.1,
           "recent": []
         }
       ],
       "raceId": "202644122403",
-      "oddsUpdatedAt": "15:40"
+      "oddsUpdatedAt": "15:50"
     },
     {
       "raceNo": 4,
@@ -5905,5 +5905,5 @@ window.RACE_DATA = {
       "raceId": "202644122411"
     }
   ],
-  "oddsUpdatedAt": "15:40"
+  "oddsUpdatedAt": "15:50"
 };
