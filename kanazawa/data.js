@@ -8502,7 +8502,7 @@ window.RACE_DATA = {
           "jockey": "中島龍也",
           "trainer": "藤田弘治",
           "horseWeight": null,
-          "odds": 5.6,
+          "odds": 5.7,
           "recent": [
             {
               "fin": 10,
@@ -8568,7 +8568,7 @@ window.RACE_DATA = {
           "jockey": "米倉知",
           "trainer": "堀場裕充",
           "horseWeight": null,
-          "odds": 14.5,
+          "odds": 24.9,
           "recent": [
             {
               "fin": 11,
@@ -8634,7 +8634,7 @@ window.RACE_DATA = {
           "jockey": "平瀬城久",
           "trainer": "加藤和義",
           "horseWeight": null,
-          "odds": 53.4,
+          "odds": 53.7,
           "recent": [
             {
               "fin": 2,
@@ -8700,7 +8700,7 @@ window.RACE_DATA = {
           "jockey": "浅野登生",
           "trainer": "藤田弘治",
           "horseWeight": null,
-          "odds": 14.5,
+          "odds": 23.1,
           "recent": [
             {
               "fin": 8,
@@ -8762,7 +8762,7 @@ window.RACE_DATA = {
           "jockey": "明星晴大",
           "trainer": "佐藤茂",
           "horseWeight": null,
-          "odds": 7.1,
+          "odds": 5.2,
           "recent": [
             {
               "fin": 7,
@@ -8894,7 +8894,7 @@ window.RACE_DATA = {
           "jockey": "青柳正義",
           "trainer": "井樋一也",
           "horseWeight": null,
-          "odds": 7.0,
+          "odds": 6.0,
           "recent": [
             {
               "fin": 4,
@@ -9022,7 +9022,7 @@ window.RACE_DATA = {
           "jockey": "田知弘久",
           "trainer": "中川雅之",
           "horseWeight": null,
-          "odds": 44.6,
+          "odds": 56.0,
           "recent": [
             {
               "fin": 1,
@@ -9088,7 +9088,7 @@ window.RACE_DATA = {
           "jockey": "魚住謙心",
           "trainer": "加藤和義",
           "horseWeight": null,
-          "odds": 30.7,
+          "odds": 39.9,
           "recent": [
             {
               "fin": 5,
@@ -9146,8 +9146,8 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202646122512",
-      "oddsUpdatedAt": "18:20"
+      "oddsUpdatedAt": "18:30"
     }
   ],
-  "oddsUpdatedAt": "18:20"
+  "oddsUpdatedAt": "18:30"
 };
