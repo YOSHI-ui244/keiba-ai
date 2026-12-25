@@ -2056,7 +2056,7 @@ window.RACE_DATA = {
           "jockey": "木之前葵",
           "trainer": "竹下太",
           "horseWeight": null,
-          "odds": 4.3,
+          "odds": 8.3,
           "recent": [
             {
               "fin": 13,
@@ -2138,7 +2138,7 @@ window.RACE_DATA = {
           "jockey": "望月洵輝",
           "trainer": "戸部尚実",
           "horseWeight": null,
-          "odds": 13.5,
+          "odds": 35.5,
           "recent": [
             {
               "fin": 6,
@@ -2202,7 +2202,7 @@ window.RACE_DATA = {
           "jockey": "近藤颯羽",
           "trainer": "今津勝之",
           "horseWeight": null,
-          "odds": 28.3,
+          "odds": 59.1,
           "recent": [
             {
               "fin": 5,
@@ -2266,7 +2266,7 @@ window.RACE_DATA = {
           "jockey": "尾崎章生",
           "trainer": "伊藤勝己",
           "horseWeight": null,
-          "odds": 37.0,
+          "odds": 115.9,
           "recent": [
             {
               "fin": 7,
@@ -2332,7 +2332,7 @@ window.RACE_DATA = {
           "jockey": "大畑雅章",
           "trainer": "錦見勇夫",
           "horseWeight": null,
-          "odds": 86.9,
+          "odds": 211.6,
           "recent": [
             {
               "fin": 4,
@@ -2398,7 +2398,7 @@ window.RACE_DATA = {
           "jockey": "細川智史",
           "trainer": "榎屋充",
           "horseWeight": null,
-          "odds": 11.0,
+          "odds": 14.8,
           "recent": [
             {
               "fin": 15,
@@ -2442,7 +2442,7 @@ window.RACE_DATA = {
           "jockey": "丹羽克輝",
           "trainer": "井手上慎",
           "horseWeight": null,
-          "odds": 19.4,
+          "odds": 59.7,
           "recent": [
             {
               "fin": 3,
@@ -2500,7 +2500,7 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202648122504",
-      "oddsUpdatedAt": "13:50"
+      "oddsUpdatedAt": "14:00"
     },
     {
       "raceNo": 5,
@@ -6598,5 +6598,5 @@ window.RACE_DATA = {
       "raceId": "202648122512"
     }
   ],
-  "oddsUpdatedAt": "13:50"
+  "oddsUpdatedAt": "14:00"
 };
