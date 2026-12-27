@@ -298,7 +298,7 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202646122702",
-      "oddsUpdatedAt": "12:50"
+      "oddsUpdatedAt": "13:00"
     },
     {
       "raceNo": 3,
@@ -4448,5 +4448,5 @@ window.RACE_DATA = {
       "raceId": "202646122710"
     }
   ],
-  "oddsUpdatedAt": "12:50"
+  "oddsUpdatedAt": "13:00"
 };
