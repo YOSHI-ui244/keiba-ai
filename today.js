@@ -1,1 +1,1 @@
-window.TODAY_VENUES = {"date": "20261226", "venues": {"mizusawa": "水沢", "kochi": "高知", "saga": "佐賀"}};
+window.TODAY_VENUES = {"date": "20261227", "venues": {"mizusawa": "水沢", "kanazawa": "金沢", "saga": "佐賀"}};
