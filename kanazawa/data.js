@@ -188,7 +188,8 @@ window.RACE_DATA = {
           "recent": []
         }
       ],
-      "raceId": "202646122701"
+      "raceId": "202646122701",
+      "oddsUpdatedAt": "12:10"
     },
     {
       "raceNo": 2,
@@ -4445,5 +4446,6 @@ window.RACE_DATA = {
       ],
       "raceId": "202646122710"
     }
-  ]
+  ],
+  "oddsUpdatedAt": "12:10"
 };
