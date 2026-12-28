@@ -1934,7 +1934,7 @@ window.RACE_DATA = {
           "jockey": "石川駿介",
           "trainer": "堀千亜樹",
           "horseWeight": null,
-          "odds": 30.9,
+          "odds": 57.5,
           "recent": []
         },
         {
@@ -1947,7 +1947,7 @@ window.RACE_DATA = {
           "jockey": "西啓太",
           "trainer": "荒井朋弘",
           "horseWeight": null,
-          "odds": 9.4,
+          "odds": 6.6,
           "recent": []
         },
         {
@@ -1960,7 +1960,7 @@ window.RACE_DATA = {
           "jockey": "高橋優",
           "trainer": "高岩孝敏",
           "horseWeight": null,
-          "odds": 22.2,
+          "odds": 28.4,
           "recent": []
         },
         {
@@ -1973,7 +1973,7 @@ window.RACE_DATA = {
           "jockey": "野畑凌",
           "trainer": "須田和伸",
           "horseWeight": null,
-          "odds": 18.4,
+          "odds": 27.3,
           "recent": [
             {
               "fin": 4,
@@ -1995,7 +1995,7 @@ window.RACE_DATA = {
           "jockey": "笹川翼",
           "trainer": "須田和伸",
           "horseWeight": null,
-          "odds": 11.9,
+          "odds": 9.9,
           "recent": []
         },
         {
@@ -2021,7 +2021,7 @@ window.RACE_DATA = {
           "jockey": "達城龍次",
           "trainer": "鈴木啓之",
           "horseWeight": null,
-          "odds": 8.7,
+          "odds": 10.5,
           "recent": []
         },
         {
@@ -2034,7 +2034,7 @@ window.RACE_DATA = {
           "jockey": "藤田凌",
           "trainer": "上杉昌宏",
           "horseWeight": null,
-          "odds": 17.9,
+          "odds": 27.9,
           "recent": []
         },
         {
@@ -2047,12 +2047,12 @@ window.RACE_DATA = {
           "jockey": "阿部龍",
           "trainer": "米田英世",
           "horseWeight": null,
-          "odds": 37.7,
+          "odds": 61.3,
           "recent": []
         }
       ],
       "raceId": "202644122803",
-      "oddsUpdatedAt": "16:20"
+      "oddsUpdatedAt": "16:30"
     },
     {
       "raceNo": 4,
@@ -6417,5 +6417,5 @@ window.RACE_DATA = {
       "raceId": "202644122810"
     }
   ],
-  "oddsUpdatedAt": "16:20"
+  "oddsUpdatedAt": "16:30"
 };
