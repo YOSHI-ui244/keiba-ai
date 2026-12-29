@@ -278,7 +278,116 @@ window.RACE_DATA = {
           "recent": []
         }
       ],
-      "raceId": "202644122901"
+      "raceId": "202644122901",
+      "result": {
+        "order": [
+          2,
+          6,
+          7,
+          1,
+          9,
+          5,
+          4,
+          8,
+          10,
+          12,
+          14,
+          11,
+          13,
+          3
+        ],
+        "payouts": {
+          "tansho": [
+            {
+              "comb": [
+                2
+              ],
+              "amount": 660
+            }
+          ],
+          "fukusho": [
+            {
+              "comb": [
+                2
+              ],
+              "amount": 180
+            },
+            {
+              "comb": [
+                6
+              ],
+              "amount": 250
+            },
+            {
+              "comb": [
+                7
+              ],
+              "amount": 750
+            }
+          ],
+          "umaren": [
+            {
+              "comb": [
+                2,
+                6
+              ],
+              "amount": 1910
+            }
+          ],
+          "wide": [
+            {
+              "comb": [
+                2,
+                6
+              ],
+              "amount": 800
+            },
+            {
+              "comb": [
+                2,
+                7
+              ],
+              "amount": 2210
+            },
+            {
+              "comb": [
+                6,
+                7
+              ],
+              "amount": 2910
+            }
+          ],
+          "umatan": [
+            {
+              "comb": [
+                2,
+                6
+              ],
+              "amount": 4270
+            }
+          ],
+          "sanrenpuku": [
+            {
+              "comb": [
+                2,
+                6,
+                7
+              ],
+              "amount": 15020
+            }
+          ],
+          "sanrentan": [
+            {
+              "comb": [
+                2,
+                6,
+                7
+              ],
+              "amount": 69110
+            }
+          ]
+        }
+      }
     },
     {
       "raceNo": 2,
@@ -512,7 +621,115 @@ window.RACE_DATA = {
           "recent": []
         }
       ],
-      "raceId": "202644122902"
+      "raceId": "202644122902",
+      "result": {
+        "order": [
+          2,
+          3,
+          6,
+          9,
+          5,
+          7,
+          1,
+          11,
+          12,
+          10,
+          4,
+          8,
+          13
+        ],
+        "payouts": {
+          "tansho": [
+            {
+              "comb": [
+                2
+              ],
+              "amount": 400
+            }
+          ],
+          "fukusho": [
+            {
+              "comb": [
+                2
+              ],
+              "amount": 170
+            },
+            {
+              "comb": [
+                3
+              ],
+              "amount": 300
+            },
+            {
+              "comb": [
+                6
+              ],
+              "amount": 410
+            }
+          ],
+          "umaren": [
+            {
+              "comb": [
+                2,
+                3
+              ],
+              "amount": 1580
+            }
+          ],
+          "wide": [
+            {
+              "comb": [
+                2,
+                3
+              ],
+              "amount": 730
+            },
+            {
+              "comb": [
+                2,
+                6
+              ],
+              "amount": 890
+            },
+            {
+              "comb": [
+                3,
+                6
+              ],
+              "amount": 1520
+            }
+          ],
+          "umatan": [
+            {
+              "comb": [
+                2,
+                3
+              ],
+              "amount": 3360
+            }
+          ],
+          "sanrenpuku": [
+            {
+              "comb": [
+                2,
+                3,
+                6
+              ],
+              "amount": 4600
+            }
+          ],
+          "sanrentan": [
+            {
+              "comb": [
+                2,
+                3,
+                6
+              ],
+              "amount": 19830
+            }
+          ]
+        }
+      }
     },
     {
       "raceNo": 3,
@@ -733,7 +950,113 @@ window.RACE_DATA = {
           "style": "差"
         }
       ],
-      "raceId": "202644122903"
+      "raceId": "202644122903",
+      "result": {
+        "order": [
+          11,
+          1,
+          6,
+          4,
+          9,
+          7,
+          10,
+          3,
+          8,
+          5,
+          2
+        ],
+        "payouts": {
+          "tansho": [
+            {
+              "comb": [
+                11
+              ],
+              "amount": 180
+            }
+          ],
+          "fukusho": [
+            {
+              "comb": [
+                11
+              ],
+              "amount": 110
+            },
+            {
+              "comb": [
+                1
+              ],
+              "amount": 190
+            },
+            {
+              "comb": [
+                6
+              ],
+              "amount": 120
+            }
+          ],
+          "umaren": [
+            {
+              "comb": [
+                1,
+                11
+              ],
+              "amount": 1520
+            }
+          ],
+          "wide": [
+            {
+              "comb": [
+                1,
+                11
+              ],
+              "amount": 470
+            },
+            {
+              "comb": [
+                6,
+                11
+              ],
+              "amount": 180
+            },
+            {
+              "comb": [
+                1,
+                6
+              ],
+              "amount": 520
+            }
+          ],
+          "umatan": [
+            {
+              "comb": [
+                11,
+                1
+              ],
+              "amount": 2140
+            }
+          ],
+          "sanrenpuku": [
+            {
+              "comb": [
+                1,
+                6,
+                11
+              ],
+              "amount": 1560
+            }
+          ],
+          "sanrentan": [
+            {
+              "comb": [
+                11,
+                1,
+                6
+              ],
+              "amount": 6920
+            }
+          ]
+        }
+      }
     },
     {
       "raceNo": 4,
@@ -1360,7 +1683,112 @@ window.RACE_DATA = {
           ]
         }
       ],
-      "raceId": "202644122904"
+      "raceId": "202644122904",
+      "result": {
+        "order": [
+          4,
+          3,
+          10,
+          6,
+          8,
+          5,
+          7,
+          1,
+          9,
+          2
+        ],
+        "payouts": {
+          "tansho": [
+            {
+              "comb": [
+                4
+              ],
+              "amount": 160
+            }
+          ],
+          "fukusho": [
+            {
+              "comb": [
+                4
+              ],
+              "amount": 100
+            },
+            {
+              "comb": [
+                3
+              ],
+              "amount": 130
+            },
+            {
+              "comb": [
+                10
+              ],
+              "amount": 270
+            }
+          ],
+          "umaren": [
+            {
+              "comb": [
+                3,
+                4
+              ],
+              "amount": 340
+            }
+          ],
+          "wide": [
+            {
+              "comb": [
+                3,
+                4
+              ],
+              "amount": 180
+            },
+            {
+              "comb": [
+                4,
+                10
+              ],
+              "amount": 450
+            },
+            {
+              "comb": [
+                3,
+                10
+              ],
+              "amount": 710
+            }
+          ],
+          "umatan": [
+            {
+              "comb": [
+                4,
+                3
+              ],
+              "amount": 440
+            }
+          ],
+          "sanrenpuku": [
+            {
+              "comb": [
+                3,
+                4,
+                10
+              ],
+              "amount": 1460
+            }
+          ],
+          "sanrentan": [
+            {
+              "comb": [
+                4,
+                3,
+                10
+              ],
+              "amount": 3110
+            }
+          ]
+        }
+      }
     },
     {
       "raceNo": 5,
@@ -2057,7 +2485,113 @@ window.RACE_DATA = {
           "style": "差"
         }
       ],
-      "raceId": "202644122905"
+      "raceId": "202644122905",
+      "result": {
+        "order": [
+          6,
+          10,
+          5,
+          1,
+          2,
+          4,
+          9,
+          11,
+          3,
+          8,
+          7
+        ],
+        "payouts": {
+          "tansho": [
+            {
+              "comb": [
+                6
+              ],
+              "amount": 240
+            }
+          ],
+          "fukusho": [
+            {
+              "comb": [
+                6
+              ],
+              "amount": 110
+            },
+            {
+              "comb": [
+                10
+              ],
+              "amount": 120
+            },
+            {
+              "comb": [
+                5
+              ],
+              "amount": 290
+            }
+          ],
+          "umaren": [
+            {
+              "comb": [
+                6,
+                10
+              ],
+              "amount": 290
+            }
+          ],
+          "wide": [
+            {
+              "comb": [
+                6,
+                10
+              ],
+              "amount": 160
+            },
+            {
+              "comb": [
+                5,
+                6
+              ],
+              "amount": 850
+            },
+            {
+              "comb": [
+                5,
+                10
+              ],
+              "amount": 950
+            }
+          ],
+          "umatan": [
+            {
+              "comb": [
+                6,
+                10
+              ],
+              "amount": 640
+            }
+          ],
+          "sanrenpuku": [
+            {
+              "comb": [
+                5,
+                6,
+                10
+              ],
+              "amount": 2550
+            }
+          ],
+          "sanrentan": [
+            {
+              "comb": [
+                6,
+                10,
+                5
+              ],
+              "amount": 9460
+            }
+          ]
+        }
+      }
     },
     {
       "raceNo": 6,
@@ -2860,7 +3394,116 @@ window.RACE_DATA = {
           ]
         }
       ],
-      "raceId": "202644122906"
+      "raceId": "202644122906",
+      "result": {
+        "order": [
+          11,
+          14,
+          13,
+          6,
+          4,
+          10,
+          3,
+          5,
+          9,
+          2,
+          1,
+          8,
+          7,
+          12
+        ],
+        "payouts": {
+          "tansho": [
+            {
+              "comb": [
+                11
+              ],
+              "amount": 170
+            }
+          ],
+          "fukusho": [
+            {
+              "comb": [
+                11
+              ],
+              "amount": 120
+            },
+            {
+              "comb": [
+                14
+              ],
+              "amount": 250
+            },
+            {
+              "comb": [
+                13
+              ],
+              "amount": 350
+            }
+          ],
+          "umaren": [
+            {
+              "comb": [
+                11,
+                14
+              ],
+              "amount": 890
+            }
+          ],
+          "wide": [
+            {
+              "comb": [
+                11,
+                14
+              ],
+              "amount": 410
+            },
+            {
+              "comb": [
+                11,
+                13
+              ],
+              "amount": 620
+            },
+            {
+              "comb": [
+                13,
+                14
+              ],
+              "amount": 1860
+            }
+          ],
+          "umatan": [
+            {
+              "comb": [
+                11,
+                14
+              ],
+              "amount": 1460
+            }
+          ],
+          "sanrenpuku": [
+            {
+              "comb": [
+                11,
+                13,
+                14
+              ],
+              "amount": 5050
+            }
+          ],
+          "sanrentan": [
+            {
+              "comb": [
+                11,
+                14,
+                13
+              ],
+              "amount": 13820
+            }
+          ]
+        }
+      }
     },
     {
       "raceNo": 7,
@@ -3851,7 +4494,118 @@ window.RACE_DATA = {
           ]
         }
       ],
-      "raceId": "202644122907"
+      "raceId": "202644122907",
+      "result": {
+        "order": [
+          3,
+          6,
+          5,
+          9,
+          1,
+          14,
+          12,
+          16,
+          11,
+          15,
+          13,
+          7,
+          10,
+          2,
+          4,
+          8
+        ],
+        "payouts": {
+          "tansho": [
+            {
+              "comb": [
+                3
+              ],
+              "amount": 180
+            }
+          ],
+          "fukusho": [
+            {
+              "comb": [
+                3
+              ],
+              "amount": 120
+            },
+            {
+              "comb": [
+                6
+              ],
+              "amount": 130
+            },
+            {
+              "comb": [
+                5
+              ],
+              "amount": 1590
+            }
+          ],
+          "umaren": [
+            {
+              "comb": [
+                3,
+                6
+              ],
+              "amount": 290
+            }
+          ],
+          "wide": [
+            {
+              "comb": [
+                3,
+                6
+              ],
+              "amount": 180
+            },
+            {
+              "comb": [
+                3,
+                5
+              ],
+              "amount": 4450
+            },
+            {
+              "comb": [
+                5,
+                6
+              ],
+              "amount": 5950
+            }
+          ],
+          "umatan": [
+            {
+              "comb": [
+                3,
+                6
+              ],
+              "amount": 520
+            }
+          ],
+          "sanrenpuku": [
+            {
+              "comb": [
+                3,
+                5,
+                6
+              ],
+              "amount": 13490
+            }
+          ],
+          "sanrentan": [
+            {
+              "comb": [
+                3,
+                6,
+                5
+              ],
+              "amount": 34180
+            }
+          ]
+        }
+      }
     },
     {
       "raceNo": 8,
@@ -4526,7 +5280,114 @@ window.RACE_DATA = {
           ]
         }
       ],
-      "raceId": "202644122908"
+      "raceId": "202644122908",
+      "result": {
+        "order": [
+          6,
+          8,
+          9,
+          12,
+          2,
+          11,
+          10,
+          3,
+          5,
+          1,
+          4,
+          7
+        ],
+        "payouts": {
+          "tansho": [
+            {
+              "comb": [
+                6
+              ],
+              "amount": 150
+            }
+          ],
+          "fukusho": [
+            {
+              "comb": [
+                6
+              ],
+              "amount": 110
+            },
+            {
+              "comb": [
+                8
+              ],
+              "amount": 960
+            },
+            {
+              "comb": [
+                9
+              ],
+              "amount": 180
+            }
+          ],
+          "umaren": [
+            {
+              "comb": [
+                6,
+                8
+              ],
+              "amount": 4510
+            }
+          ],
+          "wide": [
+            {
+              "comb": [
+                6,
+                8
+              ],
+              "amount": 1540
+            },
+            {
+              "comb": [
+                6,
+                9
+              ],
+              "amount": 230
+            },
+            {
+              "comb": [
+                8,
+                9
+              ],
+              "amount": 6660
+            }
+          ],
+          "umatan": [
+            {
+              "comb": [
+                6,
+                8
+              ],
+              "amount": 4930
+            }
+          ],
+          "sanrenpuku": [
+            {
+              "comb": [
+                6,
+                8,
+                9
+              ],
+              "amount": 8490
+            }
+          ],
+          "sanrentan": [
+            {
+              "comb": [
+                6,
+                8,
+                9
+              ],
+              "amount": 22870
+            }
+          ]
+        }
+      }
     },
     {
       "raceNo": 9,
@@ -5477,7 +6338,117 @@ window.RACE_DATA = {
           "style": "差"
         }
       ],
-      "raceId": "202644122909"
+      "raceId": "202644122909",
+      "result": {
+        "order": [
+          6,
+          7,
+          14,
+          5,
+          8,
+          3,
+          11,
+          1,
+          9,
+          13,
+          15,
+          12,
+          4,
+          10,
+          2
+        ],
+        "payouts": {
+          "tansho": [
+            {
+              "comb": [
+                6
+              ],
+              "amount": 2420
+            }
+          ],
+          "fukusho": [
+            {
+              "comb": [
+                6
+              ],
+              "amount": 590
+            },
+            {
+              "comb": [
+                7
+              ],
+              "amount": 440
+            },
+            {
+              "comb": [
+                14
+              ],
+              "amount": 270
+            }
+          ],
+          "umaren": [
+            {
+              "comb": [
+                6,
+                7
+              ],
+              "amount": 21490
+            }
+          ],
+          "wide": [
+            {
+              "comb": [
+                6,
+                7
+              ],
+              "amount": 4240
+            },
+            {
+              "comb": [
+                6,
+                14
+              ],
+              "amount": 1700
+            },
+            {
+              "comb": [
+                7,
+                14
+              ],
+              "amount": 1450
+            }
+          ],
+          "umatan": [
+            {
+              "comb": [
+                6,
+                7
+              ],
+              "amount": 49350
+            }
+          ],
+          "sanrenpuku": [
+            {
+              "comb": [
+                6,
+                7,
+                14
+              ],
+              "amount": 38390
+            }
+          ],
+          "sanrentan": [
+            {
+              "comb": [
+                6,
+                7,
+                14
+              ],
+              "amount": 459710
+            }
+          ]
+        }
+      }
     },
     {
       "raceNo": 10,
@@ -6492,7 +7463,118 @@ window.RACE_DATA = {
           "style": "追"
         }
       ],
-      "raceId": "202644122910"
+      "raceId": "202644122910",
+      "result": {
+        "order": [
+          13,
+          8,
+          14,
+          3,
+          7,
+          12,
+          11,
+          10,
+          6,
+          16,
+          15,
+          4,
+          5,
+          9,
+          1,
+          2
+        ],
+        "payouts": {
+          "tansho": [
+            {
+              "comb": [
+                13
+              ],
+              "amount": 810
+            }
+          ],
+          "fukusho": [
+            {
+              "comb": [
+                13
+              ],
+              "amount": 300
+            },
+            {
+              "comb": [
+                8
+              ],
+              "amount": 820
+            },
+            {
+              "comb": [
+                14
+              ],
+              "amount": 240
+            }
+          ],
+          "umaren": [
+            {
+              "comb": [
+                8,
+                13
+              ],
+              "amount": 27610
+            }
+          ],
+          "wide": [
+            {
+              "comb": [
+                8,
+                13
+              ],
+              "amount": 5330
+            },
+            {
+              "comb": [
+                13,
+                14
+              ],
+              "amount": 810
+            },
+            {
+              "comb": [
+                8,
+                14
+              ],
+              "amount": 3850
+            }
+          ],
+          "umatan": [
+            {
+              "comb": [
+                13,
+                8
+              ],
+              "amount": 38130
+            }
+          ],
+          "sanrenpuku": [
+            {
+              "comb": [
+                8,
+                13,
+                14
+              ],
+              "amount": 35770
+            }
+          ],
+          "sanrentan": [
+            {
+              "comb": [
+                13,
+                8,
+                14
+              ],
+              "amount": 274460
+            }
+          ]
+        }
+      }
     },
     {
       "raceNo": 11,
@@ -7373,7 +8455,118 @@ window.RACE_DATA = {
           ]
         }
       ],
-      "raceId": "202644122911"
+      "raceId": "202644122911",
+      "result": {
+        "order": [
+          6,
+          3,
+          14,
+          10,
+          13,
+          5,
+          2,
+          9,
+          4,
+          8,
+          7,
+          1,
+          16,
+          11,
+          15,
+          12
+        ],
+        "payouts": {
+          "tansho": [
+            {
+              "comb": [
+                6
+              ],
+              "amount": 530
+            }
+          ],
+          "fukusho": [
+            {
+              "comb": [
+                6
+              ],
+              "amount": 190
+            },
+            {
+              "comb": [
+                3
+              ],
+              "amount": 290
+            },
+            {
+              "comb": [
+                14
+              ],
+              "amount": 200
+            }
+          ],
+          "umaren": [
+            {
+              "comb": [
+                3,
+                6
+              ],
+              "amount": 1950
+            }
+          ],
+          "wide": [
+            {
+              "comb": [
+                3,
+                6
+              ],
+              "amount": 810
+            },
+            {
+              "comb": [
+                6,
+                14
+              ],
+              "amount": 790
+            },
+            {
+              "comb": [
+                3,
+                14
+              ],
+              "amount": 1460
+            }
+          ],
+          "umatan": [
+            {
+              "comb": [
+                6,
+                3
+              ],
+              "amount": 4550
+            }
+          ],
+          "sanrenpuku": [
+            {
+              "comb": [
+                3,
+                6,
+                14
+              ],
+              "amount": 7890
+            }
+          ],
+          "sanrentan": [
+            {
+              "comb": [
+                6,
+                3,
+                14
+              ],
+              "amount": 35970
+            }
+          ]
+        }
+      }
     },
     {
       "raceNo": 12,
@@ -8168,7 +9361,115 @@ window.RACE_DATA = {
           "style": "追"
         }
       ],
-      "raceId": "202644122912"
+      "raceId": "202644122912",
+      "result": {
+        "order": [
+          9,
+          11,
+          2,
+          3,
+          4,
+          6,
+          8,
+          1,
+          7,
+          12,
+          5,
+          10
+        ],
+        "payouts": {
+          "tansho": [
+            {
+              "comb": [
+                9
+              ],
+              "amount": 320
+            }
+          ],
+          "fukusho": [
+            {
+              "comb": [
+                9
+              ],
+              "amount": 140
+            },
+            {
+              "comb": [
+                11
+              ],
+              "amount": 220
+            },
+            {
+              "comb": [
+                2
+              ],
+              "amount": 200
+            }
+          ],
+          "umaren": [
+            {
+              "comb": [
+                9,
+                11
+              ],
+              "amount": 1310
+            }
+          ],
+          "wide": [
+            {
+              "comb": [
+                9,
+                11
+              ],
+              "amount": 460
+            },
+            {
+              "comb": [
+                2,
+                9
+              ],
+              "amount": 470
+            },
+            {
+              "comb": [
+                2,
+                11
+              ],
+              "amount": 910
+            }
+          ],
+          "umatan": [
+            {
+              "comb": [
+                9,
+                11
+              ],
+              "amount": 2320
+            }
+          ],
+          "sanrenpuku": [
+            {
+              "comb": [
+                2,
+                9,
+                11
+              ],
+              "amount": 3520
+            }
+          ],
+          "sanrentan": [
+            {
+              "comb": [
+                9,
+                11,
+                2
+              ],
+              "amount": 16140
+            }
+          ]
+        }
+      }
     }
-  ]
+  ],
+  "oddsUpdatedAt": "20:09"
 };
