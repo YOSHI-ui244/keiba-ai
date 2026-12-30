@@ -4703,7 +4703,7 @@ window.RACE_DATA = {
           "jockey": "本村直樹",
           "trainer": "高岩孝敏",
           "horseWeight": null,
-          "odds": 53.6,
+          "odds": 50.7,
           "recent": [
             {
               "fin": 6,
@@ -4833,7 +4833,7 @@ window.RACE_DATA = {
           "jockey": "西優哉",
           "trainer": "澤佳宏",
           "horseWeight": null,
-          "odds": 13.5,
+          "odds": 14.6,
           "recent": [
             {
               "fin": 10,
@@ -4957,7 +4957,7 @@ window.RACE_DATA = {
           "jockey": "笹川翼",
           "trainer": "的場直之",
           "horseWeight": null,
-          "odds": 1.8,
+          "odds": 1.7,
           "recent": [
             {
               "fin": 1,
@@ -5083,7 +5083,7 @@ window.RACE_DATA = {
           "jockey": "西啓太",
           "trainer": "荒井朋弘",
           "horseWeight": null,
-          "odds": 6.7,
+          "odds": 7.0,
           "recent": [
             {
               "fin": 4,
@@ -5145,7 +5145,7 @@ window.RACE_DATA = {
           "jockey": "野畑凌",
           "trainer": "上杉昌宏",
           "horseWeight": null,
-          "odds": 7.3,
+          "odds": 7.8,
           "recent": [
             {
               "fin": 3,
@@ -5211,7 +5211,7 @@ window.RACE_DATA = {
           "jockey": "鷹見陸",
           "trainer": "米田英世",
           "horseWeight": null,
-          "odds": 24.8,
+          "odds": 25.0,
           "recent": [
             {
               "fin": 5,
@@ -5275,7 +5275,7 @@ window.RACE_DATA = {
           "jockey": "東原悠善",
           "trainer": "庄子昭彦",
           "horseWeight": null,
-          "odds": 25.5,
+          "odds": 27.4,
           "recent": [
             {
               "fin": 13,
@@ -5329,7 +5329,7 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202644123008",
-      "oddsUpdatedAt": "14:58"
+      "oddsUpdatedAt": "15:00"
     },
     {
       "raceNo": 9,
@@ -8702,5 +8702,5 @@ window.RACE_DATA = {
       "raceId": "202644123012"
     }
   ],
-  "oddsUpdatedAt": "14:58"
+  "oddsUpdatedAt": "15:00"
 };
