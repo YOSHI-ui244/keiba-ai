@@ -602,7 +602,7 @@ window.RACE_DATA = {
           "jockey": "加藤聡一",
           "trainer": "伊藤強一",
           "horseWeight": null,
-          "odds": 11.5,
+          "odds": 6.1,
           "recent": [
             {
               "fin": 3,
@@ -668,7 +668,7 @@ window.RACE_DATA = {
           "jockey": "筒井勇介",
           "trainer": "後藤佑耶",
           "horseWeight": null,
-          "odds": 6.9,
+          "odds": 7.1,
           "recent": [
             {
               "fin": 13,
@@ -714,7 +714,7 @@ window.RACE_DATA = {
           "jockey": "丸野勝虎",
           "trainer": "藤田正治",
           "horseWeight": null,
-          "odds": 9.7,
+          "odds": 8.6,
           "recent": [
             {
               "fin": 1,
@@ -780,7 +780,7 @@ window.RACE_DATA = {
           "jockey": "丸山真一",
           "trainer": "伊藤勝好",
           "horseWeight": null,
-          "odds": 22.1,
+          "odds": 17.5,
           "recent": [
             {
               "fin": 5,
@@ -908,7 +908,7 @@ window.RACE_DATA = {
           "jockey": "森島貴之",
           "trainer": "加藤幸保",
           "horseWeight": null,
-          "odds": 27.5,
+          "odds": 74.2,
           "recent": [
             {
               "fin": 10,
@@ -972,7 +972,7 @@ window.RACE_DATA = {
           "jockey": "望月洵輝",
           "trainer": "藤田正治",
           "horseWeight": null,
-          "odds": 7.9,
+          "odds": 5.8,
           "recent": [
             {
               "fin": 9,
@@ -1038,7 +1038,7 @@ window.RACE_DATA = {
           "jockey": "塚本征吾",
           "trainer": "川西毅",
           "horseWeight": null,
-          "odds": 1.4,
+          "odds": 1.8,
           "recent": [
             {
               "fin": 3,
@@ -1096,7 +1096,7 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202647123003",
-      "oddsUpdatedAt": "11:10"
+      "oddsUpdatedAt": "11:18"
     },
     {
       "raceNo": 4,
@@ -4845,5 +4845,5 @@ window.RACE_DATA = {
       "raceId": "202647123011"
     }
   ],
-  "oddsUpdatedAt": "11:10"
+  "oddsUpdatedAt": "11:18"
 };
