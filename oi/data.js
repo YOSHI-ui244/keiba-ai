@@ -9118,8 +9118,106 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202644123012",
-      "oddsUpdatedAt": "17:40"
+      "oddsUpdatedAt": "17:40",
+      "result": {
+        "order": [
+          7,
+          14,
+          15
+        ],
+        "payouts": {
+          "tansho": [
+            {
+              "comb": [
+                7
+              ],
+              "amount": 430
+            }
+          ],
+          "fukusho": [
+            {
+              "comb": [
+                7
+              ],
+              "amount": 170
+            },
+            {
+              "comb": [
+                14
+              ],
+              "amount": 130
+            },
+            {
+              "comb": [
+                15
+              ],
+              "amount": 720
+            }
+          ],
+          "umaren": [
+            {
+              "comb": [
+                7,
+                14
+              ],
+              "amount": 370
+            }
+          ],
+          "wide": [
+            {
+              "comb": [
+                7,
+                14
+              ],
+              "amount": 260
+            },
+            {
+              "comb": [
+                7,
+                15
+              ],
+              "amount": 1780
+            },
+            {
+              "comb": [
+                14,
+                15
+              ],
+              "amount": 1140
+            }
+          ],
+          "umatan": [
+            {
+              "comb": [
+                7,
+                14
+              ],
+              "amount": 930
+            }
+          ],
+          "sanrenpuku": [
+            {
+              "comb": [
+                7,
+                14,
+                15
+              ],
+              "amount": 3290
+            }
+          ],
+          "sanrentan": [
+            {
+              "comb": [
+                7,
+                14,
+                15
+              ],
+              "amount": 15010
+            }
+          ]
+        }
+      }
     }
   ],
-  "oddsUpdatedAt": "17:40"
+  "oddsUpdatedAt": "18:00"
 };
