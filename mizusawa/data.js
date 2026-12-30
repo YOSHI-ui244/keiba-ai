@@ -2706,7 +2706,7 @@ window.RACE_DATA = {
           "jockey": "坂井瑛音",
           "trainer": "村上実",
           "horseWeight": null,
-          "odds": 29.8,
+          "odds": 29.9,
           "recent": [
             {
               "fin": 13,
@@ -3328,7 +3328,7 @@ window.RACE_DATA = {
           "jockey": "山本聡紀",
           "trainer": "伊藤和",
           "horseWeight": null,
-          "odds": 69.4,
+          "odds": 69.5,
           "recent": [
             {
               "fin": 11,
@@ -3436,7 +3436,7 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202636123005",
-      "oddsUpdatedAt": "12:48"
+      "oddsUpdatedAt": "12:50"
     },
     {
       "raceNo": 6,
@@ -8548,5 +8548,5 @@ window.RACE_DATA = {
       "raceId": "202636123012"
     }
   ],
-  "oddsUpdatedAt": "12:48"
+  "oddsUpdatedAt": "12:50"
 };
