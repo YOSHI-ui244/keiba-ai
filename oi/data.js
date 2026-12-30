@@ -8158,7 +8158,7 @@ window.RACE_DATA = {
           "jockey": "沖響主",
           "trainer": "山中尊徳",
           "horseWeight": null,
-          "odds": 96.4,
+          "odds": 97.6,
           "recent": [
             {
               "fin": 5,
@@ -8222,7 +8222,7 @@ window.RACE_DATA = {
           "jockey": "矢野貴之",
           "trainer": "久保杉隆",
           "horseWeight": null,
-          "odds": 6.9,
+          "odds": 7.3,
           "recent": [
             {
               "fin": 2,
@@ -8286,7 +8286,7 @@ window.RACE_DATA = {
           "jockey": "和田譲治",
           "trainer": "橋本和馬",
           "horseWeight": null,
-          "odds": 76.4,
+          "odds": 75.0,
           "recent": [
             {
               "fin": 5,
@@ -8350,7 +8350,7 @@ window.RACE_DATA = {
           "jockey": "西啓太",
           "trainer": "橋本和馬",
           "horseWeight": null,
-          "odds": 34.3,
+          "odds": 38.3,
           "recent": [
             {
               "fin": 14,
@@ -8412,7 +8412,7 @@ window.RACE_DATA = {
           "jockey": "藤本現暉",
           "trainer": "蛯名雄太",
           "horseWeight": null,
-          "odds": 32.1,
+          "odds": 36.2,
           "recent": [
             {
               "fin": 7,
@@ -8474,7 +8474,7 @@ window.RACE_DATA = {
           "jockey": "藤田凌",
           "trainer": "中道啓二",
           "horseWeight": null,
-          "odds": 43.5,
+          "odds": 52.3,
           "recent": [
             {
               "fin": 4,
@@ -8540,7 +8540,7 @@ window.RACE_DATA = {
           "jockey": "本田正重",
           "trainer": "藤田輝信",
           "horseWeight": null,
-          "odds": 6.8,
+          "odds": 6.6,
           "recent": [
             {
               "fin": 11,
@@ -8580,7 +8580,7 @@ window.RACE_DATA = {
           "jockey": "阿部龍",
           "trainer": "佐野謙二",
           "horseWeight": null,
-          "odds": 45.7,
+          "odds": 40.1,
           "recent": [
             {
               "fin": 5,
@@ -8636,7 +8636,7 @@ window.RACE_DATA = {
           "jockey": "鷹見陸",
           "trainer": "米田英世",
           "horseWeight": null,
-          "odds": 134.6,
+          "odds": 111.6,
           "recent": [
             {
               "fin": 6,
@@ -8700,7 +8700,7 @@ window.RACE_DATA = {
           "jockey": "吉井章",
           "trainer": "月岡健二",
           "horseWeight": null,
-          "odds": 4.9,
+          "odds": 5.3,
           "recent": [
             {
               "fin": 1,
@@ -8766,7 +8766,7 @@ window.RACE_DATA = {
           "jockey": "達城龍次",
           "trainer": "佐宗応和",
           "horseWeight": null,
-          "odds": 34.7,
+          "odds": 42.1,
           "recent": [
             {
               "fin": 12,
@@ -8828,7 +8828,7 @@ window.RACE_DATA = {
           "jockey": "笠野雄大",
           "trainer": "山中尊徳",
           "horseWeight": null,
-          "odds": 87.2,
+          "odds": 101.1,
           "recent": [
             {
               "fin": 4,
@@ -8874,7 +8874,7 @@ window.RACE_DATA = {
           "jockey": "落合玄太",
           "trainer": "松浦裕之",
           "horseWeight": null,
-          "odds": 23.3,
+          "odds": 27.5,
           "recent": [
             {
               "fin": 7,
@@ -8936,7 +8936,7 @@ window.RACE_DATA = {
           "jockey": "御神本訓",
           "trainer": "田中正人",
           "horseWeight": null,
-          "odds": 1.9,
+          "odds": 1.8,
           "recent": [
             {
               "fin": 9,
@@ -8998,7 +8998,7 @@ window.RACE_DATA = {
           "jockey": "澤田龍哉",
           "trainer": "山下貴之",
           "horseWeight": null,
-          "odds": 41.1,
+          "odds": 45.4,
           "recent": [
             {
               "fin": 7,
@@ -9060,7 +9060,7 @@ window.RACE_DATA = {
           "jockey": "江里口裕",
           "trainer": "遠藤茂",
           "horseWeight": null,
-          "odds": 91.9,
+          "odds": 124.9,
           "recent": [
             {
               "fin": 5,
@@ -9118,8 +9118,8 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202644123012",
-      "oddsUpdatedAt": "17:30"
+      "oddsUpdatedAt": "17:40"
     }
   ],
-  "oddsUpdatedAt": "17:30"
+  "oddsUpdatedAt": "17:40"
 };
