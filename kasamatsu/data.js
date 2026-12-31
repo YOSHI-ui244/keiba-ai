@@ -4240,7 +4240,7 @@ window.RACE_DATA = {
           "jockey": "松本一心",
           "trainer": "伊藤強一",
           "horseWeight": null,
-          "odds": 62.7,
+          "odds": 61.5,
           "recent": [
             {
               "fin": 9,
@@ -4306,7 +4306,7 @@ window.RACE_DATA = {
           "jockey": "明星晴大",
           "trainer": "森山広大",
           "horseWeight": null,
-          "odds": 22.3,
+          "odds": 20.2,
           "recent": [
             {
               "fin": 4,
@@ -4370,7 +4370,7 @@ window.RACE_DATA = {
           "jockey": "望月洵輝",
           "trainer": "藤田正治",
           "horseWeight": null,
-          "odds": 10.6,
+          "odds": 10.1,
           "recent": [
             {
               "fin": 13,
@@ -4434,7 +4434,7 @@ window.RACE_DATA = {
           "jockey": "渡辺竜也",
           "trainer": "笹野博司",
           "horseWeight": null,
-          "odds": 1.1,
+          "odds": 1.2,
           "recent": [
             {
               "fin": 14,
@@ -4496,7 +4496,7 @@ window.RACE_DATA = {
           "jockey": "黒澤愛斗",
           "trainer": "森山英雄",
           "horseWeight": null,
-          "odds": 53.4,
+          "odds": 26.9,
           "recent": [
             {
               "fin": 5,
@@ -4562,7 +4562,7 @@ window.RACE_DATA = {
           "jockey": "近藤颯羽",
           "trainer": "宮下瞳",
           "horseWeight": null,
-          "odds": 8.1,
+          "odds": 7.8,
           "recent": [
             {
               "fin": 2,
@@ -4628,7 +4628,7 @@ window.RACE_DATA = {
           "jockey": "筒井勇介",
           "trainer": "田口輝彦",
           "horseWeight": null,
-          "odds": 14.6,
+          "odds": 10.7,
           "recent": [
             {
               "fin": 1,
@@ -4750,7 +4750,7 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202647123108",
-      "oddsUpdatedAt": "13:50"
+      "oddsUpdatedAt": "14:00"
     },
     {
       "raceNo": 9,
@@ -6538,5 +6538,5 @@ window.RACE_DATA = {
       "raceId": "202647123111"
     }
   ],
-  "oddsUpdatedAt": "13:50"
+  "oddsUpdatedAt": "14:00"
 };
