@@ -480,7 +480,110 @@ window.RACE_DATA = {
           ]
         }
       ],
-      "raceId": "202647123101"
+      "raceId": "202647123101",
+      "result": {
+        "order": [
+          2,
+          6,
+          8,
+          4,
+          7,
+          5,
+          1,
+          3
+        ],
+        "payouts": {
+          "tansho": [
+            {
+              "comb": [
+                2
+              ],
+              "amount": 2760
+            }
+          ],
+          "fukusho": [
+            {
+              "comb": [
+                2
+              ],
+              "amount": 310
+            },
+            {
+              "comb": [
+                6
+              ],
+              "amount": 100
+            },
+            {
+              "comb": [
+                8
+              ],
+              "amount": 100
+            }
+          ],
+          "umaren": [
+            {
+              "comb": [
+                2,
+                6
+              ],
+              "amount": 6470
+            }
+          ],
+          "wide": [
+            {
+              "comb": [
+                2,
+                6
+              ],
+              "amount": 1040
+            },
+            {
+              "comb": [
+                2,
+                8
+              ],
+              "amount": 480
+            },
+            {
+              "comb": [
+                6,
+                8
+              ],
+              "amount": 100
+            }
+          ],
+          "umatan": [
+            {
+              "comb": [
+                2,
+                6
+              ],
+              "amount": 26520
+            }
+          ],
+          "sanrenpuku": [
+            {
+              "comb": [
+                2,
+                6,
+                8
+              ],
+              "amount": 1340
+            }
+          ],
+          "sanrentan": [
+            {
+              "comb": [
+                2,
+                6,
+                8
+              ],
+              "amount": 48240
+            }
+          ]
+        }
+      }
     },
     {
       "raceNo": 2,
@@ -5830,5 +5933,6 @@ window.RACE_DATA = {
       ],
       "raceId": "202647123111"
     }
-  ]
+  ],
+  "oddsUpdatedAt": "10:50"
 };
