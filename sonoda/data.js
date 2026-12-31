@@ -858,7 +858,7 @@ window.RACE_DATA = {
           "jockey": "小谷哲平",
           "trainer": "西川進也",
           "horseWeight": null,
-          "odds": 3.7,
+          "odds": 2.4,
           "recent": [
             {
               "fin": 3,
@@ -916,7 +916,7 @@ window.RACE_DATA = {
           "jockey": "佐々木世",
           "trainer": "飯田良弘",
           "horseWeight": null,
-          "odds": 5.6,
+          "odds": 11.2,
           "recent": [
             {
               "fin": 10,
@@ -978,7 +978,7 @@ window.RACE_DATA = {
           "jockey": "杉浦健太",
           "trainer": "玉垣光章",
           "horseWeight": null,
-          "odds": 21.1,
+          "odds": 27.6,
           "recent": [
             {
               "fin": 4,
@@ -1044,7 +1044,7 @@ window.RACE_DATA = {
           "jockey": "山本咲希",
           "trainer": "岡田利一",
           "horseWeight": null,
-          "odds": 10.0,
+          "odds": 26.6,
           "recent": [
             {
               "fin": 9,
@@ -1106,7 +1106,7 @@ window.RACE_DATA = {
           "jockey": "山本屋太",
           "trainer": "北野真弘",
           "horseWeight": null,
-          "odds": 16.0,
+          "odds": 35.2,
           "recent": [
             {
               "fin": 5,
@@ -1164,7 +1164,7 @@ window.RACE_DATA = {
           "jockey": "高畑皓一",
           "trainer": "黒田隆男",
           "horseWeight": null,
-          "odds": 50.1,
+          "odds": 81.0,
           "recent": [
             {
               "fin": 5,
@@ -1292,7 +1292,7 @@ window.RACE_DATA = {
           "jockey": "土方颯太",
           "trainer": "高馬元紘",
           "horseWeight": null,
-          "odds": 1.7,
+          "odds": 1.5,
           "recent": [
             {
               "fin": 12,
@@ -1334,7 +1334,7 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202650123102",
-      "oddsUpdatedAt": "10:50"
+      "oddsUpdatedAt": "11:00"
     },
     {
       "raceNo": 3,
@@ -7646,5 +7646,5 @@ window.RACE_DATA = {
       "raceId": "202650123112"
     }
   ],
-  "oddsUpdatedAt": "10:50"
+  "oddsUpdatedAt": "11:00"
 };
