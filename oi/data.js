@@ -6354,7 +6354,7 @@ window.RACE_DATA = {
           "jockey": "庄司大輔",
           "trainer": "大津剛",
           "horseWeight": null,
-          "odds": 191.9,
+          "odds": 211.9,
           "recent": [
             {
               "fin": 5,
@@ -6382,7 +6382,7 @@ window.RACE_DATA = {
           "jockey": "矢野貴之",
           "trainer": "松浦裕之",
           "horseWeight": null,
-          "odds": 8.7,
+          "odds": 8.9,
           "recent": []
         },
         {
@@ -6395,7 +6395,7 @@ window.RACE_DATA = {
           "jockey": "服部茂史",
           "trainer": "河津裕昭",
           "horseWeight": null,
-          "odds": 56.0,
+          "odds": 59.2,
           "recent": [
             {
               "fin": 1,
@@ -6423,7 +6423,7 @@ window.RACE_DATA = {
           "jockey": "藤田凌",
           "trainer": "宗形竹見",
           "horseWeight": null,
-          "odds": 154.9,
+          "odds": 168.7,
           "recent": []
         },
         {
@@ -6436,7 +6436,7 @@ window.RACE_DATA = {
           "jockey": "吉井章",
           "trainer": "橋本和馬",
           "horseWeight": null,
-          "odds": 50.3,
+          "odds": 51.2,
           "recent": [
             {
               "fin": 6,
@@ -6458,7 +6458,7 @@ window.RACE_DATA = {
           "jockey": "御神本訓",
           "trainer": "佐々木清",
           "horseWeight": null,
-          "odds": 45.5,
+          "odds": 48.7,
           "recent": []
         },
         {
@@ -6471,7 +6471,7 @@ window.RACE_DATA = {
           "jockey": "本田正重",
           "trainer": "稲益貴弘",
           "horseWeight": null,
-          "odds": 8.7,
+          "odds": 9.7,
           "recent": [
             {
               "fin": 2,
@@ -6505,7 +6505,7 @@ window.RACE_DATA = {
           "jockey": "張田昂",
           "trainer": "内田勝義",
           "horseWeight": null,
-          "odds": 3.4,
+          "odds": 3.5,
           "recent": [
             {
               "fin": 3,
@@ -6527,7 +6527,7 @@ window.RACE_DATA = {
           "jockey": "新原周馬",
           "trainer": "茂木浩幸",
           "horseWeight": null,
-          "odds": 141.7,
+          "odds": 147.2,
           "recent": []
         },
         {
@@ -6540,7 +6540,7 @@ window.RACE_DATA = {
           "jockey": "落合玄太",
           "trainer": "小久保智",
           "horseWeight": null,
-          "odds": 7.6,
+          "odds": 6.6,
           "recent": [
             {
               "fin": 1,
@@ -6562,7 +6562,7 @@ window.RACE_DATA = {
           "jockey": "篠谷葵",
           "trainer": "川島正一",
           "horseWeight": null,
-          "odds": 8.5,
+          "odds": 8.0,
           "recent": []
         },
         {
@@ -6575,7 +6575,7 @@ window.RACE_DATA = {
           "jockey": "古岡勇樹",
           "trainer": "高橋宏征",
           "horseWeight": null,
-          "odds": 6.7,
+          "odds": 6.3,
           "recent": []
         },
         {
@@ -6588,7 +6588,7 @@ window.RACE_DATA = {
           "jockey": "笹川翼",
           "trainer": "藤田輝信",
           "horseWeight": null,
-          "odds": 27.6,
+          "odds": 27.7,
           "recent": [
             {
               "fin": 3,
@@ -6616,7 +6616,7 @@ window.RACE_DATA = {
           "jockey": "小野楓馬",
           "trainer": "真島大輔",
           "horseWeight": null,
-          "odds": 48.6,
+          "odds": 50.5,
           "recent": [
             {
               "fin": 4,
@@ -6644,7 +6644,7 @@ window.RACE_DATA = {
           "jockey": "野畑凌",
           "trainer": "川島正一",
           "horseWeight": null,
-          "odds": 95.9,
+          "odds": 103.3,
           "recent": [
             {
               "fin": 1,
@@ -6666,12 +6666,12 @@ window.RACE_DATA = {
           "jockey": "西啓太",
           "trainer": "坂井英光",
           "horseWeight": null,
-          "odds": 5.3,
+          "odds": 5.5,
           "recent": []
         }
       ],
       "raceId": "202644123110",
-      "oddsUpdatedAt": "16:10"
+      "oddsUpdatedAt": "16:20"
     },
     {
       "raceNo": 11,
@@ -8564,5 +8564,5 @@ window.RACE_DATA = {
       "raceId": "202644123112"
     }
   ],
-  "oddsUpdatedAt": "16:10"
+  "oddsUpdatedAt": "16:20"
 };
