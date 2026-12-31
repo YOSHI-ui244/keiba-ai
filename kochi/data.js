@@ -1955,7 +1955,7 @@ window.RACE_DATA = {
           "jockey": "木村直輝",
           "trainer": "胡本友晴",
           "horseWeight": null,
-          "odds": 73.1,
+          "odds": 49.6,
           "recent": [
             {
               "fin": 6,
@@ -2019,7 +2019,7 @@ window.RACE_DATA = {
           "jockey": "阿部基嗣",
           "trainer": "細川忠義",
           "horseWeight": null,
-          "odds": 26.6,
+          "odds": 32.8,
           "recent": [
             {
               "fin": 3,
@@ -2085,7 +2085,7 @@ window.RACE_DATA = {
           "jockey": "加藤翔馬",
           "trainer": "田中守",
           "horseWeight": null,
-          "odds": 7.1,
+          "odds": 4.7,
           "recent": [
             {
               "fin": 5,
@@ -2147,7 +2147,7 @@ window.RACE_DATA = {
           "jockey": "城野慈尚",
           "trainer": "平和人",
           "horseWeight": null,
-          "odds": 11.4,
+          "odds": 8.6,
           "recent": [
             {
               "fin": 1,
@@ -2279,7 +2279,7 @@ window.RACE_DATA = {
           "jockey": "山崎雅由",
           "trainer": "細川忠義",
           "horseWeight": null,
-          "odds": 23.6,
+          "odds": 17.3,
           "recent": [
             {
               "fin": 3,
@@ -2317,7 +2317,7 @@ window.RACE_DATA = {
           "jockey": "多田羅誠",
           "trainer": "宮路洋一",
           "horseWeight": null,
-          "odds": 1.5,
+          "odds": 1.9,
           "recent": [
             {
               "fin": 13,
@@ -2379,7 +2379,7 @@ window.RACE_DATA = {
           "jockey": "石本純也",
           "trainer": "田中伸一",
           "horseWeight": null,
-          "odds": 50.9,
+          "odds": 39.3,
           "recent": [
             {
               "fin": 6,
@@ -2435,7 +2435,7 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202654123104",
-      "oddsUpdatedAt": "15:00"
+      "oddsUpdatedAt": "15:10"
     },
     {
       "raceNo": 5,
@@ -7574,5 +7574,5 @@ window.RACE_DATA = {
       "raceId": "202654123112"
     }
   ],
-  "oddsUpdatedAt": "15:00"
+  "oddsUpdatedAt": "15:10"
 };
