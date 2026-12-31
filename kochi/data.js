@@ -707,7 +707,7 @@ window.RACE_DATA = {
           "jockey": "城野慈尚",
           "trainer": "胡本友晴",
           "horseWeight": null,
-          "odds": 52.2,
+          "odds": 69.2,
           "recent": [
             {
               "fin": 5,
@@ -769,7 +769,7 @@ window.RACE_DATA = {
           "jockey": "岡遼太郎",
           "trainer": "中西達也",
           "horseWeight": null,
-          "odds": 1.6,
+          "odds": 1.2,
           "recent": [
             {
               "fin": 11,
@@ -789,7 +789,7 @@ window.RACE_DATA = {
           "jockey": "赤岡修次",
           "trainer": "佐原秀泰",
           "horseWeight": null,
-          "odds": 4.2,
+          "odds": 6.2,
           "recent": [
             {
               "fin": 8,
@@ -827,7 +827,7 @@ window.RACE_DATA = {
           "jockey": "郷間勇太",
           "trainer": "別府真司",
           "horseWeight": null,
-          "odds": 17.6,
+          "odds": 20.1,
           "recent": [
             {
               "fin": 1,
@@ -881,7 +881,7 @@ window.RACE_DATA = {
           "jockey": "西森将司",
           "trainer": "別府真司",
           "horseWeight": null,
-          "odds": 40.6,
+          "odds": 57.4,
           "recent": [
             {
               "fin": 11,
@@ -945,7 +945,7 @@ window.RACE_DATA = {
           "jockey": "多田羅誠",
           "trainer": "田中譲二",
           "horseWeight": null,
-          "odds": 6.7,
+          "odds": 8.5,
           "recent": [
             {
               "fin": 14,
@@ -989,7 +989,7 @@ window.RACE_DATA = {
           "jockey": "岡村卓弥",
           "trainer": "倉兼育康",
           "horseWeight": null,
-          "odds": 8.0,
+          "odds": 10.7,
           "recent": [
             {
               "fin": 10,
@@ -1051,7 +1051,7 @@ window.RACE_DATA = {
           "jockey": "石本純也",
           "trainer": "細川忠義",
           "horseWeight": null,
-          "odds": 45.6,
+          "odds": 85.8,
           "recent": [
             {
               "fin": 1,
@@ -1115,7 +1115,7 @@ window.RACE_DATA = {
           "jockey": "木村直輝",
           "trainer": "胡本友晴",
           "horseWeight": null,
-          "odds": 45.6,
+          "odds": 60.9,
           "recent": [
             {
               "fin": 9,
@@ -1171,7 +1171,7 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202654123102",
-      "oddsUpdatedAt": "14:00"
+      "oddsUpdatedAt": "14:10"
     },
     {
       "raceNo": 3,
@@ -7376,5 +7376,5 @@ window.RACE_DATA = {
       "raceId": "202654123112"
     }
   ],
-  "oddsUpdatedAt": "14:00"
+  "oddsUpdatedAt": "14:10"
 };
