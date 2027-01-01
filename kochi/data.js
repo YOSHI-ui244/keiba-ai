@@ -33,7 +33,7 @@ window.RACE_DATA = {
           "jockey": "多田羅誠",
           "trainer": "別府真司",
           "horseWeight": null,
-          "odds": 4.3,
+          "odds": 4.4,
           "recent": [
             {
               "fin": 16,
@@ -83,7 +83,7 @@ window.RACE_DATA = {
           "jockey": "木村直輝",
           "trainer": "雑賀正光",
           "horseWeight": null,
-          "odds": 36.2,
+          "odds": 55.1,
           "recent": [
             {
               "fin": 11,
@@ -171,7 +171,7 @@ window.RACE_DATA = {
           "jockey": "永森大智",
           "trainer": "川野勇馬",
           "horseWeight": null,
-          "odds": 1.4,
+          "odds": 1.3,
           "recent": [
             {
               "fin": 13,
@@ -233,7 +233,7 @@ window.RACE_DATA = {
           "jockey": "上田将司",
           "trainer": "田中伸一",
           "horseWeight": null,
-          "odds": 23.6,
+          "odds": 27.3,
           "recent": [
             {
               "fin": 12,
@@ -259,7 +259,7 @@ window.RACE_DATA = {
           "jockey": "郷間勇太",
           "trainer": "嬉勝則",
           "horseWeight": null,
-          "odds": 12.2,
+          "odds": 18.7,
           "recent": [
             {
               "fin": 14,
@@ -285,7 +285,7 @@ window.RACE_DATA = {
           "jockey": "西森将司",
           "trainer": "別府真司",
           "horseWeight": null,
-          "odds": 11.8,
+          "odds": 10.2,
           "recent": [
             {
               "fin": 11,
@@ -311,7 +311,7 @@ window.RACE_DATA = {
           "jockey": "城野慈尚",
           "trainer": "胡本友晴",
           "horseWeight": null,
-          "odds": 49.1,
+          "odds": 40.0,
           "recent": [
             {
               "fin": 14,
@@ -377,7 +377,7 @@ window.RACE_DATA = {
           "jockey": "加藤翔馬",
           "trainer": "国澤輝幸",
           "horseWeight": null,
-          "odds": 49.1,
+          "odds": 42.5,
           "recent": [
             {
               "fin": 10,
@@ -441,7 +441,7 @@ window.RACE_DATA = {
           "jockey": "近藤翔月",
           "trainer": "那俄性哲",
           "horseWeight": null,
-          "odds": 30.6,
+          "odds": 34.1,
           "recent": [
             {
               "fin": 11,
@@ -471,7 +471,7 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202754010101",
-      "oddsUpdatedAt": "12:30"
+      "oddsUpdatedAt": "12:40"
     },
     {
       "raceNo": 2,
@@ -7542,5 +7542,5 @@ window.RACE_DATA = {
       "raceId": "202754010112"
     }
   ],
-  "oddsUpdatedAt": "12:30"
+  "oddsUpdatedAt": "12:40"
 };
