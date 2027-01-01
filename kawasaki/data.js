@@ -8031,7 +8031,7 @@ window.RACE_DATA = {
           "jockey": "町田直希",
           "trainer": "山崎裕也",
           "horseWeight": null,
-          "odds": 5.1,
+          "odds": 5.6,
           "recent": [
             {
               "fin": 3,
@@ -8095,7 +8095,7 @@ window.RACE_DATA = {
           "jockey": "佐野遥久",
           "trainer": "鈴木義久",
           "horseWeight": null,
-          "odds": 11.1,
+          "odds": 14.8,
           "recent": [
             {
               "fin": 5,
@@ -8159,7 +8159,7 @@ window.RACE_DATA = {
           "jockey": "櫻井光輔",
           "trainer": "八木正喜",
           "horseWeight": null,
-          "odds": 7.9,
+          "odds": 6.2,
           "recent": [
             {
               "fin": 14,
@@ -8221,7 +8221,7 @@ window.RACE_DATA = {
           "jockey": "鷹見陸",
           "trainer": "佐々木仁",
           "horseWeight": null,
-          "odds": 51.5,
+          "odds": 69.2,
           "recent": [
             {
               "fin": 9,
@@ -8285,7 +8285,7 @@ window.RACE_DATA = {
           "jockey": "笹川翼",
           "trainer": "秋山直之",
           "horseWeight": null,
-          "odds": 3.4,
+          "odds": 3.6,
           "recent": [
             {
               "fin": 4,
@@ -8335,7 +8335,7 @@ window.RACE_DATA = {
           "jockey": "野畑凌",
           "trainer": "鈴木義久",
           "horseWeight": null,
-          "odds": 2.4,
+          "odds": 2.3,
           "recent": [
             {
               "fin": 4,
@@ -8465,7 +8465,7 @@ window.RACE_DATA = {
           "jockey": "田中涼",
           "trainer": "鈴木義久",
           "horseWeight": null,
-          "odds": 61.5,
+          "odds": 61.4,
           "recent": [
             {
               "fin": 9,
@@ -8529,7 +8529,7 @@ window.RACE_DATA = {
           "jockey": "西村栄喜",
           "trainer": "阿井正雄",
           "horseWeight": null,
-          "odds": 72.2,
+          "odds": 79.4,
           "recent": [
             {
               "fin": 6,
@@ -8585,8 +8585,8 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202745010112",
-      "oddsUpdatedAt": "16:50"
+      "oddsUpdatedAt": "17:00"
     }
   ],
-  "oddsUpdatedAt": "16:50"
+  "oddsUpdatedAt": "17:00"
 };
