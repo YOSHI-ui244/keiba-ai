@@ -6310,7 +6310,7 @@ window.RACE_DATA = {
           "jockey": "小笠原羚",
           "trainer": "今津勝之",
           "horseWeight": null,
-          "odds": 15.3,
+          "odds": 29.8,
           "recent": [
             {
               "fin": 3,
@@ -6376,7 +6376,7 @@ window.RACE_DATA = {
           "jockey": "木之前葵",
           "trainer": "地辺幸一",
           "horseWeight": null,
-          "odds": 17.2,
+          "odds": 18.5,
           "recent": [
             {
               "fin": 6,
@@ -6442,7 +6442,7 @@ window.RACE_DATA = {
           "jockey": "大畑雅章",
           "trainer": "原口次夫",
           "horseWeight": null,
-          "odds": 52.4,
+          "odds": 75.9,
           "recent": [
             {
               "fin": 10,
@@ -6508,7 +6508,7 @@ window.RACE_DATA = {
           "jockey": "近藤颯羽",
           "trainer": "藤ヶ崎一",
           "horseWeight": null,
-          "odds": 7.4,
+          "odds": 9.1,
           "recent": [
             {
               "fin": 10,
@@ -6572,7 +6572,7 @@ window.RACE_DATA = {
           "jockey": "丸山真一",
           "trainer": "坂口義幸",
           "horseWeight": null,
-          "odds": 7.8,
+          "odds": 12.0,
           "recent": [
             {
               "fin": 16,
@@ -6634,7 +6634,7 @@ window.RACE_DATA = {
           "jockey": "村上弘樹",
           "trainer": "地辺幸一",
           "horseWeight": null,
-          "odds": 26.3,
+          "odds": 36.3,
           "recent": [
             {
               "fin": 9,
@@ -6700,7 +6700,7 @@ window.RACE_DATA = {
           "jockey": "阪野学",
           "trainer": "迫田清美",
           "horseWeight": null,
-          "odds": 65.9,
+          "odds": 114.0,
           "recent": [
             {
               "fin": 4,
@@ -6766,7 +6766,7 @@ window.RACE_DATA = {
           "jockey": "丸野勝虎",
           "trainer": "倉地学",
           "horseWeight": null,
-          "odds": 17.4,
+          "odds": 24.4,
           "recent": [
             {
               "fin": 12,
@@ -6828,7 +6828,7 @@ window.RACE_DATA = {
           "jockey": "大畑慧悟",
           "trainer": "坂口義幸",
           "horseWeight": null,
-          "odds": 9.5,
+          "odds": 11.1,
           "recent": [
             {
               "fin": 10,
@@ -6894,7 +6894,7 @@ window.RACE_DATA = {
           "jockey": "細川智史",
           "trainer": "植松則幸",
           "horseWeight": null,
-          "odds": 30.4,
+          "odds": 64.9,
           "recent": [
             {
               "fin": 9,
@@ -6960,7 +6960,7 @@ window.RACE_DATA = {
           "jockey": "塚本征吾",
           "trainer": "井手上慎",
           "horseWeight": null,
-          "odds": 6.5,
+          "odds": 7.0,
           "recent": [
             {
               "fin": 9,
@@ -7026,7 +7026,7 @@ window.RACE_DATA = {
           "jockey": "加藤聡一",
           "trainer": "角田輝也",
           "horseWeight": null,
-          "odds": 2.2,
+          "odds": 1.5,
           "recent": [
             {
               "fin": 3,
@@ -7084,7 +7084,7 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202748010110",
-      "oddsUpdatedAt": "17:20"
+      "oddsUpdatedAt": "17:30"
     },
     {
       "raceNo": 11,
@@ -8139,5 +8139,5 @@ window.RACE_DATA = {
       "raceId": "202748010112"
     }
   ],
-  "oddsUpdatedAt": "17:20"
+  "oddsUpdatedAt": "17:30"
 };
