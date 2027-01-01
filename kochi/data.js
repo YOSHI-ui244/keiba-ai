@@ -595,7 +595,7 @@ window.RACE_DATA = {
           "jockey": "木村直輝",
           "trainer": "田中伸一",
           "horseWeight": null,
-          "odds": 9.0,
+          "odds": 5.9,
           "recent": [
             {
               "fin": 11,
@@ -639,7 +639,7 @@ window.RACE_DATA = {
           "jockey": "濱尚美",
           "trainer": "胡本友晴",
           "horseWeight": null,
-          "odds": 15.5,
+          "odds": 13.6,
           "recent": [
             {
               "fin": 16,
@@ -701,7 +701,7 @@ window.RACE_DATA = {
           "jockey": "城野慈尚",
           "trainer": "工藤真司",
           "horseWeight": null,
-          "odds": 5.1,
+          "odds": 3.5,
           "recent": [
             {
               "fin": 2,
@@ -749,7 +749,7 @@ window.RACE_DATA = {
           "jockey": "多田羅誠",
           "trainer": "工藤真司",
           "horseWeight": null,
-          "odds": 3.5,
+          "odds": 3.2,
           "recent": [
             {
               "fin": 17,
@@ -811,7 +811,7 @@ window.RACE_DATA = {
           "jockey": "上田将司",
           "trainer": "田中譲二",
           "horseWeight": null,
-          "odds": 2.2,
+          "odds": 3.0,
           "recent": [
             {
               "fin": 12,
@@ -873,7 +873,7 @@ window.RACE_DATA = {
           "jockey": "岡遼太郎",
           "trainer": "国澤輝幸",
           "horseWeight": null,
-          "odds": 22.6,
+          "odds": 32.9,
           "recent": [
             {
               "fin": 7,
@@ -937,7 +937,7 @@ window.RACE_DATA = {
           "jockey": "西森将司",
           "trainer": "嬉勝則",
           "horseWeight": null,
-          "odds": 26.2,
+          "odds": 59.9,
           "recent": [
             {
               "fin": 6,
@@ -1003,7 +1003,7 @@ window.RACE_DATA = {
           "jockey": "阿部基嗣",
           "trainer": "胡本友晴",
           "horseWeight": null,
-          "odds": 19.1,
+          "odds": 35.0,
           "recent": [
             {
               "fin": 8,
@@ -1051,7 +1051,7 @@ window.RACE_DATA = {
           "jockey": "近藤翔月",
           "trainer": "国澤輝幸",
           "horseWeight": null,
-          "odds": 49.8,
+          "odds": 56.2,
           "recent": [
             {
               "fin": 12,
@@ -1105,7 +1105,7 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202754010102",
-      "oddsUpdatedAt": "13:00"
+      "oddsUpdatedAt": "13:10"
     },
     {
       "raceNo": 3,
@@ -7641,5 +7641,5 @@ window.RACE_DATA = {
       "raceId": "202754010112"
     }
   ],
-  "oddsUpdatedAt": "13:00"
+  "oddsUpdatedAt": "13:10"
 };
