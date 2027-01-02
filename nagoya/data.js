@@ -33,7 +33,7 @@ window.RACE_DATA = {
           "jockey": "阪野学",
           "trainer": "榎屋充",
           "horseWeight": null,
-          "odds": 14.0,
+          "odds": 10.0,
           "recent": [
             {
               "fin": 13,
@@ -59,7 +59,7 @@ window.RACE_DATA = {
           "jockey": "近藤颯羽",
           "trainer": "原口次夫",
           "horseWeight": null,
-          "odds": 44.8,
+          "odds": 55.4,
           "recent": [
             {
               "fin": 9,
@@ -125,7 +125,7 @@ window.RACE_DATA = {
           "jockey": "柿原翔",
           "trainer": "藤ヶ崎一",
           "horseWeight": null,
-          "odds": 54.8,
+          "odds": 67.8,
           "recent": [
             {
               "fin": 4,
@@ -189,7 +189,7 @@ window.RACE_DATA = {
           "jockey": "丹羽克輝",
           "trainer": "井上哲",
           "horseWeight": null,
-          "odds": 49.0,
+          "odds": 49.2,
           "recent": [
             {
               "fin": 7,
@@ -268,7 +268,7 @@ window.RACE_DATA = {
           "jockey": "大畑慧悟",
           "trainer": "今津博之",
           "horseWeight": null,
-          "odds": 4.3,
+          "odds": 4.0,
           "recent": [
             {
               "fin": 11,
@@ -306,7 +306,7 @@ window.RACE_DATA = {
           "jockey": "細川智史",
           "trainer": "横井将人",
           "horseWeight": null,
-          "odds": 7.0,
+          "odds": 8.1,
           "recent": [
             {
               "fin": 11,
@@ -332,7 +332,7 @@ window.RACE_DATA = {
           "jockey": "小笠原羚",
           "trainer": "竹下直人",
           "horseWeight": null,
-          "odds": 20.1,
+          "odds": 23.1,
           "recent": [
             {
               "fin": 7,
@@ -396,7 +396,7 @@ window.RACE_DATA = {
           "jockey": "村上弘樹",
           "trainer": "瀬戸口悟",
           "horseWeight": null,
-          "odds": 11.8,
+          "odds": 14.1,
           "recent": [
             {
               "fin": 12,
@@ -440,7 +440,7 @@ window.RACE_DATA = {
           "jockey": "木之前葵",
           "trainer": "安部幸夫",
           "horseWeight": null,
-          "odds": 20.5,
+          "odds": 24.4,
           "recent": [
             {
               "fin": 7,
@@ -498,7 +498,7 @@ window.RACE_DATA = {
         }
       ],
       "raceId": "202748010201",
-      "oddsUpdatedAt": "12:00"
+      "oddsUpdatedAt": "12:10"
     },
     {
       "raceNo": 2,
@@ -6492,5 +6492,5 @@ window.RACE_DATA = {
       "raceId": "202748010212"
     }
   ],
-  "oddsUpdatedAt": "12:00"
+  "oddsUpdatedAt": "12:10"
 };
